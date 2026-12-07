@@ -1,0 +1,24 @@
+  self.pid = os.fork()
+pool (150000, 12) in 308s, devices [CudaDevice(id=0), CudaDevice(id=1)]
+compiled in 336s
+step 500 loss 0.5926 | 4,350 samples/s eta 18.6m
+step 1000 loss 0.2345 | 4,338 samples/s eta 17.7m
+step 1500 loss 0.1403 | 4,308 samples/s eta 16.8m
+step 2000 loss 0.1163 | 4,286 samples/s eta 15.9m
+step 2500 loss 0.0903 | 4,289 samples/s eta 14.9m
+step 3000 loss 0.0719 | 4,284 samples/s eta 13.9m
+step 3500 loss 0.0673 | 4,290 samples/s eta 12.9m
+step 4000 loss 0.0523 | 4,292 samples/s eta 11.9m
+step 4500 loss 0.0492 | 4,290 samples/s eta 10.9m
+step 5000 loss 0.0465 | 4,295 samples/s eta 9.9m
+step 5500 loss 0.0334 | 4,297 samples/s eta 8.9m
+step 6000 loss 0.0324 | 4,298 samples/s eta 7.9m
+step 6500 loss 0.0262 | 4,297 samples/s eta 7.0m
+step 7000 loss 0.0184 | 4,297 samples/s eta 6.0m
+step 7500 loss 0.0200 | 4,295 samples/s eta 5.0m
+step 8000 loss 0.0159 | 4,296 samples/s eta 4.0m
+step 8500 loss 0.0143 | 4,295 samples/s eta 3.0m
+step 9000 loss 0.0137 | 4,294 samples/s eta 2.0m
+step 9500 loss 0.0121 | 4,293 samples/s eta 1.0m
+step 10000 loss 0.0085 | 4,295 samples/s eta 0.0m
+saved /kaggle/working/ckpt/chem_canvas

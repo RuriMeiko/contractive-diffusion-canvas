@@ -1,0 +1,122 @@
+[{"stream_name":"stderr","time":1.239516137,"data":"/kaggle/src/script.py:10: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.239550667,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.273204897,"data":"\n"}
+,{"stream_name":"stdout","time":1.2732366769999999,"data":"[      0s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":1.2778557369999999,"data":"4\n"}
+,{"stream_name":"stdout","time":1.303003977,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.303027299,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":10.096135053,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":13.247258501,"data":"\n"}
+,{"stream_name":"stdout","time":13.247287139,"data":"[     12s] $ python chem.py train-canvas --steps 10000 --bs 512 --pool 150000 --out /kaggle/working/ckpt/chem_canvas\n"}
+,{"stream_name":"stdout","time":27.833721314,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":335.393962251,"data":"pool (150000, 12) in 308s, devices [CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":363.60101822,"data":"compiled in 336s\n"}
+,{"stream_name":"stdout","time":416.655992081,"data":"step 500 loss 0.5926 | 4,350 samples/s eta 18.6m\n"}
+,{"stream_name":"stdout","time":475.801641629,"data":"step 1000 loss 0.2345 | 4,338 samples/s eta 17.7m\n"}
+,{"stream_name":"stdout","time":536.038594315,"data":"step 1500 loss 0.1403 | 4,308 samples/s eta 16.8m\n"}
+,{"stream_name":"stdout","time":596.620516878,"data":"step 2000 loss 0.1163 | 4,286 samples/s eta 15.9m\n"}
+,{"stream_name":"stdout","time":656.172967832,"data":"step 2500 loss 0.0903 | 4,289 samples/s eta 14.9m\n"}
+,{"stream_name":"stdout","time":716.223778652,"data":"step 3000 loss 0.0719 | 4,284 samples/s eta 13.9m\n"}
+,{"stream_name":"stdout","time":775.442908719,"data":"step 3500 loss 0.0673 | 4,290 samples/s eta 12.9m\n"}
+,{"stream_name":"stdout","time":834.925049305,"data":"step 4000 loss 0.0523 | 4,292 samples/s eta 11.9m\n"}
+,{"stream_name":"stdout","time":894.751512401,"data":"step 4500 loss 0.0492 | 4,290 samples/s eta 10.9m\n"}
+,{"stream_name":"stdout","time":953.780348616,"data":"step 5000 loss 0.0465 | 4,295 samples/s eta 9.9m\n"}
+,{"stream_name":"stdout","time":1013.145403905,"data":"step 5500 loss 0.0334 | 4,297 samples/s eta 8.9m\n"}
+,{"stream_name":"stdout","time":1072.545093263,"data":"step 6000 loss 0.0324 | 4,298 samples/s eta 7.9m\n"}
+,{"stream_name":"stdout","time":1132.214814098,"data":"step 6500 loss 0.0262 | 4,297 samples/s eta 7.0m\n"}
+,{"stream_name":"stdout","time":1191.890951518,"data":"step 7000 loss 0.0184 | 4,297 samples/s eta 6.0m\n"}
+,{"stream_name":"stdout","time":1251.818836448,"data":"step 7500 loss 0.0200 | 4,295 samples/s eta 5.0m\n"}
+,{"stream_name":"stdout","time":1311.208987857,"data":"step 8000 loss 0.0159 | 4,296 samples/s eta 4.0m\n"}
+,{"stream_name":"stdout","time":1370.882576926,"data":"step 8500 loss 0.0143 | 4,295 samples/s eta 3.0m\n"}
+,{"stream_name":"stdout","time":1430.833280359,"data":"step 9000 loss 0.0137 | 4,294 samples/s eta 2.0m\n"}
+,{"stream_name":"stdout","time":1490.607061795,"data":"step 9500 loss 0.0121 | 4,293 samples/s eta 1.0m\n"}
+,{"stream_name":"stdout","time":1549.884104208,"data":"step 10000 loss 0.0085 | 4,295 samples/s eta 0.0m\n"}
+,{"stream_name":"stdout","time":1549.899471771,"data":"saved /kaggle/working/ckpt/chem_canvas\n"}
+,{"stream_name":"stdout","time":1554.252525911,"data":"[   1553s] exit 0\n"}
+,{"stream_name":"stdout","time":1554.25255641,"data":"\n"}
+,{"stream_name":"stdout","time":1554.252561102,"data":"[   1553s] $ python chem.py train-ar --mode parsed --layers 4 --steps 10000 --bs 512 --pool 150000 --out /kaggle/working/ckpt/chem_ar_parsed\n"}
+,{"stream_name":"stdout","time":1556.230157327,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":1862.461515142,"data":"AR-parsed: (150000, 69) in 306s\n"}
+,{"stream_name":"stdout","time":1865.4073836,"data":"params 1.80M\n"}
+,{"stream_name":"stdout","time":1921.899615003,"data":"step 500 loss 1.1212 (366s)\n"}
+,{"stream_name":"stdout","time":1970.472240186,"data":"step 1000 loss 0.8276 (414s)\n"}
+,{"stream_name":"stdout","time":2020.535228792,"data":"step 1500 loss 0.6532 (464s)\n"}
+,{"stream_name":"stdout","time":2069.682311199,"data":"step 2000 loss 0.5416 (513s)\n"}
+,{"stream_name":"stdout","time":2119.470256447,"data":"step 2500 loss 0.4582 (563s)\n"}
+,{"stream_name":"stdout","time":2169.593288142,"data":"step 3000 loss 0.4048 (613s)\n"}
+,{"stream_name":"stdout","time":2219.245902449,"data":"step 3500 loss 0.3597 (663s)\n"}
+,{"stream_name":"stdout","time":2268.56837401,"data":"step 4000 loss 0.3297 (712s)\n"}
+,{"stream_name":"stdout","time":2317.688115164,"data":"step 4500 loss 0.3006 (761s)\n"}
+,{"stream_name":"stdout","time":2367.734674616,"data":"step 5000 loss 0.2727 (812s)\n"}
+,{"stream_name":"stdout","time":2419.338555366,"data":"step 5500 loss 0.2475 (863s)\n"}
+,{"stream_name":"stdout","time":2470.317218161,"data":"step 6000 loss 0.2213 (914s)\n"}
+,{"stream_name":"stdout","time":2520.871860707,"data":"step 6500 loss 0.1957 (965s)\n"}
+,{"stream_name":"stdout","time":2571.467394412,"data":"step 7000 loss 0.1709 (1015s)\n"}
+,{"stream_name":"stdout","time":2622.155009919,"data":"step 7500 loss 0.1493 (1066s)\n"}
+,{"stream_name":"stdout","time":2672.766973932,"data":"step 8000 loss 0.1262 (1117s)\n"}
+,{"stream_name":"stdout","time":2723.379053352,"data":"step 8500 loss 0.1071 (1167s)\n"}
+,{"stream_name":"stdout","time":2773.944781786,"data":"step 9000 loss 0.0914 (1218s)\n"}
+,{"stream_name":"stdout","time":2824.31289111,"data":"step 9500 loss 0.0776 (1268s)\n"}
+,{"stream_name":"stdout","time":2874.393434931,"data":"step 10000 loss 0.0680 (1318s)\n"}
+,{"stream_name":"stdout","time":2874.405977979,"data":"saved /kaggle/working/ckpt/chem_ar_parsed\n"}
+,{"stream_name":"stdout","time":2875.284864992,"data":"[   2874s] exit 0\n"}
+,{"stream_name":"stdout","time":2875.284899645,"data":"\n"}
+,{"stream_name":"stdout","time":2875.284905477,"data":"[   2874s] $ python chem.py train-ar --mode raw --layers 4 --steps 10000 --bs 512 --pool 150000 --out /kaggle/working/ckpt/chem_ar_raw\n"}
+,{"stream_name":"stdout","time":2877.345793638,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":3186.444715688,"data":"AR-raw: (150000, 90) in 309s\n"}
+,{"stream_name":"stdout","time":3189.454194534,"data":"params 1.80M\n"}
+,{"stream_name":"stdout","time":3261.371980368,"data":"step 500 loss 1.1159 (384s)\n"}
+,{"stream_name":"stdout","time":3324.436893039,"data":"step 1000 loss 0.9104 (447s)\n"}
+,{"stream_name":"stdout","time":3388.151455386,"data":"step 1500 loss 0.8289 (511s)\n"}
+,{"stream_name":"stdout","time":3452.032691541,"data":"step 2000 loss 0.7737 (575s)\n"}
+,{"stream_name":"stdout","time":3516.157231086,"data":"step 2500 loss 0.7317 (639s)\n"}
+,{"stream_name":"stdout","time":3580.404731597,"data":"step 3000 loss 0.7020 (703s)\n"}
+,{"stream_name":"stdout","time":3646.65531669,"data":"step 3500 loss 0.6719 (769s)\n"}
+,{"stream_name":"stdout","time":3712.163287062,"data":"step 4000 loss 0.6564 (835s)\n"}
+,{"stream_name":"stdout","time":3777.834255229,"data":"step 4500 loss 0.6343 (900s)\n"}
+,{"stream_name":"stdout","time":3843.520128839,"data":"step 5000 loss 0.6144 (966s)\n"}
+,{"stream_name":"stdout","time":3909.12701139,"data":"step 5500 loss 0.5982 (1032s)\n"}
+,{"stream_name":"stdout","time":3974.268938478,"data":"step 6000 loss 0.5757 (1097s)\n"}
+,{"stream_name":"stdout","time":4038.692502022,"data":"step 6500 loss 0.5483 (1161s)\n"}
+,{"stream_name":"stdout","time":4102.761962514,"data":"step 7000 loss 0.5248 (1225s)\n"}
+,{"stream_name":"stdout","time":4166.779272242,"data":"step 7500 loss 0.5042 (1289s)\n"}
+,{"stream_name":"stdout","time":4230.72575037,"data":"step 8000 loss 0.4816 (1353s)\n"}
+,{"stream_name":"stdout","time":4294.634910131,"data":"step 8500 loss 0.4612 (1417s)\n"}
+,{"stream_name":"stdout","time":4360.780884652,"data":"step 9000 loss 0.4458 (1483s)\n"}
+,{"stream_name":"stdout","time":4426.271287551,"data":"step 9500 loss 0.4280 (1549s)\n"}
+,{"stream_name":"stdout","time":4491.908768549,"data":"step 10000 loss 0.4183 (1615s)\n"}
+,{"stream_name":"stdout","time":4491.920466715,"data":"saved /kaggle/working/ckpt/chem_ar_raw\n"}
+,{"stream_name":"stdout","time":4492.783145445,"data":"[   4492s] exit 0\n"}
+,{"stream_name":"stdout","time":4492.783200264,"data":"\n"}
+,{"stream_name":"stdout","time":4492.783207738,"data":"[   4492s] $ python chem.py eval --canvas /kaggle/working/ckpt/chem_canvas --ar /kaggle/working/ckpt/chem_ar_parsed /kaggle/working/ckpt/chem_ar_raw --count 400 --out /kaggle/working/mvpb_results.json\n"}
+,{"stream_name":"stdout","time":4495.092025889,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":4501.453010281,"data":"canvas train-size none=0.998@64it  remask=0.998@17it  feedback=0.995@17it  feedback_remask=0.988@17it\n"}
+,{"stream_name":"stdout","time":4504.475469424,"data":"  chem_ar_parsed {'greedy': 0.5075, 'verifier_best_of_6': 0.5825}\n"}
+,{"stream_name":"stdout","time":4507.836744397,"data":"  chem_ar_raw {'greedy': 0.2675, 'verifier_best_of_6': 0.34}\n"}
+,{"stream_name":"stdout","time":4525.107032989,"data":"canvas m7-8       none=0.990@64it  remask=0.988@17it  feedback=0.990@17it  feedback_remask=0.985@17it\n"}
+,{"stream_name":"stdout","time":4529.441695907,"data":"  chem_ar_parsed {'greedy': 0.0225, 'verifier_best_of_6': 0.0475}\n"}
+,{"stream_name":"stdout","time":4534.49206627,"data":"  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0025}\n"}
+,{"stream_name":"stdout","time":4602.687408412,"data":"canvas m9-10      none=0.990@64it  remask=0.988@18it  feedback=0.990@18it  feedback_remask=0.965@19it\n"}
+,{"stream_name":"stdout","time":4608.607961082,"data":"  chem_ar_parsed {'greedy': 0.0, 'verifier_best_of_6': 0.0}\n"}
+,{"stream_name":"stdout","time":4615.923461965,"data":"  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0}\n"}
+,{"stream_name":"stdout","time":4820.16413617,"data":"canvas m11-12     none=0.988@64it  remask=0.995@18it  feedback=0.988@18it  feedback_remask=0.965@19it\n"}
+,{"stream_name":"stdout","time":4827.697565985,"data":"  chem_ar_parsed {'greedy': 0.0, 'verifier_best_of_6': 0.0}\n"}
+,{"stream_name":"stdout","time":4837.35521378,"data":"  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0}\n"}
+,{"stream_name":"stdout","time":4840.385327767,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":4847.875218003,"data":"ambiguity contra: {'instance_auroc_fliprate': 0.6965749999999999, 'species_localisation_auroc': 0.4630546171171171}\n"}
+,{"stream_name":"stdout","time":4851.008119295,"data":"ambiguity under: {'instance_auroc_fliprate': 0.5938625000000001}\n"}
+,{"stream_name":"stdout","time":4851.008781116,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":4865.662165244,"data":"review draft r=4: {'draft_acc': 0.155, 'clamped_frac': 0.7061958694203864, 'after_8it': 0.925, 'after_16it': 0.9925, 'after_32it': 0.995}\n"}
+,{"stream_name":"stdout","time":4865.982700223,"data":"review draft r=8: {'draft_acc': 0.755, 'clamped_frac': 0.927381745502998, 'after_8it': 0.9675, 'after_16it': 0.995, 'after_32it': 0.9975}\n"}
+,{"stream_name":"stdout","time":4867.85530607,"data":"  review chem_ar_parsed: {'greedy': 0.0225, 'review_prefix_regen': 0.0225, 'kept_frac': 0.1300892857142857}\n"}
+,{"stream_name":"stdout","time":4869.916488021,"data":"  review chem_ar_raw: {'greedy': 0.0, 'review_prefix_regen': 0.0, 'kept_frac': 0.05848214285714286}\n"}
+,{"stream_name":"stdout","time":4869.917424224,"data":"wrote /kaggle/working/mvpb_results.json\n"}
+,{"stream_name":"stdout","time":4870.924879066,"data":"[   4870s] exit 0\n"}
+,{"stream_name":"stdout","time":4870.924907628,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":4873.242536814,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4873.242578711,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4873.5232832,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4873.523309165,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4874.369236881,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4875.435860393,"data":"[NbConvertApp] Writing 328152 bytes to __results__.html\n"}
+]

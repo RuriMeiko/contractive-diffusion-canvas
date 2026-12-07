@@ -1,0 +1,86 @@
+[{"stream_name":"stderr","time":1.711583903,"data":"/kaggle/src/script.py:10: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.71164884,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.767662552,"data":"\n"}
+,{"stream_name":"stdout","time":1.767682245,"data":"[      0s] $ python -c \"import jax; d=jax.devices(); print(d); assert d[0].platform=='gpu'\"\n"}
+,{"stream_name":"stdout","time":33.794430919,"data":"[CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":43.004961472,"data":"\n"}
+,{"stream_name":"stdout","time":43.004998183,"data":"[     41s] $ python -c \"import optax\" || pip install -q optax\n"}
+,{"stream_name":"stdout","time":44.704919138,"data":"\n"}
+,{"stream_name":"stdout","time":44.70495298,"data":"[     43s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":44.711476456,"data":"4\n"}
+,{"stream_name":"stdout","time":44.740181609,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":44.740201246,"data":"Mem:              31           1          24           0           5          30\n"}
+,{"stream_name":"stdout","time":51.05709301,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":53.548627994,"data":"\n"}
+,{"stream_name":"stdout","time":53.548677905,"data":"[     52s] $ python -c \"import train; train.get_pools()\"\n"}
+,{"stream_name":"stdout","time":182.919295822,"data":"pool n=4: 200000 samples in 128s\n"}
+,{"stream_name":"stdout","time":339.012880147,"data":"pool n=5: 200000 samples in 156s\n"}
+,{"stream_name":"stdout","time":339.62711152,"data":"\n"}
+,{"stream_name":"stdout","time":339.627154769,"data":"[    338s] $ python canvas.py train --d 192 --heads 6 --steps 16000 --bs 256 --lr 1e-3 --pool 100000 --save-every 2000 --out /kaggle/working/ckpt/canvas\n"}
+,{"stream_name":"stdout","time":341.779187861,"data":"devices: [CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":341.788111469,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":381.117213933,"data":"maze: (100000, 64) in 39s\n"}
+,{"stream_name":"stdout","time":388.027493532,"data":"add: (100000, 40) in 7s\n"}
+,{"stream_name":"stdout","time":415.265631221,"data":"deps: (100000, 32) in 27s\n"}
+,{"stream_name":"stdout","time":419.968832728,"data":"params: 1.88M\n"}
+,{"stream_name":"stdout","time":546.348505781,"data":"compiled all tasks in 126s\n"}
+,{"stream_name":"stdout","time":643.751064167,"data":"step 500 maze=0.1261 add=1.4766 deps=0.7740 | 788 samples/s eta 83.9m\n"}
+,{"stream_name":"stdout","time":747.205171913,"data":"step 1000 maze=0.1261 add=0.9621 deps=0.2551 | 1,020 samples/s eta 62.8m\n"}
+,{"stream_name":"stdout","time":868.9691851,"data":"step 1500 maze=0.1862 add=0.5777 deps=0.0099 | 1,032 samples/s eta 60.0m\n"}
+,{"stream_name":"stdout","time":1010.126110947,"data":"step 2000 maze=0.1615 add=0.4138 deps=0.0035 | 994 samples/s eta 60.1m\n"}
+,{"stream_name":"stdout","time":1153.31915619,"data":"step 2500 maze=0.0594 add=0.0899 deps=0.0062 | 970 samples/s eta 59.4m\n"}
+,{"stream_name":"stdout","time":1251.873053229,"data":"step 3000 maze=0.0594 add=0.1782 deps=0.0020 | 1,016 samples/s eta 54.6m\n"}
+,{"stream_name":"stdout","time":1357.141326402,"data":"step 3500 maze=0.1088 add=0.1041 deps=0.0041 | 1,042 samples/s eta 51.2m\n"}
+,{"stream_name":"stdout","time":1478.027419042,"data":"step 4000 maze=0.1192 add=0.0105 deps=0.0008 | 1,044 samples/s eta 49.0m\n"}
+,{"stream_name":"stdout","time":1597.844117269,"data":"step 4500 maze=0.1567 add=0.0669 deps=0.0011 | 1,047 samples/s eta 46.9m\n"}
+,{"stream_name":"stdout","time":1734.651673124,"data":"step 5000 maze=0.0659 add=0.0076 deps=0.0012 | 1,034 samples/s eta 45.4m\n"}
+,{"stream_name":"stdout","time":1863.378283519,"data":"step 5500 maze=0.0397 add=0.0203 deps=0.0006 | 1,030 samples/s eta 43.5m\n"}
+,{"stream_name":"stdout","time":1983.06122775,"data":"step 6000 maze=0.0335 add=0.0149 deps=0.0001 | 1,033 samples/s eta 41.3m\n"}
+,{"stream_name":"stdout","time":2111.579871951,"data":"step 6500 maze=0.0483 add=0.0030 deps=0.0002 | 1,030 samples/s eta 39.3m\n"}
+,{"stream_name":"stdout","time":2232.875126586,"data":"step 7000 maze=0.0581 add=0.0025 deps=0.0001 | 1,032 samples/s eta 37.2m\n"}
+,{"stream_name":"stdout","time":2346.768527069,"data":"step 7500 maze=0.0371 add=0.0000 deps=0.0001 | 1,038 samples/s eta 34.9m\n"}
+,{"stream_name":"stdout","time":2466.710707809,"data":"step 8000 maze=0.0361 add=0.0009 deps=0.0000 | 1,040 samples/s eta 32.8m\n"}
+,{"stream_name":"stdout","time":2586.130204602,"data":"step 8500 maze=0.0229 add=0.0043 deps=0.0000 | 1,042 samples/s eta 30.7m\n"}
+,{"stream_name":"stdout","time":2710.226490714,"data":"step 9000 maze=0.0189 add=0.0043 deps=0.0001 | 1,041 samples/s eta 28.7m\n"}
+,{"stream_name":"stdout","time":2824.665745806,"data":"step 9500 maze=0.0133 add=0.0043 deps=0.0000 | 1,045 samples/s eta 26.5m\n"}
+,{"stream_name":"stdout","time":2933.70810861,"data":"step 10000 maze=0.0140 add=0.0007 deps=0.0001 | 1,051 samples/s eta 24.4m\n"}
+,{"stream_name":"stdout","time":3068.761693373,"data":"step 10500 maze=0.0141 add=0.0007 deps=0.0001 | 1,045 samples/s eta 22.4m\n"}
+,{"stream_name":"stdout","time":3184.206972617,"data":"step 11000 maze=0.0145 add=0.0001 deps=0.0000 | 1,048 samples/s eta 20.4m\n"}
+,{"stream_name":"stdout","time":3325.042877771,"data":"step 11500 maze=0.0101 add=0.0000 deps=0.0000 | 1,041 samples/s eta 18.4m\n"}
+,{"stream_name":"stdout","time":3456.751127382,"data":"step 12000 maze=0.0107 add=0.0103 deps=0.0000 | 1,038 samples/s eta 16.4m\n"}
+,{"stream_name":"stdout","time":3581.481414532,"data":"step 12500 maze=0.0097 add=0.0000 deps=0.0000 | 1,037 samples/s eta 14.4m\n"}
+,{"stream_name":"stdout","time":3742.738790443,"data":"step 13000 maze=0.0091 add=0.0000 deps=0.0000 | 1,025 samples/s eta 12.5m\n"}
+,{"stream_name":"stdout","time":3860.266868698,"data":"step 13500 maze=0.0071 add=0.0000 deps=0.0000 | 1,027 samples/s eta 10.4m\n"}
+,{"stream_name":"stdout","time":3965.179452191,"data":"step 14000 maze=0.0071 add=0.0000 deps=0.0000 | 1,033 samples/s eta 8.3m\n"}
+,{"stream_name":"stdout","time":4096.732316761,"data":"step 14500 maze=0.0081 add=0.0000 deps=0.0000 | 1,031 samples/s eta 6.2m\n"}
+,{"stream_name":"stdout","time":4208.121170298,"data":"step 15000 maze=0.0082 add=0.0000 deps=0.0000 | 1,035 samples/s eta 4.1m\n"}
+,{"stream_name":"stdout","time":4365.989465383,"data":"step 15500 maze=0.0045 add=0.0000 deps=0.0000 | 1,025 samples/s eta 2.1m\n"}
+,{"stream_name":"stdout","time":4486.254832875,"data":"step 16000 maze=0.0048 add=0.0000 deps=0.0000 | 1,027 samples/s eta 0.0m\n"}
+,{"stream_name":"stdout","time":4486.27985823,"data":"saved /kaggle/working/ckpt/canvas\n"}
+,{"stream_name":"stdout","time":4487.7612462,"data":"[   4486s] exit 0\n"}
+,{"stream_name":"stdout","time":4487.761277144,"data":"\n"}
+,{"stream_name":"stdout","time":4487.761282466,"data":"[   4486s] $ python canvas.py eval --ckpt /kaggle/working/ckpt/canvas --count 300\n"}
+,{"stream_name":"stdout","time":4490.013898768,"data":"  self.pid = os.fork()\n"}
+,{"stream_name":"stdout","time":4498.644475182,"data":"maze|5     nodes=   51 r8=0.65 r16=0.95 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | adaptive: acc=1.00 @ 23 iters (7s)\n"}
+,{"stream_name":"stdout","time":4515.610290838,"data":"maze|7     nodes=  101 r8=0.41 r16=0.67 r32=0.81 r64=0.86 r128=0.89 r256=0.88 r512=0.89 | adaptive: acc=0.92 @ 70 iters (15s)\n"}
+,{"stream_name":"stdout","time":4548.135367474,"data":"maze|10    nodes=  207 r8=0.20 r16=0.33 r32=0.43 r64=0.49 r128=0.52 r256=0.54 r512=0.55 | adaptive: acc=0.58 @ 232 iters (31s)\n"}
+,{"stream_name":"stdout","time":4621.196185412,"data":"maze|15    nodes=  469 r8=0.09 r16=0.16 r32=0.20 r64=0.25 r128=0.28 r256=0.29 r512=0.31 | adaptive: acc=0.33 @ 335 iters (70s)\n"}
+,{"stream_name":"stdout","time":4749.741008253,"data":"maze|20    nodes=  835 r8=0.09 r16=0.17 r32=0.23 r64=0.24 r128=0.25 r256=0.27 r512=0.28 | adaptive: acc=0.29 @ 343 iters (124s)\n"}
+,{"stream_name":"stdout","time":4756.617651362,"data":"add|12     nodes=   37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 24 iters (6s)\n"}
+,{"stream_name":"stdout","time":4769.375906018,"data":"add|24     nodes=   73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 27 iters (12s)\n"}
+,{"stream_name":"stdout","time":4792.561537466,"data":"add|48     nodes=  145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 36 iters (22s)\n"}
+,{"stream_name":"stdout","time":4836.629012227,"data":"add|96     nodes=  289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 50 iters (42s)\n"}
+,{"stream_name":"stdout","time":4842.922988845,"data":"deps|32    nodes=   32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 16 iters (5s)\n"}
+,{"stream_name":"stdout","time":4852.974621829,"data":"deps|64    nodes=   64 r8=0.97 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | adaptive: acc=1.00 @ 19 iters (9s)\n"}
+,{"stream_name":"stdout","time":4873.921982136,"data":"deps|128   nodes=  128 r8=0.49 r16=0.96 r32=0.97 r64=0.99 r128=0.99 r256=0.99 r512=0.98 | adaptive: acc=1.00 @ 26 iters (19s)\n"}
+,{"stream_name":"stdout","time":4913.501840412,"data":"deps|256   nodes=  256 r8=0.14 r16=0.54 r32=0.58 r64=0.58 r128=0.56 r256=0.57 r512=0.56 | adaptive: acc=0.61 @ 226 iters (37s)\n"}
+,{"stream_name":"stdout","time":4993.976201482,"data":"deps|512   nodes=  512 r8=0.01 r16=0.18 r32=0.24 r64=0.24 r128=0.23 r256=0.22 r512=0.24 | adaptive: acc=0.25 @ 395 iters (77s)\n"}
+,{"stream_name":"stdout","time":4994.789986456,"data":"[   4993s] exit 0\n"}
+,{"stream_name":"stdout","time":4994.790023119,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":4997.478795088,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4997.478824857,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4997.918784253,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4997.918811846,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4998.997614628,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5000.431712462,"data":"[NbConvertApp] Writing 310118 bytes to __results__.html\n"}
+]

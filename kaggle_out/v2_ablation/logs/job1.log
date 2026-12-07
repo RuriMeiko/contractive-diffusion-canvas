@@ -1,0 +1,18 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1044.92it/s]
+JAX InlineCanvasV2 on 2x gpu (dtype=float16): canvas=3.93M lora=0.00M bs=8 hook=13 active_read=False jepa_w=0.4
+XLA compiled + first 10 steps in 108.0s
+step 50/600 loss=2.5748 ce=0.9307 jepa=4.109 j_acc=0.03 fp=0.02932 | 1.07 step/s 9 samp/s eta 8.6m
+step 100/600 loss=2.1772 ce=0.5740 jepa=4.007 j_acc=0.05 fp=0.02784 | 1.10 step/s 9 samp/s eta 7.6m
+step 150/600 loss=2.1009 ce=0.5131 jepa=3.969 j_acc=0.05 fp=0.01975 | 1.09 step/s 9 samp/s eta 6.9m
+step 200/600 loss=2.1007 ce=0.5255 jepa=3.937 j_acc=0.07 fp=0.01614 | 1.09 step/s 9 samp/s eta 6.1m
+step 250/600 loss=2.0628 ce=0.4882 jepa=3.936 j_acc=0.06 fp=0.01359 | 1.09 step/s 9 samp/s eta 5.4m
+step 300/600 loss=2.0536 ce=0.4928 jepa=3.901 j_acc=0.07 fp=0.01269 | 1.09 step/s 9 samp/s eta 4.6m
+step 350/600 loss=2.0359 ce=0.4695 jepa=3.915 j_acc=0.07 fp=0.01256 | 1.09 step/s 9 samp/s eta 3.8m
+step 400/600 loss=2.0229 ce=0.4699 jepa=3.882 j_acc=0.08 fp=0.01103 | 1.09 step/s 9 samp/s eta 3.1m
+step 450/600 loss=2.0473 ce=0.4977 jepa=3.873 j_acc=0.08 fp=0.01050 | 1.09 step/s 9 samp/s eta 2.3m
+step 500/600 loss=2.0343 ce=0.4785 jepa=3.889 j_acc=0.08 fp=0.01019 | 1.09 step/s 9 samp/s eta 1.5m
+step 550/600 loss=2.0228 ce=0.4674 jepa=3.888 j_acc=0.08 fp=0.00993 | 1.09 step/s 9 samp/s eta 0.8m
+step 600/600 loss=2.0075 ce=0.4610 jepa=3.866 j_acc=0.08 fp=0.00949 | 1.09 step/s 9 samp/s eta 0.0m
+saved /kaggle/working/ckpt/abl_no_active_canvas.npz (654.1s)

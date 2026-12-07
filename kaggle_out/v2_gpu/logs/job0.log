@@ -1,0 +1,6 @@
+streamed DeepSeek rows: train=2375 val=119, encoding think chunks on 2x gpu...
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:09<00:00,  2.34s/it]
+Fetching 4 files: 100%|██████████| 4/4 [00:09<00:00,  2.34s/it]
+prepared /tmp/ds_jepa_gpu in 154.5s: train=(2375, 8, 1024) val=(119, 8, 1024)

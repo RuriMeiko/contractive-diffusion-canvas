@@ -1,0 +1,93 @@
+[{"stream_name":"stderr","time":0.987157725,"data":"/kaggle/src/script.py:11: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":0.987208065,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.03406742,"data":"\n"}
+,{"stream_name":"stdout","time":1.034087516,"data":"[      0s] $ python -c \"import jax; d=jax.devices(); print(d); assert d[0].platform=='gpu'\"\n"}
+,{"stream_name":"stdout","time":19.149539156,"data":"[CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":23.820503364,"data":"\n"}
+,{"stream_name":"stdout","time":23.820546225,"data":"[     23s] $ python -c \"import optax\" || pip install -q optax\n"}
+,{"stream_name":"stdout","time":25.346894881,"data":"\n"}
+,{"stream_name":"stdout","time":25.346949993,"data":"[     24s] $ python -c \"import ml_dtypes, transformers, datasets, safetensors, huggingface_hub\" || pip install -q ml_dtypes transformers datasets safetensors huggingface_hub\n"}
+,{"stream_name":"stdout","time":40.608690675,"data":"\n"}
+,{"stream_name":"stdout","time":40.608726326,"data":"[     40s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":40.613452203,"data":"4\n"}
+,{"stream_name":"stdout","time":40.630307525,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":40.63032939,"data":"Mem:              31           1          24           0           6          30\n"}
+,{"stream_name":"stdout","time":44.767872533,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":46.17637951,"data":"\n"}
+,{"stream_name":"stdout","time":46.176411172,"data":"[     45s] $ python jax_inline_qwen.py prepare --task agent_mix --model Qwen/Qwen3-0.6B --seq-len 512 --max-train 6000 --max-val 200 --code-ratio 0.30 --data-dir /tmp/data_jax512\n"}
+,{"stream_name":"stdout","time":131.585501687,"data":"prepared mixed dataset: train=5893 (swe=4200, code=1693) val=200 (swe=140, code=60)\n"}
+,{"stream_name":"stdout","time":139.801070872,"data":"prepared static arrays T=512: train=5893 val=200\n"}
+,{"stream_name":"stdout","time":141.184359246,"data":"[    140s] exit 0\n"}
+,{"stream_name":"stdout","time":141.18439486,"data":"\n"}
+,{"stream_name":"stdout","time":141.184401188,"data":"[    140s] $ python jax_inline_qwen.py train --model Qwen/Qwen3-0.6B --data-dir /tmp/data_jax512 --dtype auto --no-lora --steps 400 --bs 8 --k-scan 5 --lr 3e-4 --k-min 2 --k-max 12 --grad-iters 3 --k2-extra 3 --out /kaggle/working/ckpt/jax_stage2a\n"}
+,{"stream_name":"stdout","time":143.650337188,"data":"\n"}
+,{"stream_name":"stdout","time":153.95495303,"data":"Fetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":153.957995485,"data":"Fetching 4 files: 100%|██████████| 4/4 [00:10\u003c00:00,  2.58s/it]\n"}
+,{"stream_name":"stdout","time":153.958017911,"data":"Fetching 4 files: 100%|██████████| 4/4 [00:10\u003c00:00,  2.58s/it]\n"}
+,{"stream_name":"stdout","time":160.739754772,"data":"JAX Split-Stage on 2x gpu (dtype=float16): canvas=3.58M lora=0.00M hook=13\n"}
+,{"stream_name":"stdout","time":297.176381832,"data":"XLA compiled + first 5 steps in 135.8s\n"}
+,{"stream_name":"stdout","time":388.564323491,"data":"step 50/400 loss=1.4396 fp=0.01032 | 0.49 step/s 4 samp/s eta 11.8m\n"}
+,{"stream_name":"stdout","time":489.415789301,"data":"step 100/400 loss=0.9622 fp=0.01799 | 0.49 step/s 4 samp/s eta 10.1m\n"}
+,{"stream_name":"stdout","time":588.693439443,"data":"step 150/400 loss=0.8162 fp=0.00575 | 0.50 step/s 4 samp/s eta 8.4m\n"}
+,{"stream_name":"stdout","time":688.328368362,"data":"step 200/400 loss=0.7500 fp=0.00334 | 0.50 step/s 4 samp/s eta 6.7m\n"}
+,{"stream_name":"stdout","time":787.272768738,"data":"step 250/400 loss=0.7698 fp=0.00329 | 0.50 step/s 4 samp/s eta 5.0m\n"}
+,{"stream_name":"stdout","time":885.930191293,"data":"step 300/400 loss=0.7960 fp=0.00100 | 0.50 step/s 4 samp/s eta 3.3m\n"}
+,{"stream_name":"stdout","time":984.830752248,"data":"step 350/400 loss=0.6806 fp=0.00071 | 0.50 step/s 4 samp/s eta 1.7m\n"}
+,{"stream_name":"stdout","time":1084.337938105,"data":"step 400/400 loss=0.6962 fp=0.00174 | 0.50 step/s 4 samp/s eta 0.0m\n"}
+,{"stream_name":"stdout","time":1085.928531509,"data":"saved /kaggle/working/ckpt/jax_stage2a_canvas.npz (924.6s)\n"}
+,{"stream_name":"stdout","time":1088.441776558,"data":"[   1087s] exit 0\n"}
+,{"stream_name":"stdout","time":1088.441811422,"data":"\n"}
+,{"stream_name":"stdout","time":1088.441817517,"data":"[   1087s] $ python jax_inline_qwen.py train --model Qwen/Qwen3-0.6B --data-dir /tmp/data_jax512 --dtype auto --use-lora --lora-r 16 --init-ckpt /kaggle/working/ckpt/jax_stage2a --steps 1200 --bs 8 --k-scan 5 --lr 2e-4 --k-min 2 --k-max 12 --grad-iters 3 --k2-extra 3 --save-every 600 --out /kaggle/working/ckpt/jax_stage2b\n"}
+,{"stream_name":"stdout","time":1090.729681085,"data":"\n"}
+,{"stream_name":"stdout","time":1090.733478723,"data":"Fetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":1090.733496988,"data":"Fetching 4 files: 100%|██████████| 4/4 [00:00\u003c00:00, 1070.86it/s]\n"}
+,{"stream_name":"stdout","time":1097.374554775,"data":"loaded init weights from /kaggle/working/ckpt/jax_stage2a\n"}
+,{"stream_name":"stdout","time":1097.374834337,"data":"JAX Split-Stage on 2x gpu (dtype=float16): canvas=3.58M lora=1.84M hook=13\n"}
+,{"stream_name":"stdout","time":1247.418107916,"data":"XLA compiled + first 5 steps in 149.2s\n"}
+,{"stream_name":"stdout","time":1342.083708213,"data":"step 50/1200 loss=0.6602 fp=0.00113 | 0.48 step/s 4 samp/s eta 40.3m\n"}
+,{"stream_name":"stdout","time":1445.021703603,"data":"step 100/1200 loss=0.6051 fp=0.00439 | 0.48 step/s 4 samp/s eta 38.1m\n"}
+,{"stream_name":"stdout","time":1548.125046246,"data":"step 150/1200 loss=0.5587 fp=0.00201 | 0.48 step/s 4 samp/s eta 36.3m\n"}
+,{"stream_name":"stdout","time":1651.026238526,"data":"step 200/1200 loss=0.5277 fp=0.00227 | 0.48 step/s 4 samp/s eta 34.5m\n"}
+,{"stream_name":"stdout","time":1753.274278379,"data":"step 250/1200 loss=0.5227 fp=0.00276 | 0.48 step/s 4 samp/s eta 32.7m\n"}
+,{"stream_name":"stdout","time":1855.259342203,"data":"step 300/1200 loss=0.5704 fp=0.00110 | 0.49 step/s 4 samp/s eta 30.9m\n"}
+,{"stream_name":"stdout","time":1957.865519264,"data":"step 350/1200 loss=0.4712 fp=0.00038 | 0.49 step/s 4 samp/s eta 29.2m\n"}
+,{"stream_name":"stdout","time":2060.370163362,"data":"step 400/1200 loss=0.4862 fp=0.00109 | 0.49 step/s 4 samp/s eta 27.4m\n"}
+,{"stream_name":"stdout","time":2162.841188627,"data":"step 450/1200 loss=0.4744 fp=0.00033 | 0.49 step/s 4 samp/s eta 25.7m\n"}
+,{"stream_name":"stdout","time":2265.455748825,"data":"step 500/1200 loss=0.4623 fp=0.00089 | 0.49 step/s 4 samp/s eta 24.0m\n"}
+,{"stream_name":"stdout","time":2367.879670507,"data":"step 550/1200 loss=0.4548 fp=0.00136 | 0.49 step/s 4 samp/s eta 22.3m\n"}
+,{"stream_name":"stdout","time":2470.365399283,"data":"step 600/1200 loss=0.4478 fp=0.00081 | 0.49 step/s 4 samp/s eta 20.6m\n"}
+,{"stream_name":"stdout","time":2574.337948018,"data":"step 650/1200 loss=0.4794 fp=0.00144 | 0.49 step/s 4 samp/s eta 18.9m\n"}
+,{"stream_name":"stdout","time":2676.475922549,"data":"step 700/1200 loss=0.4362 fp=0.00222 | 0.49 step/s 4 samp/s eta 17.1m\n"}
+,{"stream_name":"stdout","time":2778.943636397,"data":"step 750/1200 loss=0.4593 fp=0.00066 | 0.49 step/s 4 samp/s eta 15.4m\n"}
+,{"stream_name":"stdout","time":2881.40741425,"data":"step 800/1200 loss=0.4063 fp=0.00108 | 0.49 step/s 4 samp/s eta 13.7m\n"}
+,{"stream_name":"stdout","time":2983.639805485,"data":"step 850/1200 loss=0.4238 fp=0.00158 | 0.49 step/s 4 samp/s eta 12.0m\n"}
+,{"stream_name":"stdout","time":3085.953620167,"data":"step 900/1200 loss=0.4524 fp=0.00186 | 0.49 step/s 4 samp/s eta 10.3m\n"}
+,{"stream_name":"stdout","time":3187.988049997,"data":"step 950/1200 loss=0.3759 fp=0.00120 | 0.49 step/s 4 samp/s eta 8.6m\n"}
+,{"stream_name":"stdout","time":3290.40531964,"data":"step 1000/1200 loss=0.4544 fp=0.00011 | 0.49 step/s 4 samp/s eta 6.8m\n"}
+,{"stream_name":"stdout","time":3392.884514867,"data":"step 1050/1200 loss=0.3718 fp=0.00135 | 0.49 step/s 4 samp/s eta 5.1m\n"}
+,{"stream_name":"stdout","time":3495.257249395,"data":"step 1100/1200 loss=0.4488 fp=0.00194 | 0.49 step/s 4 samp/s eta 3.4m\n"}
+,{"stream_name":"stdout","time":3597.743121298,"data":"step 1150/1200 loss=0.3812 fp=0.00095 | 0.49 step/s 4 samp/s eta 1.7m\n"}
+,{"stream_name":"stdout","time":3699.960196056,"data":"step 1200/1200 loss=0.4697 fp=0.00068 | 0.49 step/s 4 samp/s eta 0.0m\n"}
+,{"stream_name":"stdout","time":3700.029324534,"data":"saved /kaggle/working/ckpt/jax_stage2b_canvas.npz (2601.8s)\n"}
+,{"stream_name":"stdout","time":3702.785071934,"data":"[   3702s] exit 0\n"}
+,{"stream_name":"stdout","time":3702.78510425,"data":"\n"}
+,{"stream_name":"stdout","time":3702.785110134,"data":"[   3702s] $ python jax_inline_qwen.py eval --ckpt /kaggle/working/ckpt/jax_stage2b --data-dir /tmp/data_jax512 --dtype auto --ks 0,1,2,4,8,16 --bs 8\n"}
+,{"stream_name":"stdout","time":3705.063203926,"data":"\n"}
+,{"stream_name":"stdout","time":3705.067410739,"data":"Fetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":3705.067431399,"data":"Fetching 4 files: 100%|██████████| 4/4 [00:00\u003c00:00, 970.96it/s]\n"}
+,{"stream_name":"stdout","time":3783.602812816,"data":"TPU K= 0 | val_ce=1.0762 ppl=  2.93 swe_ppl=  3.76 code_ppl=  2.05\n"}
+,{"stream_name":"stdout","time":3851.34854549,"data":"TPU K= 1 | val_ce=0.3899 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48\n"}
+,{"stream_name":"stdout","time":3917.978320873,"data":"TPU K= 2 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48\n"}
+,{"stream_name":"stdout","time":3985.064296635,"data":"TPU K= 4 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48\n"}
+,{"stream_name":"stdout","time":4052.660769572,"data":"TPU K= 8 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48\n"}
+,{"stream_name":"stdout","time":4122.117584099,"data":"TPU K=16 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48\n"}
+,{"stream_name":"stdout","time":4122.118077861,"data":"wrote /kaggle/working/ckpt/jax_stage2b_tpu_eval.json\n"}
+,{"stream_name":"stdout","time":4123.783471393,"data":"[   4123s] exit 0\n"}
+,{"stream_name":"stdout","time":4123.783507218,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":4125.930839596,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4125.930886518,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4126.177692619,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4126.177719057,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4127.008278602,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4128.054611009,"data":"[NbConvertApp] Writing 388221 bytes to __results__.html\n"}
+]

@@ -1,0 +1,6516 @@
+{
+ "repos": {
+  "loopdiff-lab": {
+   "nodes": 634,
+   "n_tasks": 30
+  },
+  "click": {
+   "nodes": 505,
+   "n_tasks": 30
+  },
+  "h11": {
+   "nodes": 89,
+   "n_tasks": 29
+  },
+  "charset_normalizer": {
+   "nodes": 136,
+   "n_tasks": 30
+  },
+  "dateutil": {
+   "nodes": 315,
+   "n_tasks": 30
+  },
+  "jinja2": {
+   "nodes": 712,
+   "n_tasks": 30
+  },
+  "jsonschema": {
+   "nodes": 612,
+   "n_tasks": 30
+  }
+ },
+ "total_tasks": 209,
+ "max_iters": 128,
+ "models": {
+  "ff_gt_s0": {
+   "arch": "ff_gt",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/ff_gt_s0",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.645933014354067,
+      "node_acc": 0.9952778302463305,
+      "pos_precision": 0.8003651856360317,
+      "pos_recall": 0.9313031161473088,
+      "pos_f1": 0.8608837970540097
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.06666666666666667,
+       "node_acc": 0.9971083070452156,
+       "pos_precision": 0.7698744769874477,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8699763593380615
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970505617977528,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7920792079207921,
+       "pos_f1": 0.8839779005524863
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.0,
+       "node_acc": 0.9851307189542484,
+       "pos_precision": 0.4935064935064935,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6608695652173914
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.645933014354067,
+      "node_acc": 0.9952778302463305,
+      "pos_precision": 0.8003651856360317,
+      "pos_recall": 0.9313031161473088,
+      "pos_f1": 0.8608837970540097
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.06666666666666667,
+       "node_acc": 0.9971083070452156,
+       "pos_precision": 0.7698744769874477,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8699763593380615
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970505617977528,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7920792079207921,
+       "pos_f1": 0.8839779005524863
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.0,
+       "node_acc": 0.9851307189542484,
+       "pos_precision": 0.4935064935064935,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6608695652173914
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.645933014354067,
+      "node_acc": 0.9952778302463305,
+      "pos_precision": 0.8003651856360317,
+      "pos_recall": 0.9313031161473088,
+      "pos_f1": 0.8608837970540097
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.06666666666666667,
+       "node_acc": 0.9971083070452156,
+       "pos_precision": 0.7698744769874477,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8699763593380615
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970505617977528,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7920792079207921,
+       "pos_f1": 0.8839779005524863
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.0,
+       "node_acc": 0.9851307189542484,
+       "pos_precision": 0.4935064935064935,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6608695652173914
+      }
+     }
+    }
+   }
+  },
+  "ff_gt_s1": {
+   "arch": "ff_gt",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round2_abl/ckpt/ff_gt_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8038277511961722,
+      "node_acc": 0.9967333696292263,
+      "pos_precision": 0.869220607661823,
+      "pos_recall": 0.9320113314447592,
+      "pos_f1": 0.8995215311004785
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9892156862745098,
+       "pos_precision": 0.5732758620689655,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7287671232876712
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8038277511961722,
+      "node_acc": 0.9967333696292263,
+      "pos_precision": 0.869220607661823,
+      "pos_recall": 0.9320113314447592,
+      "pos_f1": 0.8995215311004785
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9892156862745098,
+       "pos_precision": 0.5732758620689655,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7287671232876712
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8038277511961722,
+      "node_acc": 0.9967333696292263,
+      "pos_precision": 0.869220607661823,
+      "pos_recall": 0.9320113314447592,
+      "pos_f1": 0.8995215311004785
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9892156862745098,
+       "pos_precision": 0.5732758620689655,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7287671232876712
+      }
+     }
+    }
+   }
+  },
+  "ff_gt_s2": {
+   "arch": "ff_gt",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round2_abl/ckpt/ff_gt_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7990430622009569,
+      "node_acc": 0.9973000299996667,
+      "pos_precision": 0.9006168608636053,
+      "pos_recall": 0.9305949008498584,
+      "pos_f1": 0.9153605015673982
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999474237644584,
+       "pos_precision": 0.9945945945945946,
+       "pos_recall": 1.0,
+       "pos_f1": 0.997289972899729
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9920479302832244,
+       "pos_precision": 0.6470588235294118,
+       "pos_recall": 0.9924812030075187,
+       "pos_f1": 0.7833827893175073
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7990430622009569,
+      "node_acc": 0.9973000299996667,
+      "pos_precision": 0.9006168608636053,
+      "pos_recall": 0.9305949008498584,
+      "pos_f1": 0.9153605015673982
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999474237644584,
+       "pos_precision": 0.9945945945945946,
+       "pos_recall": 1.0,
+       "pos_f1": 0.997289972899729
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9920479302832244,
+       "pos_precision": 0.6470588235294118,
+       "pos_recall": 0.9924812030075187,
+       "pos_f1": 0.7833827893175073
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7990430622009569,
+      "node_acc": 0.9973000299996667,
+      "pos_precision": 0.9006168608636053,
+      "pos_recall": 0.9305949008498584,
+      "pos_f1": 0.9153605015673982
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999474237644584,
+       "pos_precision": 0.9945945945945946,
+       "pos_recall": 1.0,
+       "pos_f1": 0.997289972899729
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.9977557755775578,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8553191489361702,
+       "pos_f1": 0.9220183486238532
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9970973782771536,
+       "pos_precision": 1.0,
+       "pos_recall": 0.7953795379537953,
+       "pos_f1": 0.8860294117647058
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9920479302832244,
+       "pos_precision": 0.6470588235294118,
+       "pos_recall": 0.9924812030075187,
+       "pos_f1": 0.7833827893175073
+      }
+     }
+    }
+   }
+  },
+  "dt_full_s0": {
+   "arch": "dt_recall",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/dt_full_s0",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9473684210526315,
+      "node_acc": 0.9993333407406584,
+      "pos_precision": 0.9649243466299863,
+      "pos_recall": 0.9936260623229461,
+      "pos_f1": 0.9790648988136776
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9996722846441948,
+       "pos_precision": 1.0,
+       "pos_recall": 0.976897689768977,
+       "pos_f1": 0.988313856427379
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.8,
+       "node_acc": 0.9974945533769063,
+       "pos_precision": 0.8525641025641025,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9204152249134947
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9712918660287081,
+      "node_acc": 0.9995000055554938,
+      "pos_precision": 0.9704060564349621,
+      "pos_recall": 0.9985835694050992,
+      "pos_f1": 0.9842931937172775
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9333333333333333,
+       "node_acc": 0.9998595505617978,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9900990099009901,
+       "pos_f1": 0.9950248756218906
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.7,
+       "node_acc": 0.9981481481481481,
+       "pos_precision": 0.8866666666666667,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9399293286219081
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9617224880382775,
+      "node_acc": 0.99927778580238,
+      "pos_precision": 0.9572301425661914,
+      "pos_recall": 0.9985835694050992,
+      "pos_f1": 0.9774696707105719
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9333333333333333,
+       "node_acc": 0.9998595505617978,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9900990099009901,
+       "pos_f1": 0.9950248756218906
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.9333333333333333,
+       "node_acc": 0.9992919389978213,
+       "pos_precision": 0.953405017921147,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9761467889908257
+      }
+     }
+    }
+   }
+  },
+  "dt_full_s1": {
+   "arch": "dt_recall",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round3_3s/ckpt/dt_full_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8277511961722488,
+      "node_acc": 0.996855590493439,
+      "pos_precision": 0.8330383480825959,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9089153524299969
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.5666666666666667,
+       "node_acc": 0.9974257425742574,
+       "pos_precision": 0.8576642335766423,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9233791748526523
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8421052631578947,
+      "node_acc": 0.9969555893823402,
+      "pos_precision": 0.8374851720047449,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9115558424790187
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.5,
+       "node_acc": 0.997029702970297,
+       "pos_precision": 0.8392857142857143,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9126213592233009
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.84688995215311,
+      "node_acc": 0.9969889223453072,
+      "pos_precision": 0.8389780154486037,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9124394184168013
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.6666666666666666,
+       "node_acc": 0.998019801980198,
+       "pos_precision": 0.8867924528301887,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9400000000000001
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    }
+   }
+  },
+  "dt_full_s2": {
+   "arch": "dt_recall",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round3_3s/ckpt/dt_full_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8277511961722488,
+      "node_acc": 0.997144476172487,
+      "pos_precision": 0.8464307138572286,
+      "pos_recall": 0.9992917847025495,
+      "pos_f1": 0.9165313413445922
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4666666666666667,
+       "node_acc": 0.9904950495049505,
+       "pos_precision": 0.6200527704485488,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7654723127035831
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9996722846441948,
+       "pos_precision": 1.0,
+       "pos_recall": 0.976897689768977,
+       "pos_f1": 0.988313856427379
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9905773420479302,
+       "pos_precision": 0.6059225512528473,
+       "pos_recall": 1.0,
+       "pos_f1": 0.754609929078014
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8181818181818182,
+      "node_acc": 0.9966333707403251,
+      "pos_precision": 0.8233236151603499,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9031020147105852
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.5333333333333333,
+       "node_acc": 0.9916831683168317,
+       "pos_precision": 0.6509695290858726,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7885906040268457
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9913398692810458,
+       "pos_precision": 0.6258823529411764,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7698986975397973
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8229665071770335,
+      "node_acc": 0.9968778124687504,
+      "pos_precision": 0.8340224453632605,
+      "pos_recall": 1.0,
+      "pos_f1": 0.909500805152979
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.5333333333333333,
+       "node_acc": 0.9916831683168317,
+       "pos_precision": 0.6509695290858726,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7885906040268457
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9882897603485838,
+       "pos_precision": 0.553014553014553,
+       "pos_recall": 1.0,
+       "pos_f1": 0.712182061579652
+      }
+     }
+    }
+   }
+  },
+  "dt_nofp_s0": {
+   "arch": "dt_recall",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round2_abl/ckpt/dt_nofp_s0",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7320574162679426,
+      "node_acc": 0.9940111776535816,
+      "pos_precision": 0.72396100564392,
+      "pos_recall": 0.9992917847025495,
+      "pos_f1": 0.8396310621838737
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9966996699669967,
+       "pos_f1": 0.9983471074380166
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7320574162679426,
+      "node_acc": 0.9938778458017133,
+      "pos_precision": 0.7193071828833418,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8367407407407407
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7368421052631579,
+      "node_acc": 0.9940222886412373,
+      "pos_precision": 0.7241025641025641,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8399762046400953
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    }
+   }
+  },
+  "dt_nofp_s1": {
+   "arch": "dt_recall",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/dt_nofp_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8133971291866029,
+      "node_acc": 0.9957889356784925,
+      "pos_precision": 0.7883863763260748,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8816734311582891
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.6,
+       "node_acc": 0.9932673267326733,
+       "pos_precision": 0.6973293768545994,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8216783216783217
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7942583732057417,
+      "node_acc": 0.9955222719747558,
+      "pos_precision": 0.7779614325068871,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8751162070034088
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4,
+       "node_acc": 0.9906930693069307,
+       "pos_precision": 0.625,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7692307692307693
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7990430622009569,
+      "node_acc": 0.9959556004933279,
+      "pos_precision": 0.795045045045045,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8858218318695107
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9895049504950495,
+       "pos_precision": 0.5964467005076142,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7472178060413354
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    }
+   }
+  },
+  "dt_nofp_s2": {
+   "arch": "dt_recall",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/dt_nofp_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8660287081339713,
+      "node_acc": 0.9990444550616104,
+      "pos_precision": 0.9491869918699187,
+      "pos_recall": 0.9922096317280453,
+      "pos_f1": 0.9702216066481995
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9,
+       "node_acc": 0.9993445692883896,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9537953795379538,
+       "pos_f1": 0.9763513513513513
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9333333333333333,
+       "node_acc": 0.999625468164794,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9735973597359736,
+       "pos_f1": 0.9866220735785952
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8755980861244019,
+      "node_acc": 0.9990888990122332,
+      "pos_precision": 0.9493243243243243,
+      "pos_recall": 0.9950424929178471,
+      "pos_f1": 0.9716459197787
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9966996699669967,
+       "pos_f1": 0.9983471074380166
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    }
+   }
+  },
+  "nar_full_s0": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/nar_full_s0",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9712918660287081,
+      "node_acc": 0.9996222264197064,
+      "pos_precision": 1.0,
+      "pos_recall": 0.9759206798866855,
+      "pos_f1": 0.9878136200716846
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.8,
+       "node_acc": 0.9984082397003745,
+       "pos_precision": 1.0,
+       "pos_recall": 0.8877887788778878,
+       "pos_f1": 0.9405594405594405
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9760765550239234,
+      "node_acc": 0.9999000011110988,
+      "pos_precision": 1.0,
+      "pos_recall": 0.9936260623229461,
+      "pos_f1": 0.9968028419182948
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.8333333333333334,
+       "node_acc": 0.9995318352059925,
+       "pos_precision": 1.0,
+       "pos_recall": 0.966996699669967,
+       "pos_f1": 0.9832214765100671
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9760765550239234,
+      "node_acc": 0.9999111120987545,
+      "pos_precision": 1.0,
+      "pos_recall": 0.9943342776203966,
+      "pos_f1": 0.9971590909090908
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.8333333333333334,
+       "node_acc": 0.9995786516853933,
+       "pos_precision": 1.0,
+       "pos_recall": 0.9702970297029703,
+       "pos_f1": 0.9849246231155778
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    }
+   }
+  },
+  "nar_full_s1": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round3_3s/ckpt/nar_full_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7655502392344498,
+      "node_acc": 0.9968778124687504,
+      "pos_precision": 0.8340224453632605,
+      "pos_recall": 1.0,
+      "pos_f1": 0.909500805152979
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9863366336633663,
+       "pos_precision": 0.5316742081447964,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6942392909896603
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9,
+       "node_acc": 0.9998595505617978,
+       "pos_precision": 0.9901960784313726,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9950738916256158
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.99640522875817,
+       "pos_precision": 0.8012048192771084,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8896321070234113
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7799043062200957,
+      "node_acc": 0.9969555893823402,
+      "pos_precision": 0.8374851720047449,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9115558424790187
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9863366336633663,
+       "pos_precision": 0.5316742081447964,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6942392909896603
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.99640522875817,
+       "pos_precision": 0.8012048192771084,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8896321070234113
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7799043062200957,
+      "node_acc": 0.996855590493439,
+      "pos_precision": 0.8330383480825959,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9089153524299969
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9863366336633663,
+       "pos_precision": 0.5316742081447964,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6942392909896603
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.2,
+       "node_acc": 0.996078431372549,
+       "pos_precision": 0.7869822485207101,
+       "pos_recall": 1.0,
+       "pos_f1": 0.880794701986755
+      }
+     }
+    }
+   }
+  },
+  "nar_full_s2": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round3_3s/ckpt/nar_full_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    }
+   }
+  },
+  "nar_nofp_s0": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/round2_abl/ckpt/nar_nofp_s0",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8851674641148325,
+      "node_acc": 0.9992000088887901,
+      "pos_precision": 0.9514824797843666,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9751381215469613
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9962418300653595,
+       "pos_precision": 0.7940298507462686,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8851913477537438
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    }
+   }
+  },
+  "nar_nofp_s1": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/nar_nofp_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9856459330143541,
+      "node_acc": 0.9997000033332963,
+      "pos_precision": 0.9812369701181376,
+      "pos_recall": 1.0,
+      "pos_f1": 0.990529638723255
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.8666666666666667,
+       "node_acc": 0.9976237623762376,
+       "pos_precision": 0.8671586715867159,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9288537549407114
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9952153110047847,
+      "node_acc": 0.9999000011110988,
+      "pos_precision": 0.9936664320900774,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9968231556653724
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9994059405940594,
+       "pos_precision": 0.9631147540983607,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9812108559498957
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9904306220095693,
+      "node_acc": 0.9998000022221976,
+      "pos_precision": 0.9874125874125874,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9936664320900774
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.8666666666666667,
+       "node_acc": 0.9976237623762376,
+       "pos_precision": 0.8671586715867159,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9288537549407114
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    }
+   }
+  },
+  "nar_nofp_s2": {
+   "arch": "nar_mpnn",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/stagec_rigor/ckpt/nar_nofp_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9043062200956937,
+      "node_acc": 0.9980000222219753,
+      "pos_precision": 0.8869346733668342,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9400798934753661
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9881188118811881,
+       "pos_precision": 0.5662650602409639,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7230769230769232
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9998366013071895,
+       "pos_precision": 0.9888475836431226,
+       "pos_recall": 1.0,
+       "pos_f1": 0.994392523364486
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9186602870813397,
+      "node_acc": 0.998300018888679,
+      "pos_precision": 0.9022364217252397,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9486059791736647
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.3,
+       "node_acc": 0.9875247524752475,
+       "pos_precision": 0.5542452830188679,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7132018209408194
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.9138755980861244,
+      "node_acc": 0.9982000199997778,
+      "pos_precision": 0.8970775095298602,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9457468184862693
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9881188118811881,
+       "pos_precision": 0.5662650602409639,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7230769230769232
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9998366013071895,
+       "pos_precision": 0.9888475836431226,
+       "pos_recall": 1.0,
+       "pos_f1": 0.994392523364486
+      }
+     }
+    }
+   }
+  },
+  "cv2_full_s0_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "remote_out/abl_cv2_full",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8564593301435407,
+      "node_acc": 0.9985000166664815,
+      "pos_precision": 0.9127343244990304,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9543764785400474
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7333333333333333,
+       "node_acc": 0.9952475247524752,
+       "pos_precision": 0.7654723127035831,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8671586715867159
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9951525054466231,
+       "pos_precision": 0.7492957746478873,
+       "pos_recall": 1.0,
+       "pos_f1": 0.856682769726248
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8325358851674641,
+      "node_acc": 0.9977666914812058,
+      "pos_precision": 0.8753874767513949,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9335537190082644
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7666666666666667,
+       "node_acc": 0.9958415841584158,
+       "pos_precision": 0.7885906040268457,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8818011257035648
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9932461873638344,
+       "pos_precision": 0.6820512820512821,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8109756097560976
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.84688995215311,
+      "node_acc": 0.9981555760491551,
+      "pos_precision": 0.8948035487959443,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9444816053511705
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.7,
+       "node_acc": 0.995049504950495,
+       "pos_precision": 0.7580645161290323,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8623853211009175
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9947712418300654,
+       "pos_precision": 0.7348066298342542,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8471337579617835
+      }
+     }
+    }
+   }
+  },
+  "cv2_full_s1_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/cv2_seeds/ckpt/cv2_full_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7751196172248804,
+      "node_acc": 0.9959111565427051,
+      "pos_precision": 0.7932584269662921,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8847117794486216
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.9885148514851485,
+       "pos_precision": 0.5745721271393643,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7298136645962734
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 0.9967105263157895,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9983525535420099
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9901416122004357,
+       "pos_precision": 0.5950782997762863,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7461430575035063
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7942583732057417,
+      "node_acc": 0.9962222641970645,
+      "pos_precision": 0.8059360730593608,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8925410872313527
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.36666666666666664,
+       "node_acc": 0.9895709570957095,
+       "pos_precision": 0.5979643765903307,
+       "pos_recall": 1.0,
+       "pos_f1": 0.748407643312102
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 0.9967105263157895,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9983525535420099
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.990686274509804,
+       "pos_precision": 0.6086956521739131,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7567567567567568
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8086124401913876,
+      "node_acc": 0.9964444839501784,
+      "pos_precision": 0.815242494226328,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8982188295165395
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4666666666666667,
+       "node_acc": 0.9928712871287129,
+       "pos_precision": 0.685131195335277,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8131487889273357
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 0.9967105263157895,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9983525535420099
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9905228758169935,
+       "pos_precision": 0.6045454545454545,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7535410764872521
+      }
+     }
+    }
+   }
+  },
+  "cv2_full_s2_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.05,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/cv2_seeds/ckpt/cv2_full_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.6746411483253588,
+      "node_acc": 0.9938000688881234,
+      "pos_precision": 0.7166074149314373,
+      "pos_recall": 0.9992917847025495,
+      "pos_f1": 0.8346643005028098
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.5,
+       "node_acc": 0.9987827715355805,
+       "pos_precision": 0.9207317073170732,
+       "pos_recall": 0.9966996699669967,
+       "pos_f1": 0.9572107765451664
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7368421052631579,
+      "node_acc": 0.9940222886412373,
+      "pos_precision": 0.7241025641025641,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8399762046400953
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7368421052631579,
+      "node_acc": 0.9940222886412373,
+      "pos_precision": 0.7241025641025641,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8399762046400953
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.980990099009901,
+       "pos_precision": 0.44933078393881454,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6200527704485488
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    }
+   }
+  },
+  "cv2_nofp_s0_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "remote_out/abl_cv2_no_fp",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7703349282296651,
+      "node_acc": 0.9966889256786036,
+      "pos_precision": 0.8261124121779859,
+      "pos_recall": 0.9992917847025495,
+      "pos_f1": 0.9044871794871794
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9859405940594059,
+       "pos_precision": 0.5245535714285714,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6881405563689604
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9333333333333333,
+       "node_acc": 0.9999063670411985,
+       "pos_precision": 0.9966996699669967,
+       "pos_recall": 0.9966996699669967,
+       "pos_f1": 0.9966996699669967
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.2,
+       "node_acc": 0.9941721132897603,
+       "pos_precision": 0.7131367292225201,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8325508607198748
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7655502392344498,
+      "node_acc": 0.9966222597526694,
+      "pos_precision": 0.8228438228438228,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9028132992327366
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9861386138613861,
+       "pos_precision": 0.5280898876404494,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6911764705882353
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 0.9967105263157895,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9983525535420099
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.9960239651416122,
+       "pos_precision": 0.7846607669616519,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8793388429752066
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7799043062200957,
+      "node_acc": 0.9966555927156365,
+      "pos_precision": 0.8242848803269118,
+      "pos_recall": 1.0,
+      "pos_f1": 0.90368
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9863366336633663,
+       "pos_precision": 0.5316742081447964,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6942392909896603
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.9666666666666667,
+       "node_acc": 0.9999531835205993,
+       "pos_precision": 0.9967105263157895,
+       "pos_recall": 1.0,
+       "pos_f1": 0.9983525535420099
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9950980392156863,
+       "pos_precision": 0.7471910112359551,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8553054662379421
+      }
+     }
+    }
+   }
+  },
+  "cv2_nofp_s1_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/cv2_seeds/ckpt/cv2_nofp_s1",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.6555023923444976,
+      "node_acc": 0.9913778735791825,
+      "pos_precision": 0.6453382084095064,
+      "pos_recall": 1.0,
+      "pos_f1": 0.7844444444444445
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.9811881188118812,
+       "pos_precision": 0.4519230769230769,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6225165562913908
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9878277153558053,
+       "pos_precision": 0.5381882770870338,
+       "pos_recall": 1.0,
+       "pos_f1": 0.6997690531177829
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.6650717703349283,
+      "node_acc": 0.9917445361718203,
+      "pos_precision": 0.6552204176334107,
+      "pos_recall": 1.0,
+      "pos_f1": 0.7917017101205495
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.03333333333333333,
+       "node_acc": 0.9813861386138614,
+       "pos_precision": 0.45454545454545453,
+       "pos_recall": 1.0,
+       "pos_f1": 0.625
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.5,
+       "node_acc": 0.9908707865168539,
+       "pos_precision": 0.608433734939759,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7565543071161048
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.6555023923444976,
+      "node_acc": 0.9915667603693292,
+      "pos_precision": 0.6503915246430216,
+      "pos_recall": 1.0,
+      "pos_f1": 0.7881663410549818
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.0,
+       "node_acc": 0.9813861386138614,
+       "pos_precision": 0.45454545454545453,
+       "pos_recall": 1.0,
+       "pos_f1": 0.625
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 0.36666666666666664,
+       "node_acc": 0.988436329588015,
+       "pos_precision": 0.5509090909090909,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7104337631887456
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9863834422657952,
+       "pos_precision": 0.5155038759689923,
+       "pos_recall": 1.0,
+       "pos_f1": 0.680306905370844
+      }
+     }
+    }
+   }
+  },
+  "cv2_nofp_s2_4k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.0,
+   "steps": 4000,
+   "ckpt_path": "kaggle_out/cv2_seeds/ckpt/cv2_nofp_s2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8133971291866029,
+      "node_acc": 0.9972222530860768,
+      "pos_precision": 0.8495788206979543,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9186727391021471
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4666666666666667,
+       "node_acc": 0.9910891089108911,
+       "pos_precision": 0.6351351351351351,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7768595041322314
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9952069716775599,
+       "pos_precision": 0.751412429378531,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8580645161290322
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8133971291866029,
+      "node_acc": 0.9971000322218642,
+      "pos_precision": 0.8439928272564255,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9153970826580227
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.43333333333333335,
+       "node_acc": 0.9900990099009901,
+       "pos_precision": 0.6103896103896104,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7580645161290321
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.23333333333333334,
+       "node_acc": 0.9935729847494553,
+       "pos_precision": 0.6927083333333334,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8184615384615385
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8038277511961722,
+      "node_acc": 0.9971111432095199,
+      "pos_precision": 0.8444976076555024,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9156939040207522
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.6666666666666666,
+       "node_acc": 0.994059405940594,
+       "pos_precision": 0.7230769230769231,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8392857142857142
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.3,
+       "node_acc": 0.9954248366013072,
+       "pos_precision": 0.76,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8636363636363636
+      }
+     }
+    }
+   }
+  },
+  "canvas_v2_12k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.05,
+   "steps": 12000,
+   "ckpt_path": "remote_out/canvas_v2",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8803827751196173,
+      "node_acc": 0.9991666759258231,
+      "pos_precision": 0.9495628782784129,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9741290100034494
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.16666666666666666,
+       "node_acc": 0.9959150326797386,
+       "pos_precision": 0.7800586510263929,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8764415156507414
+      }
+     }
+    }
+   }
+  },
+  "cv2_nofp_12k": {
+   "arch": "canvas_v2",
+   "fp_weight": 0.0,
+   "steps": 12000,
+   "ckpt_path": "remote_out/cv2_nofp_12k",
+   "modes": {
+    "std": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8133971291866029,
+      "node_acc": 0.997144476172487,
+      "pos_precision": 0.8460155781905333,
+      "pos_recall": 1.0,
+      "pos_f1": 0.916585524180461
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.43333333333333335,
+       "node_acc": 0.9928712871287129,
+       "pos_precision": 0.685131195335277,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8131487889273357
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.3333333333333333,
+       "node_acc": 0.9944444444444445,
+       "pos_precision": 0.7228260869565217,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8391167192429022
+      }
+     }
+    },
+    "sc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.8325358851674641,
+      "node_acc": 0.9979889112343197,
+      "pos_precision": 0.8863779033270559,
+      "pos_recall": 1.0,
+      "pos_f1": 0.9397670549084859
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4,
+       "node_acc": 0.9900990099009901,
+       "pos_precision": 0.6103896103896104,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7580645161290321
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.2,
+       "node_acc": 0.9934095860566449,
+       "pos_precision": 0.6873385012919897,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8147013782542114
+      }
+     }
+    },
+    "resc": {
+     "overall": {
+      "n_tasks": 209,
+      "nodes": 634,
+      "exact_match": 0.7703349282296651,
+      "node_acc": 0.9964778169131454,
+      "pos_precision": 0.816657027183343,
+      "pos_recall": 1.0,
+      "pos_f1": 0.8990767271569564
+     },
+     "per_repo": {
+      "loopdiff-lab": {
+       "n_tasks": 30,
+       "nodes": 634,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "click": {
+       "n_tasks": 30,
+       "nodes": 505,
+       "exact_match": 0.4,
+       "node_acc": 0.9904950495049505,
+       "pos_precision": 0.6200527704485488,
+       "pos_recall": 1.0,
+       "pos_f1": 0.7654723127035831
+      },
+      "h11": {
+       "n_tasks": 29,
+       "nodes": 89,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "charset_normalizer": {
+       "n_tasks": 30,
+       "nodes": 136,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "dateutil": {
+       "n_tasks": 30,
+       "nodes": 315,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jinja2": {
+       "n_tasks": 30,
+       "nodes": 712,
+       "exact_match": 1.0,
+       "node_acc": 1.0,
+       "pos_precision": 1.0,
+       "pos_recall": 1.0,
+       "pos_f1": 1.0
+      },
+      "jsonschema": {
+       "n_tasks": 30,
+       "nodes": 612,
+       "exact_match": 0.26666666666666666,
+       "node_acc": 0.9934640522875817,
+       "pos_precision": 0.689119170984456,
+       "pos_recall": 1.0,
+       "pos_f1": 0.8159509202453987
+      }
+     }
+    }
+   }
+  }
+ },
+ "group_summaries": {
+  "ff_gt_4k": {
+   "seeds": [
+    "ff_gt_s0",
+    "ff_gt_s1",
+    "ff_gt_s2"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.7496012759170654,
+      "std": 0.08981121674833224,
+      "values": [
+       0.645933014354067,
+       0.8038277511961722,
+       0.7990430622009569
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9964370766250745,
+      "std": 0.0010431515320557178,
+      "values": [
+       0.9952778302463305,
+       0.9967333696292263,
+       0.9973000299996667
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8567342180538199,
+      "std": 0.05127896294354887,
+      "values": [
+       0.8003651856360317,
+       0.869220607661823,
+       0.9006168608636053
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9313031161473088,
+      "std": 0.0007082152974504097,
+      "values": [
+       0.9313031161473088,
+       0.9320113314447592,
+       0.9305949008498584
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8919219432406288,
+      "std": 0.028022190053410195,
+      "values": [
+       0.8608837970540097,
+       0.8995215311004785,
+       0.9153605015673982
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.7496012759170654,
+      "std": 0.08981121674833224,
+      "values": [
+       0.645933014354067,
+       0.8038277511961722,
+       0.7990430622009569
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9964370766250745,
+      "std": 0.0010431515320557178,
+      "values": [
+       0.9952778302463305,
+       0.9967333696292263,
+       0.9973000299996667
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8567342180538199,
+      "std": 0.05127896294354887,
+      "values": [
+       0.8003651856360317,
+       0.869220607661823,
+       0.9006168608636053
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9313031161473088,
+      "std": 0.0007082152974504097,
+      "values": [
+       0.9313031161473088,
+       0.9320113314447592,
+       0.9305949008498584
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8919219432406288,
+      "std": 0.028022190053410195,
+      "values": [
+       0.8608837970540097,
+       0.8995215311004785,
+       0.9153605015673982
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.7496012759170654,
+      "std": 0.08981121674833224,
+      "values": [
+       0.645933014354067,
+       0.8038277511961722,
+       0.7990430622009569
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9964370766250745,
+      "std": 0.0010431515320557178,
+      "values": [
+       0.9952778302463305,
+       0.9967333696292263,
+       0.9973000299996667
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8567342180538199,
+      "std": 0.05127896294354887,
+      "values": [
+       0.8003651856360317,
+       0.869220607661823,
+       0.9006168608636053
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9313031161473088,
+      "std": 0.0007082152974504097,
+      "values": [
+       0.9313031161473088,
+       0.9320113314447592,
+       0.9305949008498584
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8919219432406288,
+      "std": 0.028022190053410195,
+      "values": [
+       0.8608837970540097,
+       0.8995215311004785,
+       0.9153605015673982
+      ]
+     }
+    }
+   }
+  },
+  "dt_full_4k": {
+   "seeds": [
+    "dt_full_s0",
+    "dt_full_s1",
+    "dt_full_s2"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.8676236044657096,
+      "std": 0.06906103698440497,
+      "values": [
+       0.9473684210526315,
+       0.8277511961722488,
+       0.8277511961722488
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9977778024688616,
+      "std": 0.0013548572692938846,
+      "values": [
+       0.9993333407406584,
+       0.996855590493439,
+       0.997144476172487
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8814644695232703,
+      "std": 0.07258789279391911,
+      "values": [
+       0.9649243466299863,
+       0.8330383480825959,
+       0.8464307138572286
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.997639282341832,
+      "std": 0.003493543103623412,
+      "values": [
+       0.9936260623229461,
+       1.0,
+       0.9992917847025495
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9348371975294222,
+      "std": 0.03849114174006539,
+      "values": [
+       0.9790648988136776,
+       0.9089153524299969,
+       0.9165313413445922
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.8771929824561404,
+      "std": 0.0823652397682638,
+      "values": [
+       0.9712918660287081,
+       0.8421052631578947,
+       0.8181818181818182
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9976963218927196,
+      "std": 0.0015703223490207815,
+      "values": [
+       0.9995000055554938,
+       0.9969555893823402,
+       0.9966333707403251
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8770716145333523,
+      "std": 0.08113954619590863,
+      "values": [
+       0.9704060564349621,
+       0.8374851720047449,
+       0.8233236151603499
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9995278564683664,
+      "std": 0.0008177765852544098,
+      "values": [
+       0.9985835694050992,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9329836836356272,
+      "std": 0.044635929133365455,
+      "values": [
+       0.9842931937172775,
+       0.9115558424790187,
+       0.9031020147105852
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.8771929824561403,
+      "std": 0.07417554037788511,
+      "values": [
+       0.9617224880382775,
+       0.84688995215311,
+       0.8229665071770335
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9977148402054792,
+      "std": 0.0013546902064017566,
+      "values": [
+       0.99927778580238,
+       0.9969889223453072,
+       0.9968778124687504
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8767435344593518,
+      "std": 0.06974747294437027,
+      "values": [
+       0.9572301425661914,
+       0.8389780154486037,
+       0.8340224453632605
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9995278564683664,
+      "std": 0.0008177765852544098,
+      "values": [
+       0.9985835694050992,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.933136631426784,
+      "std": 0.038421642873281495,
+      "values": [
+       0.9774696707105719,
+       0.9124394184168013,
+       0.909500805152979
+      ]
+     }
+    }
+   }
+  },
+  "dt_nofp_4k": {
+   "seeds": [
+    "dt_nofp_s0",
+    "dt_nofp_s1",
+    "dt_nofp_s2"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.8038277511961723,
+      "std": 0.0674963444003152,
+      "values": [
+       0.7320574162679426,
+       0.8133971291866029,
+       0.8660287081339713
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9962815227978948,
+      "std": 0.002552538328643511,
+      "values": [
+       0.9940111776535816,
+       0.9957889356784925,
+       0.9990444550616104
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8205114579466378,
+      "std": 0.11599871494854727,
+      "values": [
+       0.72396100564392,
+       0.7883863763260748,
+       0.9491869918699187
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9971671388101983,
+      "std": 0.004307905474715442,
+      "values": [
+       0.9992917847025495,
+       1.0,
+       0.9922096317280453
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8971753666634541,
+      "std": 0.06666112119651889,
+      "values": [
+       0.8396310621838737,
+       0.8816734311582891,
+       0.9702216066481995
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.8022328548644339,
+      "std": 0.07448353702606454,
+      "values": [
+       0.7320574162679426,
+       0.7942583732057417,
+       0.8803827751196173
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9961889312340975,
+      "std": 0.0027067059216826775,
+      "values": [
+       0.9938778458017133,
+       0.9955222719747558,
+       0.9991666759258231
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8156104978895473,
+      "std": 0.11965579972825305,
+      "values": [
+       0.7193071828833418,
+       0.7779614325068871,
+       0.9495628782784129
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.895328652582533,
+      "std": 0.07088928938822446,
+      "values": [
+       0.8367407407407407,
+       0.8751162070034088,
+       0.9741290100034494
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.8038277511961723,
+      "std": 0.06950162223126295,
+      "values": [
+       0.7368421052631579,
+       0.7990430622009569,
+       0.8755980861244019
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9963555960489328,
+      "std": 0.002556879444997065,
+      "values": [
+       0.9940222886412373,
+       0.9959556004933279,
+       0.9990888990122332
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8228239778239779,
+      "std": 0.11515190901196283,
+      "values": [
+       0.7241025641025641,
+       0.795045045045045,
+       0.9493243243243243
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9983474976392824,
+      "std": 0.0028622180483904663,
+      "values": [
+       1.0,
+       1.0,
+       0.9950424929178471
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8991479854294354,
+      "std": 0.06683874810091334,
+      "values": [
+       0.8399762046400953,
+       0.8858218318695107,
+       0.9716459197787
+      ]
+     }
+    }
+   }
+  },
+  "nar_full_4k": {
+   "seeds": [
+    "nar_full_s0",
+    "nar_full_s1",
+    "nar_full_s2"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.8724082934609251,
+      "std": 0.1031023691157511,
+      "values": [
+       0.9712918660287081,
+       0.7655502392344498,
+       0.8803827751196173
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9985555716047599,
+      "std": 0.0014707271507546995,
+      "values": [
+       0.9996222264197064,
+       0.9968778124687504,
+       0.9991666759258231
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9278617745472245,
+      "std": 0.08509019090448564,
+      "values": [
+       1.0,
+       0.8340224453632605,
+       0.9495628782784129
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9919735599622285,
+      "std": 0.013902201949325286,
+      "values": [
+       0.9759206798866855,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9571478117427045,
+      "std": 0.04182696577449656,
+      "values": [
+       0.9878136200716846,
+       0.909500805152979,
+       0.9741290100034494
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.8787878787878788,
+      "std": 0.09809584889749143,
+      "values": [
+       0.9760765550239234,
+       0.7799043062200957,
+       0.8803827751196173
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9986740888064207,
+      "std": 0.0015327660159866717,
+      "values": [
+       0.9999000011110988,
+       0.9969555893823402,
+       0.9991666759258231
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9290160167610525,
+      "std": 0.08318291572337448,
+      "values": [
+       1.0,
+       0.8374851720047449,
+       0.9495628782784129
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9978753541076487,
+      "std": 0.00367999463364494,
+      "values": [
+       0.9936260623229461,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.960829231466921,
+      "std": 0.04415230243362756,
+      "values": [
+       0.9968028419182948,
+       0.9115558424790187,
+       0.9741290100034494
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.8787878787878788,
+      "std": 0.09809584889749143,
+      "values": [
+       0.9760765550239234,
+       0.7799043062200957,
+       0.8803827751196173
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9986444595060054,
+      "std": 0.0015932939345842004,
+      "values": [
+       0.9999111120987545,
+       0.996855590493439,
+       0.9991666759258231
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9275337421203362,
+      "std": 0.08563299850320792,
+      "values": [
+       1.0,
+       0.8330383480825959,
+       0.9495628782784129
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9981114258734656,
+      "std": 0.0032711063410177034,
+      "values": [
+       0.9943342776203966,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9600678177808457,
+      "std": 0.04577146698798761,
+      "values": [
+       0.9971590909090908,
+       0.9089153524299969,
+       0.9741290100034494
+      ]
+     }
+    }
+   }
+  },
+  "nar_nofp_4k": {
+   "seeds": [
+    "nar_nofp_s0",
+    "nar_nofp_s1",
+    "nar_nofp_s2"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.9250398724082934,
+      "std": 0.05335160664649999,
+      "values": [
+       0.8851674641148325,
+       0.9856459330143541,
+       0.9043062200956937
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9989666781480205,
+      "std": 0.000873679787252266,
+      "values": [
+       0.9992000088887901,
+       0.9997000033332963,
+       0.9980000222219753
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9398847077564462,
+      "std": 0.04820904510723516,
+      "values": [
+       0.9514824797843666,
+       0.9812369701181376,
+       0.8869346733668342
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9685825512485274,
+      "std": 0.025855866362346113,
+      "values": [
+       0.9751381215469613,
+       0.990529638723255,
+       0.9400798934753661
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.9314194577352471,
+      "std": 0.058469865326390265,
+      "values": [
+       0.8803827751196173,
+       0.9952153110047847,
+       0.9186602870813397
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9991222319752003,
+      "std": 0.0008009164916363195,
+      "values": [
+       0.9991666759258231,
+       0.9999000011110988,
+       0.998300018888679
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9484885773645767,
+      "std": 0.04572447146407149,
+      "values": [
+       0.9495628782784129,
+       0.9936664320900774,
+       0.9022364217252397
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9731860482808289,
+      "std": 0.024122415090862416,
+      "values": [
+       0.9741290100034494,
+       0.9968231556653724,
+       0.9486059791736647
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.9282296650717704,
+      "std": 0.05641065130407458,
+      "values": [
+       0.8803827751196173,
+       0.9904306220095693,
+       0.9138755980861244
+      ]
+     },
+     "node_acc": {
+      "mean": 0.999055566049266,
+      "std": 0.0008057573031106718,
+      "values": [
+       0.9991666759258231,
+       0.9998000022221976,
+       0.9982000199997778
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.9446843250736201,
+      "std": 0.045364708585513835,
+      "values": [
+       0.9495628782784129,
+       0.9874125874125874,
+       0.8970775095298602
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.9711807535265987,
+      "std": 0.02409546646517842,
+      "values": [
+       0.9741290100034494,
+       0.9936664320900774,
+       0.9457468184862693
+      ]
+     }
+    }
+   }
+  },
+  "cv2_full_4k": {
+   "seeds": [
+    "cv2_full_s0_4k",
+    "cv2_full_s1_4k",
+    "cv2_full_s2_4k"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.7687400318979267,
+      "std": 0.09107682000171764,
+      "values": [
+       0.8564593301435407,
+       0.7751196172248804,
+       0.6746411483253588
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9960704140324367,
+      "std": 0.0023540177337585707,
+      "values": [
+       0.9985000166664815,
+       0.9959111565427051,
+       0.9938000688881234
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.80753338879892,
+      "std": 0.09883962801238146,
+      "values": [
+       0.9127343244990304,
+       0.7932584269662921,
+       0.7166074149314373
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9997639282341831,
+      "std": 0.00040888829262723694,
+      "values": [
+       1.0,
+       1.0,
+       0.9992917847025495
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8912508528304929,
+      "std": 0.06012338150108441,
+      "values": [
+       0.9543764785400474,
+       0.8847117794486216,
+       0.8346643005028098
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.787878787878788,
+      "std": 0.048164812984183444,
+      "values": [
+       0.8325358851674641,
+       0.7942583732057417,
+       0.7368421052631579
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9960037481065025,
+      "std": 0.0018817412463903846,
+      "values": [
+       0.9977666914812058,
+       0.9962222641970645,
+       0.9940222886412373
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.8018087046377733,
+      "std": 0.0757268616565927,
+      "values": [
+       0.8753874767513949,
+       0.8059360730593608,
+       0.7241025641025641
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8886903369599041,
+      "std": 0.046907451509019586,
+      "values": [
+       0.9335537190082644,
+       0.8925410872313527,
+       0.8399762046400953
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.7974481658692185,
+      "std": 0.05586692149325996,
+      "values": [
+       0.84688995215311,
+       0.8086124401913876,
+       0.7368421052631579
+      ]
+     },
+     "node_acc": {
+      "mean": 0.996207449546857,
+      "std": 0.002076813708636696,
+      "values": [
+       0.9981555760491551,
+       0.9964444839501784,
+       0.9940222886412373
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.811382869041612,
+      "std": 0.08541591815198891,
+      "values": [
+       0.8948035487959443,
+       0.815242494226328,
+       0.7241025641025641
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8942255465026018,
+      "std": 0.05236701658837991,
+      "values": [
+       0.9444816053511705,
+       0.8982188295165395,
+       0.8399762046400953
+      ]
+     }
+    }
+   }
+  },
+  "cv2_nofp_4k": {
+   "seeds": [
+    "cv2_nofp_s0_4k",
+    "cv2_nofp_s1_4k",
+    "cv2_nofp_s2_4k"
+   ],
+   "modes": {
+    "std": {
+     "exact_match": {
+      "mean": 0.7464114832535885,
+      "std": 0.08162067994847841,
+      "values": [
+       0.7703349282296651,
+       0.6555023923444976,
+       0.8133971291866029
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9950963507812877,
+      "std": 0.0032313176968262057,
+      "values": [
+       0.9966889256786036,
+       0.9913778735791825,
+       0.9972222530860768
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.7736764804284822,
+      "std": 0.11176180980468679,
+      "values": [
+       0.8261124121779859,
+       0.6453382084095064,
+       0.8495788206979543
+      ]
+     },
+     "pos_recall": {
+      "mean": 0.9997639282341831,
+      "std": 0.00040888829262723694,
+      "values": [
+       0.9992917847025495,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8692014543445903,
+      "std": 0.07374361376287111,
+      "values": [
+       0.9044871794871794,
+       0.7844444444444445,
+       0.9186727391021471
+      ]
+     }
+    },
+    "sc": {
+     "exact_match": {
+      "mean": 0.7480063795853269,
+      "std": 0.07570299385203073,
+      "values": [
+       0.7655502392344498,
+       0.6650717703349283,
+       0.8133971291866029
+      ]
+     },
+     "node_acc": {
+      "mean": 0.995155609382118,
+      "std": 0.002963719279484427,
+      "values": [
+       0.9966222597526694,
+       0.9917445361718203,
+       0.9971000322218642
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.7740190225778864,
+      "std": 0.10342461747319288,
+      "values": [
+       0.8228438228438228,
+       0.6552204176334107,
+       0.8439928272564255
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.869970697337103,
+      "std": 0.06807432461106303,
+      "values": [
+       0.9028132992327366,
+       0.7917017101205495,
+       0.9153970826580227
+      ]
+     }
+    },
+    "resc": {
+     "exact_match": {
+      "mean": 0.7464114832535884,
+      "std": 0.07963309558417817,
+      "values": [
+       0.7799043062200957,
+       0.6555023923444976,
+       0.8038277511961722
+      ]
+     },
+     "node_acc": {
+      "mean": 0.9951111654314951,
+      "std": 0.0030779842424304648,
+      "values": [
+       0.9966555927156365,
+       0.9915667603693292,
+       0.9971111432095199
+      ]
+     },
+     "pos_precision": {
+      "mean": 0.7730580042084787,
+      "std": 0.10671193697638515,
+      "values": [
+       0.8242848803269118,
+       0.6503915246430216,
+       0.8444976076555024
+      ]
+     },
+     "pos_recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     },
+     "pos_f1": {
+      "mean": 0.8691800816919114,
+      "std": 0.07041663937909652,
+      "values": [
+       0.90368,
+       0.7881663410549818,
+       0.9156939040207522
+      ]
+     }
+    }
+   }
+  }
+ }
+}

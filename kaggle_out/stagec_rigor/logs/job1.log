@@ -1,0 +1,162 @@
+DONE RC0=0 RC1=0
+==> /kaggle/working/logs/dt_full_s0.log <==
+maze: (60000, 64) in 0.5s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+dt_recall (d=204) params: 2.14M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.05)
+step 500/4000 maze=0.5232 add=1.0808 deps=0.3616 code_impact=0.3629 fp=0.0419 | 217 samples/s eta 69.0m
+step 1000/4000 maze=0.3795 add=0.0897 deps=0.1722 code_impact=0.0646 fp=0.0306 | 218 samples/s eta 58.7m
+step 1500/4000 maze=0.3661 add=0.0362 deps=0.0030 code_impact=0.0172 fp=0.0271 | 217 samples/s eta 49.1m
+step 2000/4000 maze=0.2965 add=0.0006 deps=0.0006 code_impact=0.0075 fp=0.0151 | 216 samples/s eta 39.5m
+step 2500/4000 maze=0.2594 add=0.0003 deps=0.0006 code_impact=0.0005 fp=0.0119 | 216 samples/s eta 29.6m
+step 3000/4000 maze=0.0787 add=0.0002 deps=0.0004 code_impact=0.0007 fp=0.0136 | 214 samples/s eta 19.9m
+step 3500/4000 maze=0.0235 add=0.0003 deps=0.0005 code_impact=0.0001 fp=0.0027 | 214 samples/s eta 10.0m
+step 4000/4000 maze=0.0204 add=0.0001 deps=0.0003 code_impact=0.0001 fp=0.0077 | 214 samples/s eta 0.0m
+saved /kaggle/working/ckpt/dt_full_s0.pt (4793.9s)
+
+==> /kaggle/working/logs/dt_nofp_s1.log <==
+deps|128|resc        nodes= 128 r16=0.56 r32=0.66 r64=0.69 r128=0.65 r256=0.67 r512=0.67 | halt=0.71@148 (42.2s)
+deps|256             nodes= 256 r16=0.10 r32=0.29 r64=0.33 r128=0.33 r256=0.33 r512=0.32 | halt=0.34@338 (82.2s)
+deps|256|sc          nodes= 256 r16=0.07 r32=0.37 r64=0.36 r128=0.36 r256=0.38 r512=0.34 | halt=0.36@319 (82.8s)
+deps|256|resc        nodes= 256 r16=0.10 r32=0.37 r64=0.35 r128=0.36 r256=0.34 r512=0.35 | halt=0.38@319 (84.5s)
+deps|512             nodes= 512 r16=0.00 r32=0.03 r64=0.09 r128=0.11 r256=0.10 r512=0.10 | halt=0.12@454 (165.4s)
+deps|512|sc          nodes= 512 r16=0.01 r32=0.12 r64=0.12 r128=0.13 r256=0.12 r512=0.12 | halt=0.12@433 (167.6s)
+deps|512|resc        nodes= 512 r16=0.00 r32=0.13 r64=0.12 r128=0.14 r256=0.14 r512=0.14 | halt=0.14@432 (170.0s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.2s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.3s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.4s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.2s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.2s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.2s)
+code_impact|64       nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.3s)
+code_impact|64|sc    nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.6s)
+code_impact|64|resc  nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.4s)
+code_impact|64 clamp+inpaint: draft=0.72 no_clamp=1.00 clamp=1.00
+code_impact|128      nodes= 128 r16=0.94 r32=0.95 r64=0.96 r128=0.95 r256=0.96 r512=0.97 | halt=0.97@36 (41.2s)
+code_impact|128|sc   nodes= 128 r16=0.95 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.96 | halt=0.97@35 (41.2s)
+code_impact|128|resc nodes= 128 r16=0.94 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.96 | halt=0.97@35 (41.9s)
+code_impact|128 clamp+inpaint: draft=0.28 no_clamp=0.95 clamp=0.97
+code_impact|256      nodes= 256 r16=0.49 r32=0.56 r64=0.58 r128=0.55 r256=0.58 r512=0.54 | halt=0.66@208 (82.9s)
+code_impact|256|sc   nodes= 256 r16=0.48 r32=0.64 r64=0.66 r128=0.69 r256=0.67 r512=0.63 | halt=0.67@181 (83.7s)
+code_impact|256|resc nodes= 256 r16=0.51 r32=0.66 r64=0.67 r128=0.66 r256=0.65 r512=0.64 | halt=0.68@169 (85.5s)
+wrote /kaggle/working/ckpt/dt_nofp_s1_eval.json
+
+==> /kaggle/working/logs/dt_nofp_s2.log <==
+deps|128|resc        nodes= 128 r16=0.77 r32=0.95 r64=0.97 r128=0.97 r256=0.95 r512=0.97 | halt=0.97@32 (42.1s)
+deps|256             nodes= 256 r16=0.40 r32=0.41 r64=0.45 r128=0.41 r256=0.43 r512=0.43 | halt=0.47@205 (82.5s)
+deps|256|sc          nodes= 256 r16=0.37 r32=0.55 r64=0.55 r128=0.55 r256=0.55 r512=0.55 | halt=0.56@191 (83.3s)
+deps|256|resc        nodes= 256 r16=0.41 r32=0.54 r64=0.55 r128=0.55 r256=0.56 r512=0.55 | halt=0.57@201 (85.4s)
+deps|512             nodes= 512 r16=0.12 r32=0.15 r64=0.14 r128=0.14 r256=0.14 r512=0.14 | halt=0.15@322 (166.6s)
+deps|512|sc          nodes= 512 r16=0.12 r32=0.17 r64=0.20 r128=0.18 r256=0.18 r512=0.19 | halt=0.18@345 (167.0s)
+deps|512|resc        nodes= 512 r16=0.12 r32=0.20 r64=0.21 r128=0.20 r256=0.21 r512=0.20 | halt=0.21@359 (169.5s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.3s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.8s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.4s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.2s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.2s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.3s)
+code_impact|64       nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.2s)
+code_impact|64|sc    nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.4s)
+code_impact|64|resc  nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (20.4s)
+code_impact|64 clamp+inpaint: draft=0.81 no_clamp=1.00 clamp=1.00
+code_impact|128      nodes= 128 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@24 (41.2s)
+code_impact|128|sc   nodes= 128 r16=0.97 r32=0.97 r64=0.98 r128=0.98 r256=0.98 r512=0.98 | halt=0.98@26 (41.1s)
+code_impact|128|resc nodes= 128 r16=0.97 r32=0.98 r64=0.98 r128=0.98 r256=0.98 r512=0.98 | halt=0.98@27 (41.5s)
+code_impact|128 clamp+inpaint: draft=0.43 no_clamp=0.97 clamp=0.98
+code_impact|256      nodes= 256 r16=0.69 r32=0.67 r64=0.70 r128=0.69 r256=0.68 r512=0.69 | halt=0.70@132 (83.2s)
+code_impact|256|sc   nodes= 256 r16=0.67 r32=0.81 r64=0.86 r128=0.85 r256=0.85 r512=0.84 | halt=0.86@89 (83.2s)
+code_impact|256|resc nodes= 256 r16=0.69 r32=0.81 r64=0.84 r128=0.85 r256=0.85 r512=0.85 | halt=0.88@77 (84.8s)
+wrote /kaggle/working/ckpt/dt_nofp_s2_eval.json
+
+==> /kaggle/working/logs/ff_gt_s0.log <==
+maze: (60000, 64) in 0.7s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+ff_gt (d=198) params: 2.10M on cuda (amp=auto->False, compile=False, ckpt=False, maxpool=True, gate=True, fp_w=0.05)
+step 500/4000 maze=0.3843 add=0.8095 deps=0.3525 code_impact=0.3425 fp=0.1271 | 246 samples/s eta 60.7m
+step 1000/4000 maze=0.3509 add=0.1379 deps=0.0457 code_impact=0.0890 fp=0.1308 | 249 samples/s eta 51.3m
+step 1500/4000 maze=0.3447 add=0.0094 deps=0.0383 code_impact=0.0590 fp=0.1477 | 250 samples/s eta 42.7m
+step 2000/4000 maze=0.2922 add=0.0035 deps=0.0284 code_impact=0.0185 fp=0.0862 | 249 samples/s eta 34.3m
+step 2500/4000 maze=0.2399 add=0.0186 deps=0.0205 code_impact=0.0142 fp=0.0356 | 249 samples/s eta 25.7m
+step 3000/4000 maze=0.2096 add=0.0019 deps=0.0183 code_impact=0.0141 fp=0.0879 | 245 samples/s eta 17.4m
+step 3500/4000 maze=0.1898 add=0.0017 deps=0.0184 code_impact=0.0126 fp=0.0298 | 244 samples/s eta 8.7m
+step 4000/4000 maze=0.1925 add=0.0009 deps=0.0177 code_impact=0.0120 fp=0.0356 | 245 samples/s eta 0.0m
+saved /kaggle/working/ckpt/ff_gt_s0.pt (4179.7s)
+
+==> /kaggle/working/logs/job0.log <==
+POOLS READY in 65.8s
+
+==> /kaggle/working/logs/job1.log <==
+DONE RC0=0 RC1=0
+
+==> /kaggle/working/logs/nar_full_s0.log <==
+maze: (60000, 64) in 0.5s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+nar_mpnn (d=204) params: 2.12M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.05)
+step 500/4000 maze=0.3756 add=1.3733 deps=0.5316 code_impact=0.4430 fp=0.0550 | 298 samples/s eta 50.1m
+step 1000/4000 maze=0.3966 add=0.5427 deps=0.0545 code_impact=0.1403 fp=0.0432 | 298 samples/s eta 42.9m
+step 1500/4000 maze=0.3231 add=0.0050 deps=0.0017 code_impact=0.0786 fp=0.0317 | 297 samples/s eta 35.9m
+step 2000/4000 maze=0.2750 add=0.0011 deps=0.1130 code_impact=0.0196 fp=0.0145 | 295 samples/s eta 28.9m
+step 2500/4000 maze=0.2438 add=0.0003 deps=0.0004 code_impact=0.0085 fp=0.0081 | 296 samples/s eta 21.6m
+step 3000/4000 maze=0.1426 add=0.0001 deps=0.0002 code_impact=0.0002 fp=0.0180 | 294 samples/s eta 14.5m
+step 3500/4000 maze=0.0834 add=0.0001 deps=0.0001 code_impact=0.0001 fp=0.0033 | 294 samples/s eta 7.3m
+step 4000/4000 maze=0.0820 add=0.0000 deps=0.0002 code_impact=0.0001 fp=0.0077 | 294 samples/s eta 0.0m
+saved /kaggle/working/ckpt/nar_full_s0.pt (3492.0s)
+
+==> /kaggle/working/logs/nar_nofp_s1.log <==
+deps|128|resc        nodes= 128 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@22 (54.1s)
+deps|256             nodes= 256 r16=0.62 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@28 (110.1s)
+deps|256|sc          nodes= 256 r16=0.62 r32=0.97 r64=0.98 r128=0.98 r256=0.98 r512=0.98 | halt=0.98@32 (110.9s)
+deps|256|resc        nodes= 256 r16=0.61 r32=0.98 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@28 (110.8s)
+deps|512             nodes= 512 r16=0.22 r32=0.51 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@45 (221.4s)
+deps|512|sc          nodes= 512 r16=0.26 r32=0.45 r64=0.43 r128=0.44 r256=0.45 r512=0.43 | halt=0.44@197 (221.1s)
+deps|512|resc        nodes= 512 r16=0.23 r32=0.45 r64=0.82 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@52 (221.1s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.5s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.0s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.1s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (13.2s)
+code_impact|64       nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (25.7s)
+code_impact|64|sc    nodes=  64 r16=1.00 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (25.7s)
+code_impact|64|resc  nodes=  64 r16=1.00 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (25.7s)
+code_impact|64 clamp+inpaint: draft=0.81 no_clamp=1.00 clamp=0.99
+code_impact|128      nodes= 128 r16=0.79 r32=0.81 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.81@23 (53.6s)
+code_impact|128|sc   nodes= 128 r16=0.77 r32=0.79 r64=0.79 r128=0.79 r256=0.79 r512=0.79 | halt=0.79@25 (54.1s)
+code_impact|128|resc nodes= 128 r16=0.79 r32=0.79 r64=0.79 r128=0.79 r256=0.79 r512=0.79 | halt=0.80@25 (54.4s)
+code_impact|128 clamp+inpaint: draft=0.18 no_clamp=0.79 clamp=0.82
+code_impact|256      nodes= 256 r16=0.09 r32=0.14 r64=0.14 r128=0.14 r256=0.14 r512=0.14 | halt=0.14@69 (110.4s)
+code_impact|256|sc   nodes= 256 r16=0.09 r32=0.20 r64=0.20 r128=0.20 r256=0.20 r512=0.20 | halt=0.20@45 (110.4s)
+code_impact|256|resc nodes= 256 r16=0.10 r32=0.23 r64=0.23 r128=0.23 r256=0.23 r512=0.23 | halt=0.22@45 (110.8s)
+wrote /kaggle/working/ckpt/nar_nofp_s1_eval.json
+
+==> /kaggle/working/logs/nar_nofp_s2.log <==
+deps|128|resc        nodes= 128 r16=0.20 r32=0.60 r64=0.96 r128=1.00 r256=1.00 r512=1.00 | halt=0.97@42 (53.9s)
+deps|256             nodes= 256 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@52 (109.5s)
+deps|256|sc          nodes= 256 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@122 (110.6s)
+deps|256|resc        nodes= 256 r16=0.00 r32=0.00 r64=0.08 r128=0.36 r256=0.66 r512=0.69 | halt=0.45@213 (113.0s)
+deps|512             nodes= 512 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@76 (220.2s)
+deps|512|sc          nodes= 512 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@344 (221.7s)
+deps|512|resc        nodes= 512 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.02 | halt=0.03@500 (226.1s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.4s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.4s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.3s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (13.2s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.2s)
+code_impact|64       nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (25.8s)
+code_impact|64|sc    nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (25.7s)
+code_impact|64|resc  nodes=  64 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (25.8s)
+code_impact|64 clamp+inpaint: draft=0.72 no_clamp=1.00 clamp=1.00
+code_impact|128      nodes= 128 r16=0.96 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@21 (53.5s)
+code_impact|128|sc   nodes= 128 r16=0.94 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=0.99@22 (53.8s)
+code_impact|128|resc nodes= 128 r16=0.94 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@21 (54.1s)
+code_impact|128 clamp+inpaint: draft=0.26 no_clamp=0.98 clamp=0.96
+code_impact|256      nodes= 256 r16=0.16 r32=0.47 r64=0.54 r128=0.55 r256=0.55 r512=0.54 | halt=0.52@84 (110.1s)
+code_impact|256|sc   nodes= 256 r16=0.14 r32=0.54 r64=0.75 r128=0.76 r256=0.76 r512=0.77 | halt=0.74@79 (110.8s)
+code_impact|256|resc nodes= 256 r16=0.21 r32=0.52 r64=0.79 r128=0.84 r256=0.84 r512=0.82 | halt=0.78@73 (113.2s)
+wrote /kaggle/working/ckpt/nar_nofp_s2_eval.json

@@ -1,0 +1,31 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1070.86it/s]
+loaded init weights from /kaggle/working/ckpt/jax_stage2a
+JAX Split-Stage on 2x gpu (dtype=float16): canvas=3.58M lora=1.84M hook=13
+XLA compiled + first 5 steps in 149.2s
+step 50/1200 loss=0.6602 fp=0.00113 | 0.48 step/s 4 samp/s eta 40.3m
+step 100/1200 loss=0.6051 fp=0.00439 | 0.48 step/s 4 samp/s eta 38.1m
+step 150/1200 loss=0.5587 fp=0.00201 | 0.48 step/s 4 samp/s eta 36.3m
+step 200/1200 loss=0.5277 fp=0.00227 | 0.48 step/s 4 samp/s eta 34.5m
+step 250/1200 loss=0.5227 fp=0.00276 | 0.48 step/s 4 samp/s eta 32.7m
+step 300/1200 loss=0.5704 fp=0.00110 | 0.49 step/s 4 samp/s eta 30.9m
+step 350/1200 loss=0.4712 fp=0.00038 | 0.49 step/s 4 samp/s eta 29.2m
+step 400/1200 loss=0.4862 fp=0.00109 | 0.49 step/s 4 samp/s eta 27.4m
+step 450/1200 loss=0.4744 fp=0.00033 | 0.49 step/s 4 samp/s eta 25.7m
+step 500/1200 loss=0.4623 fp=0.00089 | 0.49 step/s 4 samp/s eta 24.0m
+step 550/1200 loss=0.4548 fp=0.00136 | 0.49 step/s 4 samp/s eta 22.3m
+step 600/1200 loss=0.4478 fp=0.00081 | 0.49 step/s 4 samp/s eta 20.6m
+step 650/1200 loss=0.4794 fp=0.00144 | 0.49 step/s 4 samp/s eta 18.9m
+step 700/1200 loss=0.4362 fp=0.00222 | 0.49 step/s 4 samp/s eta 17.1m
+step 750/1200 loss=0.4593 fp=0.00066 | 0.49 step/s 4 samp/s eta 15.4m
+step 800/1200 loss=0.4063 fp=0.00108 | 0.49 step/s 4 samp/s eta 13.7m
+step 850/1200 loss=0.4238 fp=0.00158 | 0.49 step/s 4 samp/s eta 12.0m
+step 900/1200 loss=0.4524 fp=0.00186 | 0.49 step/s 4 samp/s eta 10.3m
+step 950/1200 loss=0.3759 fp=0.00120 | 0.49 step/s 4 samp/s eta 8.6m
+step 1000/1200 loss=0.4544 fp=0.00011 | 0.49 step/s 4 samp/s eta 6.8m
+step 1050/1200 loss=0.3718 fp=0.00135 | 0.49 step/s 4 samp/s eta 5.1m
+step 1100/1200 loss=0.4488 fp=0.00194 | 0.49 step/s 4 samp/s eta 3.4m
+step 1150/1200 loss=0.3812 fp=0.00095 | 0.49 step/s 4 samp/s eta 1.7m
+step 1200/1200 loss=0.4697 fp=0.00068 | 0.49 step/s 4 samp/s eta 0.0m
+saved /kaggle/working/ckpt/jax_stage2b_canvas.npz (2601.8s)

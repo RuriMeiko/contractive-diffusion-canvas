@@ -1,0 +1,11 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1157.61it/s]
+V2 K= 0 | val_ce=1.1152 ppl=  3.05
+V2 K= 1 | val_ce=0.5136 ppl=  1.67 | jepa_step_acc=0.170
+V2 K= 2 | val_ce=0.4697 ppl=  1.60 | jepa_step_acc=0.210
+V2 K= 4 | val_ce=0.4549 ppl=  1.58 | jepa_step_acc=0.118
+V2 K= 8 | val_ce=0.4523 ppl=  1.57 | jepa_step_acc=0.061
+V2 K=12 | val_ce=0.4546 ppl=  1.58 | jepa_step_acc=0.061
+V2 K=16 | val_ce=0.4649 ppl=  1.59 | jepa_step_acc=0.061
+wrote /kaggle/working/ckpt/abl_no_active_v2_eval.json

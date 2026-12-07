@@ -1,0 +1,41 @@
+{
+ "arch": "mid_layer_qwen_text_canvas",
+ "model_name": "Qwen/Qwen3-0.6B",
+ "split_layer": 14,
+ "num_layers": 28,
+ "d_canvas": 512,
+ "heads": 8,
+ "n_core": 2,
+ "lora_r": 32,
+ "canvas_len": 128,
+ "use_maxpool": true,
+ "use_gate": true,
+ "use_active_read": true,
+ "use_draft_fb": true,
+ "jepa_weight": 0.15,
+ "draft_weight": 0.1,
+ "fp_weight": 0.0,
+ "elastic_span": true,
+ "max_elastic_delta": 6,
+ "resumed_from": "/content/ckpt/mid_tc_main",
+ "phase1_steps": 0,
+ "steps": 800,
+ "bs": 4,
+ "grad_accum": 4,
+ "seed": 0,
+ "params_m": {
+  "lower_lora": 10.093,
+  "upper_lora": 10.093,
+  "core": 12.33,
+  "total_trainable": 32.516
+ },
+ "final_train_stats": {
+  "ce": 2.2742,
+  "jepa": 1.6414,
+  "cos1": 0.6463,
+  "cos2": 0.6504,
+  "draft": 3.4794,
+  "out_scale": 0.1779,
+  "elapsed_s": 2307.8
+ }
+}

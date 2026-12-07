@@ -1,0 +1,11 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1043.68it/s]
+V2 K= 0 | val_ce=1.1152 ppl=  3.05
+V2 K= 1 | val_ce=0.5014 ppl=  1.65 | jepa_step_acc=0.170
+V2 K= 2 | val_ce=0.4631 ppl=  1.59 | jepa_step_acc=0.214
+V2 K= 4 | val_ce=0.4523 ppl=  1.57 | jepa_step_acc=0.121
+V2 K= 8 | val_ce=0.4504 ppl=  1.57 | jepa_step_acc=0.059
+V2 K=12 | val_ce=0.4510 ppl=  1.57 | jepa_step_acc=0.059
+V2 K=16 | val_ce=0.4528 ppl=  1.57 | jepa_step_acc=0.059
+wrote /kaggle/working/ckpt/gpu_v2_p1_v2_eval.json

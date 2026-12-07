@@ -1,0 +1,193 @@
+[{"stream_name":"stderr","time":1.547603388,"data":"/kaggle/src/script.py:11: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.547641058,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.575167505,"data":"\n"}
+,{"stream_name":"stdout","time":1.575184884,"data":"[      0s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":1.583390504,"data":"4\n"}
+,{"stream_name":"stdout","time":1.603160248,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.6031776899999999,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":8.650222621,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":10.934521058,"data":"\n"}
+,{"stream_name":"stdout","time":10.934561276,"data":"[      9s] $ nvidia-smi -L\n"}
+,{"stream_name":"stdout","time":10.967359378,"data":"GPU 0: Tesla T4 (UUID: GPU-97eb6052-80c3-afeb-19f6-10e75048eb36)\n"}
+,{"stream_name":"stdout","time":10.967390775,"data":"GPU 1: Tesla T4 (UUID: GPU-27493460-b26c-413a-c90c-297467ab5e49)\n"}
+,{"stream_name":"stdout","time":10.974190116,"data":"[      9s] exit 0\n"}
+,{"stream_name":"stdout","time":10.974218116,"data":"\n"}
+,{"stream_name":"stdout","time":10.974224869,"data":"[      9s] $ ( CUDA_VISIBLE_DEVICES=0 python canvas_v2.py train --steps 4000 --fp-weight 0.05 --seed 1 --compile --out /kaggle/working/ckpt/cv2_full_s1 \u003e /kaggle/working/logs/cv2_full_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=0 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/cv2_full_s1 --count 200 \u003e\u003e /kaggle/working/logs/cv2_full_s1.log 2\u003e\u00261 ) \u0026 ( CUDA_VISIBLE_DEVICES=1 python canvas_v2.py train --steps 4000 --fp-weight 0.0 --seed 1 --compile --out /kaggle/working/ckpt/cv2_nofp_s1 \u003e /kaggle/working/logs/cv2_nofp_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=1 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/cv2_nofp_s1 --count 200 \u003e\u003e /kaggle/working/logs/cv2_nofp_s1.log 2\u003e\u00261 ) \u0026 wait; tail -n 40 /kaggle/working/logs/cv2_*_s1.log\n"}
+,{"stream_name":"stdout","time":7709.481134707,"data":"==\u003e /kaggle/working/logs/cv2_full_s1.log \u003c==\n"}
+,{"stream_name":"stdout","time":7709.481198944,"data":"maze|5|sc          nodes=  51 r8=0.67 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@21 (19.2s)\n"}
+,{"stream_name":"stdout","time":7709.481206266,"data":"maze|7             nodes= 101 r8=0.42 r16=0.81 r32=0.95 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.95@48 (34.5s)\n"}
+,{"stream_name":"stdout","time":7709.481212619,"data":"maze|7|sc          nodes= 101 r8=0.45 r16=0.81 r32=0.94 r64=0.96 r128=0.96 r256=0.96 r512=0.96 | halt=0.96@34 (34.7s)\n"}
+,{"stream_name":"stdout","time":7709.481218206,"data":"maze|10            nodes= 207 r8=0.18 r16=0.53 r32=0.80 r64=0.69 r128=0.69 r256=0.69 r512=0.68 | halt=0.77@146 (69.5s)\n"}
+,{"stream_name":"stdout","time":7709.481224023,"data":"maze|10|sc         nodes= 207 r8=0.21 r16=0.55 r32=0.67 r64=0.69 r128=0.69 r256=0.69 r512=0.69 | halt=0.69@78 (70.3s)\n"}
+,{"stream_name":"stdout","time":7709.481229361,"data":"maze|15            nodes= 469 r8=0.09 r16=0.27 r32=0.48 r64=0.42 r128=0.43 r256=0.41 r512=0.41 | halt=0.47@289 (156.4s)\n"}
+,{"stream_name":"stdout","time":7709.481233697,"data":"maze|15|sc         nodes= 469 r8=0.10 r16=0.28 r32=0.41 r64=0.41 r128=0.42 r256=0.42 r512=0.42 | halt=0.42@144 (158.5s)\n"}
+,{"stream_name":"stdout","time":7709.481250086,"data":"maze|20            nodes= 835 r8=0.10 r16=0.26 r32=0.44 r64=0.38 r128=0.39 r256=0.39 r512=0.38 | halt=0.45@300 (276.9s)\n"}
+,{"stream_name":"stdout","time":7709.481254524,"data":"maze|20|sc         nodes= 835 r8=0.10 r16=0.24 r32=0.35 r64=0.36 r128=0.36 r256=0.36 r512=0.36 | halt=0.36@137 (280.6s)\n"}
+,{"stream_name":"stdout","time":7709.481258295,"data":"add|12             nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (15.0s)\n"}
+,{"stream_name":"stdout","time":7709.48126264,"data":"add|12|sc          nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@23 (15.2s)\n"}
+,{"stream_name":"stdout","time":7709.481266918,"data":"add|24             nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (25.9s)\n"}
+,{"stream_name":"stdout","time":7709.481271221,"data":"add|24|sc          nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@29 (26.0s)\n"}
+,{"stream_name":"stdout","time":7709.481275687,"data":"add|48             nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@21 (50.1s)\n"}
+,{"stream_name":"stdout","time":7709.481279705,"data":"add|48|sc          nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@32 (50.2s)\n"}
+,{"stream_name":"stdout","time":7709.481284292,"data":"add|96             nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@22 (96.7s)\n"}
+,{"stream_name":"stdout","time":7709.481290978,"data":"add|96|sc          nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@33 (97.0s)\n"}
+,{"stream_name":"stdout","time":7709.481295478,"data":"deps|32            nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.4s)\n"}
+,{"stream_name":"stdout","time":7709.481299886,"data":"deps|32|sc         nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.3s)\n"}
+,{"stream_name":"stdout","time":7709.481304691,"data":"deps|64            nodes=  64 r8=0.97 r16=0.97 r32=0.98 r64=0.98 r128=0.98 r256=0.98 r512=0.98 | halt=0.98@23 (23.8s)\n"}
+,{"stream_name":"stdout","time":7709.481309513,"data":"deps|64|sc         nodes=  64 r8=0.97 r16=0.98 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=0.99 | halt=1.00@18 (23.4s)\n"}
+,{"stream_name":"stdout","time":7709.48131385,"data":"deps|128           nodes= 128 r8=0.40 r16=0.56 r32=0.58 r64=0.57 r128=0.58 r256=0.58 r512=0.58 | halt=0.57@130 (43.8s)\n"}
+,{"stream_name":"stdout","time":7709.48131825,"data":"deps|128|sc        nodes= 128 r8=0.41 r16=0.55 r32=0.74 r64=0.77 r128=0.78 r256=0.77 r512=0.74 | halt=0.78@84 (44.0s)\n"}
+,{"stream_name":"stdout","time":7709.481322449,"data":"deps|256           nodes= 256 r8=0.09 r16=0.25 r32=0.27 r64=0.30 r128=0.30 r256=0.30 r512=0.30 | halt=0.30@176 (85.5s)\n"}
+,{"stream_name":"stdout","time":7709.481326749,"data":"deps|256|sc        nodes= 256 r8=0.11 r16=0.25 r32=0.43 r64=0.41 r128=0.42 r256=0.43 r512=0.42 | halt=0.42@169 (86.3s)\n"}
+,{"stream_name":"stdout","time":7709.481331169,"data":"deps|512           nodes= 512 r8=0.01 r16=0.04 r32=0.08 r64=0.09 r128=0.10 r256=0.10 r512=0.10 | halt=0.09@251 (170.9s)\n"}
+,{"stream_name":"stdout","time":7709.481335561,"data":"deps|512|sc        nodes= 512 r8=0.00 r16=0.04 r32=0.14 r64=0.14 r128=0.14 r256=0.14 r512=0.14 | halt=0.14@242 (172.1s)\n"}
+,{"stream_name":"stdout","time":7709.481339868,"data":"code_impact|16     nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.0s)\n"}
+,{"stream_name":"stdout","time":7709.481344179,"data":"code_impact|16|sc  nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.0s)\n"}
+,{"stream_name":"stdout","time":7709.481367004,"data":"code_impact|32     nodes=  32 r8=1.00 r16=1.00 r32=0.99 r64=1.00 r128=1.00 r256=0.99 r512=0.99 | halt=1.00@16 (13.9s)\n"}
+,{"stream_name":"stdout","time":7709.48137205,"data":"code_impact|32|sc  nodes=  32 r8=1.00 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.2s)\n"}
+,{"stream_name":"stdout","time":7709.481376609,"data":"code_impact|64     nodes=  64 r8=0.97 r16=0.97 r32=0.98 r64=0.96 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@22 (24.1s)\n"}
+,{"stream_name":"stdout","time":7709.481381103,"data":"code_impact|64|sc  nodes=  64 r8=0.96 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.5s)\n"}
+,{"stream_name":"stdout","time":7709.481385836,"data":"code_impact|64 clamp+inpaint: draft=0.59 no_clamp=0.98 clamp=0.98\n"}
+,{"stream_name":"stdout","time":7709.48139623,"data":"code_impact|128    nodes= 128 r8=0.38 r16=0.59 r32=0.66 r64=0.69 r128=0.69 r256=0.66 r512=0.63 | halt=0.73@178 (43.9s)\n"}
+,{"stream_name":"stdout","time":7709.481401016,"data":"code_impact|128|sc nodes= 128 r8=0.36 r16=0.61 r32=0.82 r64=0.84 r128=0.83 r256=0.85 r512=0.85 | halt=0.92@86 (44.1s)\n"}
+,{"stream_name":"stdout","time":7709.481405418,"data":"code_impact|128 clamp+inpaint: draft=0.08 no_clamp=0.63 clamp=0.67\n"}
+,{"stream_name":"stdout","time":7709.481409722,"data":"code_impact|256    nodes= 256 r8=0.01 r16=0.03 r32=0.07 r64=0.10 r128=0.08 r256=0.08 r512=0.08 | halt=0.10@468 (87.2s)\n"}
+,{"stream_name":"stdout","time":7709.481414576,"data":"code_impact|256|sc nodes= 256 r8=0.03 r16=0.03 r32=0.14 r64=0.19 r128=0.21 r256=0.21 r512=0.20 | halt=0.22@428 (90.1s)\n"}
+,{"stream_name":"stdout","time":7709.481419211,"data":"wrote /kaggle/working/ckpt/cv2_full_s1_eval.json\n"}
+,{"stream_name":"stdout","time":7709.481423355,"data":"\n"}
+,{"stream_name":"stdout","time":7709.481427391,"data":"==\u003e /kaggle/working/logs/cv2_nofp_s1.log \u003c==\n"}
+,{"stream_name":"stdout","time":7709.481432092,"data":"maze|5|sc          nodes=  51 r8=0.72 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (19.1s)\n"}
+,{"stream_name":"stdout","time":7709.481436697,"data":"maze|7             nodes= 101 r8=0.47 r16=0.76 r32=0.96 r64=0.98 r128=0.99 r256=0.99 r512=1.00 | halt=1.00@26 (34.2s)\n"}
+,{"stream_name":"stdout","time":7709.481459788,"data":"maze|7|sc          nodes= 101 r8=0.49 r16=0.80 r32=0.94 r64=0.96 r128=0.96 r256=0.96 r512=0.96 | halt=0.97@32 (34.5s)\n"}
+,{"stream_name":"stdout","time":7709.481467616,"data":"maze|10            nodes= 207 r8=0.23 r16=0.51 r32=0.75 r64=0.81 r128=0.88 r256=0.90 r512=0.90 | halt=0.90@65 (68.5s)\n"}
+,{"stream_name":"stdout","time":7709.481472392,"data":"maze|10|sc         nodes= 207 r8=0.22 r16=0.51 r32=0.66 r64=0.73 r128=0.74 r256=0.74 r512=0.74 | halt=0.76@113 (69.2s)\n"}
+,{"stream_name":"stdout","time":7709.481476905,"data":"maze|15            nodes= 469 r8=0.12 r16=0.26 r32=0.47 r64=0.56 r128=0.61 r256=0.64 r512=0.64 | halt=0.66@150 (154.6s)\n"}
+,{"stream_name":"stdout","time":7709.481481415,"data":"maze|15|sc         nodes= 469 r8=0.12 r16=0.24 r32=0.38 r64=0.43 r128=0.43 r256=0.45 r512=0.46 | halt=0.47@209 (155.5s)\n"}
+,{"stream_name":"stdout","time":7709.481486044,"data":"maze|20            nodes= 835 r8=0.10 r16=0.26 r32=0.40 r64=0.51 r128=0.51 r256=0.53 r512=0.53 | halt=0.53@179 (272.4s)\n"}
+,{"stream_name":"stdout","time":7709.481490523,"data":"maze|20|sc         nodes= 835 r8=0.12 r16=0.25 r32=0.34 r64=0.40 r128=0.41 r256=0.42 r512=0.42 | halt=0.42@239 (274.3s)\n"}
+,{"stream_name":"stdout","time":7709.481494851,"data":"add|12             nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.9s)\n"}
+,{"stream_name":"stdout","time":7709.481499428,"data":"add|12|sc          nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (15.0s)\n"}
+,{"stream_name":"stdout","time":7709.481508534,"data":"add|24             nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (25.6s)\n"}
+,{"stream_name":"stdout","time":7709.481513028,"data":"add|24|sc          nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (25.7s)\n"}
+,{"stream_name":"stdout","time":7709.481522186,"data":"add|48             nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (49.3s)\n"}
+,{"stream_name":"stdout","time":7709.481526608,"data":"add|48|sc          nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (49.5s)\n"}
+,{"stream_name":"stdout","time":7709.481531326,"data":"add|96             nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (95.1s)\n"}
+,{"stream_name":"stdout","time":7709.481535776,"data":"add|96|sc          nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (95.2s)\n"}
+,{"stream_name":"stdout","time":7709.481540573,"data":"deps|32            nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.3s)\n"}
+,{"stream_name":"stdout","time":7709.481545348,"data":"deps|32|sc         nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.1s)\n"}
+,{"stream_name":"stdout","time":7709.481550083,"data":"deps|64            nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.1s)\n"}
+,{"stream_name":"stdout","time":7709.481554433,"data":"deps|64|sc         nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.2s)\n"}
+,{"stream_name":"stdout","time":7709.481559072,"data":"deps|128           nodes= 128 r8=0.54 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@22 (43.0s)\n"}
+,{"stream_name":"stdout","time":7709.48156502,"data":"deps|128|sc        nodes= 128 r8=0.51 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@22 (43.0s)\n"}
+,{"stream_name":"stdout","time":7709.48156954,"data":"deps|256           nodes= 256 r8=0.04 r16=0.42 r32=0.94 r64=0.95 r128=0.96 r256=0.96 r512=0.97 | halt=0.98@47 (84.6s)\n"}
+,{"stream_name":"stdout","time":7709.481588727,"data":"deps|256|sc        nodes= 256 r8=0.04 r16=0.43 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@30 (84.8s)\n"}
+,{"stream_name":"stdout","time":7709.481610888,"data":"deps|512           nodes= 512 r8=0.00 r16=0.02 r32=0.20 r64=0.36 r128=0.43 r256=0.45 r512=0.43 | halt=0.46@295 (168.9s)\n"}
+,{"stream_name":"stdout","time":7709.481616524,"data":"deps|512|sc        nodes= 512 r8=0.00 r16=0.03 r32=0.48 r64=0.49 r128=0.51 r256=0.50 r512=0.50 | halt=0.52@254 (169.8s)\n"}
+,{"stream_name":"stdout","time":7709.48162096,"data":"code_impact|16     nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.5s)\n"}
+,{"stream_name":"stdout","time":7709.481625479,"data":"code_impact|16|sc  nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.5s)\n"}
+,{"stream_name":"stdout","time":7709.481630184,"data":"code_impact|32     nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.8s)\n"}
+,{"stream_name":"stdout","time":7709.481639274,"data":"code_impact|32|sc  nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.1s)\n"}
+,{"stream_name":"stdout","time":7709.48164424,"data":"code_impact|64     nodes=  64 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (23.2s)\n"}
+,{"stream_name":"stdout","time":7709.481648884,"data":"code_impact|64|sc  nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (23.3s)\n"}
+,{"stream_name":"stdout","time":7709.481674763,"data":"code_impact|64 clamp+inpaint: draft=0.77 no_clamp=1.00 clamp=0.99\n"}
+,{"stream_name":"stdout","time":7709.481679355,"data":"code_impact|128    nodes= 128 r8=0.50 r16=0.77 r32=0.83 r64=0.82 r128=0.85 r256=0.84 r512=0.86 | halt=0.92@90 (43.0s)\n"}
+,{"stream_name":"stdout","time":7709.481705656,"data":"code_impact|128|sc nodes= 128 r8=0.42 r16=0.74 r32=0.94 r64=0.94 r128=0.95 r256=0.94 r512=0.97 | halt=0.98@47 (43.2s)\n"}
+,{"stream_name":"stdout","time":7709.48171367,"data":"code_impact|128 clamp+inpaint: draft=0.10 no_clamp=0.81 clamp=0.65\n"}
+,{"stream_name":"stdout","time":7709.481717252,"data":"code_impact|256    nodes= 256 r8=0.01 r16=0.10 r32=0.21 r64=0.22 r128=0.17 r256=0.24 r512=0.23 | halt=0.27@421 (84.7s)\n"}
+,{"stream_name":"stdout","time":7709.481721324,"data":"code_impact|256|sc nodes= 256 r8=0.01 r16=0.12 r32=0.32 r64=0.46 r128=0.48 r256=0.42 r512=0.41 | halt=0.45@347 (85.0s)\n"}
+,{"stream_name":"stdout","time":7709.481725742,"data":"wrote /kaggle/working/ckpt/cv2_nofp_s1_eval.json\n"}
+,{"stream_name":"stdout","time":7709.482100175,"data":"[   7708s] exit 0\n"}
+,{"stream_name":"stdout","time":7709.482109368,"data":"\n"}
+,{"stream_name":"stdout","time":7709.482119776,"data":"[   7708s] $ ( CUDA_VISIBLE_DEVICES=0 python canvas_v2.py train --steps 4000 --fp-weight 0.05 --seed 2 --compile --out /kaggle/working/ckpt/cv2_full_s2 \u003e /kaggle/working/logs/cv2_full_s2.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=0 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/cv2_full_s2 --count 200 \u003e\u003e /kaggle/working/logs/cv2_full_s2.log 2\u003e\u00261 ) \u0026 ( CUDA_VISIBLE_DEVICES=1 python canvas_v2.py train --steps 4000 --fp-weight 0.0 --seed 2 --compile --out /kaggle/working/ckpt/cv2_nofp_s2 \u003e /kaggle/working/logs/cv2_nofp_s2.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=1 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/cv2_nofp_s2 --count 200 \u003e\u003e /kaggle/working/logs/cv2_nofp_s2.log 2\u003e\u00261 ) \u0026 wait; tail -n 40 /kaggle/working/logs/cv2_*_s2.log\n"}
+,{"stream_name":"stdout","time":15262.556370332,"data":"==\u003e /kaggle/working/logs/cv2_full_s2.log \u003c==\n"}
+,{"stream_name":"stdout","time":15262.556475689,"data":"maze|5|sc          nodes=  51 r8=0.73 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (18.8s)\n"}
+,{"stream_name":"stdout","time":15262.556484647,"data":"maze|7             nodes= 101 r8=0.49 r16=0.77 r32=0.93 r64=0.93 r128=0.93 r256=0.95 r512=0.94 | halt=0.96@42 (34.4s)\n"}
+,{"stream_name":"stdout","time":15262.556490898,"data":"maze|7|sc          nodes= 101 r8=0.50 r16=0.78 r32=0.93 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.94@29 (34.5s)\n"}
+,{"stream_name":"stdout","time":15262.556496314,"data":"maze|10            nodes= 207 r8=0.21 r16=0.46 r32=0.62 r64=0.69 r128=0.69 r256=0.66 r512=0.67 | halt=0.69@171 (69.4s)\n"}
+,{"stream_name":"stdout","time":15262.556501213,"data":"maze|10|sc         nodes= 207 r8=0.23 r16=0.49 r32=0.60 r64=0.61 r128=0.62 r256=0.62 r512=0.62 | halt=0.62@69 (70.1s)\n"}
+,{"stream_name":"stdout","time":15262.556506878,"data":"maze|15            nodes= 469 r8=0.11 r16=0.24 r32=0.34 r64=0.39 r128=0.36 r256=0.38 r512=0.38 | halt=0.39@304 (156.3s)\n"}
+,{"stream_name":"stdout","time":15262.556513079,"data":"maze|15|sc         nodes= 469 r8=0.12 r16=0.24 r32=0.34 r64=0.36 r128=0.36 r256=0.36 r512=0.36 | halt=0.36@101 (158.2s)\n"}
+,{"stream_name":"stdout","time":15262.556519124,"data":"maze|20            nodes= 835 r8=0.10 r16=0.20 r32=0.32 r64=0.33 r128=0.33 r256=0.34 r512=0.34 | halt=0.36@323 (277.0s)\n"}
+,{"stream_name":"stdout","time":15262.556538562,"data":"maze|20|sc         nodes= 835 r8=0.10 r16=0.20 r32=0.30 r64=0.32 r128=0.32 r256=0.32 r512=0.32 | halt=0.32@95 (279.1s)\n"}
+,{"stream_name":"stdout","time":15262.556555543,"data":"add|12             nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (14.9s)\n"}
+,{"stream_name":"stdout","time":15262.556560307,"data":"add|12|sc          nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@19 (14.9s)\n"}
+,{"stream_name":"stdout","time":15262.556564615,"data":"add|24             nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@19 (25.7s)\n"}
+,{"stream_name":"stdout","time":15262.556568832,"data":"add|24|sc          nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@25 (25.8s)\n"}
+,{"stream_name":"stdout","time":15262.55657286,"data":"add|48             nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (50.1s)\n"}
+,{"stream_name":"stdout","time":15262.556576829,"data":"add|48|sc          nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@30 (50.2s)\n"}
+,{"stream_name":"stdout","time":15262.556580642,"data":"add|96             nodes= 289 r8=0.99 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@21 (96.8s)\n"}
+,{"stream_name":"stdout","time":15262.556585467,"data":"add|96|sc          nodes= 289 r8=0.99 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@33 (96.8s)\n"}
+,{"stream_name":"stdout","time":15262.556589494,"data":"deps|32            nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)\n"}
+,{"stream_name":"stdout","time":15262.556593742,"data":"deps|32|sc         nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.1s)\n"}
+,{"stream_name":"stdout","time":15262.556597513,"data":"deps|64            nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.2s)\n"}
+,{"stream_name":"stdout","time":15262.556600958,"data":"deps|64|sc         nodes=  64 r8=0.98 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.3s)\n"}
+,{"stream_name":"stdout","time":15262.55660468,"data":"deps|128           nodes= 128 r8=0.14 r16=0.42 r32=0.56 r64=0.64 r128=0.64 r256=0.68 r512=0.69 | halt=0.62@136 (43.6s)\n"}
+,{"stream_name":"stdout","time":15262.556608216,"data":"deps|128|sc        nodes= 128 r8=0.15 r16=0.42 r32=0.74 r64=0.75 r128=0.76 r256=0.75 r512=0.74 | halt=0.76@109 (44.0s)\n"}
+,{"stream_name":"stdout","time":15262.556613208,"data":"deps|256           nodes= 256 r8=0.00 r16=0.01 r32=0.01 r64=0.02 r128=0.07 r256=0.14 r512=0.14 | halt=0.06@251 (85.8s)\n"}
+,{"stream_name":"stdout","time":15262.556634195,"data":"deps|256|sc        nodes= 256 r8=0.01 r16=0.01 r32=0.28 r64=0.39 r128=0.41 r256=0.41 r512=0.41 | halt=0.39@220 (86.7s)\n"}
+,{"stream_name":"stdout","time":15262.556639436,"data":"deps|512           nodes= 512 r8=0.00 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@377 (171.2s)\n"}
+,{"stream_name":"stdout","time":15262.556650919,"data":"deps|512|sc        nodes= 512 r8=0.00 r16=0.00 r32=0.01 r64=0.04 r128=0.10 r256=0.13 r512=0.13 | halt=0.10@327 (172.8s)\n"}
+,{"stream_name":"stdout","time":15262.556655833,"data":"code_impact|16     nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)\n"}
+,{"stream_name":"stdout","time":15262.556660314,"data":"code_impact|16|sc  nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.2s)\n"}
+,{"stream_name":"stdout","time":15262.556664689,"data":"code_impact|32     nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.4s)\n"}
+,{"stream_name":"stdout","time":15262.556669175,"data":"code_impact|32|sc  nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (14.4s)\n"}
+,{"stream_name":"stdout","time":15262.556678432,"data":"code_impact|64     nodes=  64 r8=0.98 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@20 (23.3s)\n"}
+,{"stream_name":"stdout","time":15262.55668265,"data":"code_impact|64|sc  nodes=  64 r8=0.99 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (23.4s)\n"}
+,{"stream_name":"stdout","time":15262.556687013,"data":"code_impact|64 clamp+inpaint: draft=0.75 no_clamp=0.99 clamp=1.00\n"}
+,{"stream_name":"stdout","time":15262.556693904,"data":"code_impact|128    nodes= 128 r8=0.65 r16=0.85 r32=0.89 r64=0.87 r128=0.90 r256=0.89 r512=0.89 | halt=0.93@68 (43.7s)\n"}
+,{"stream_name":"stdout","time":15262.556698474,"data":"code_impact|128|sc nodes= 128 r8=0.70 r16=0.84 r32=0.95 r64=0.95 r128=0.96 r256=0.95 r512=0.96 | halt=0.97@35 (43.8s)\n"}
+,{"stream_name":"stdout","time":15262.556702992,"data":"code_impact|128 clamp+inpaint: draft=0.17 no_clamp=0.90 clamp=0.89\n"}
+,{"stream_name":"stdout","time":15262.556707099,"data":"code_impact|256    nodes= 256 r8=0.10 r16=0.20 r32=0.32 r64=0.40 r128=0.32 r256=0.35 r512=0.36 | halt=0.46@332 (88.3s)\n"}
+,{"stream_name":"stdout","time":15262.556711593,"data":"code_impact|256|sc nodes= 256 r8=0.07 r16=0.28 r32=0.44 r64=0.47 r128=0.46 r256=0.46 r512=0.44 | halt=0.59@264 (89.4s)\n"}
+,{"stream_name":"stdout","time":15262.556715851,"data":"wrote /kaggle/working/ckpt/cv2_full_s2_eval.json\n"}
+,{"stream_name":"stdout","time":15262.556719443,"data":"\n"}
+,{"stream_name":"stdout","time":15262.556724939,"data":"==\u003e /kaggle/working/logs/cv2_nofp_s2.log \u003c==\n"}
+,{"stream_name":"stdout","time":15262.556729269,"data":"maze|5|sc          nodes=  51 r8=0.72 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@21 (19.0s)\n"}
+,{"stream_name":"stdout","time":15262.556733861,"data":"maze|7             nodes= 101 r8=0.48 r16=0.77 r32=0.93 r64=0.95 r128=0.96 r256=0.96 r512=0.96 | halt=0.96@37 (34.1s)\n"}
+,{"stream_name":"stdout","time":15262.556738387,"data":"maze|7|sc          nodes= 101 r8=0.47 r16=0.77 r32=0.91 r64=0.92 r128=0.92 r256=0.92 r512=0.92 | halt=0.92@32 (34.2s)\n"}
+,{"stream_name":"stdout","time":15262.556759038,"data":"maze|10            nodes= 207 r8=0.21 r16=0.45 r32=0.61 r64=0.76 r128=0.77 r256=0.78 r512=0.78 | halt=0.78@97 (68.6s)\n"}
+,{"stream_name":"stdout","time":15262.556763434,"data":"maze|10|sc         nodes= 207 r8=0.21 r16=0.45 r32=0.62 r64=0.62 r128=0.62 r256=0.62 r512=0.62 | halt=0.62@61 (68.9s)\n"}
+,{"stream_name":"stdout","time":15262.556767755,"data":"maze|15            nodes= 469 r8=0.10 r16=0.21 r32=0.36 r64=0.43 r128=0.47 r256=0.47 r512=0.47 | halt=0.47@221 (154.4s)\n"}
+,{"stream_name":"stdout","time":15262.55677264,"data":"maze|15|sc         nodes= 469 r8=0.10 r16=0.23 r32=0.37 r64=0.35 r128=0.35 r256=0.35 r512=0.35 | halt=0.36@77 (155.4s)\n"}
+,{"stream_name":"stdout","time":15262.556777057,"data":"maze|20            nodes= 835 r8=0.10 r16=0.20 r32=0.32 r64=0.38 r128=0.42 r256=0.43 r512=0.43 | halt=0.43@223 (272.3s)\n"}
+,{"stream_name":"stdout","time":15262.556781585,"data":"maze|20|sc         nodes= 835 r8=0.09 r16=0.19 r32=0.33 r64=0.31 r128=0.31 r256=0.31 r512=0.31 | halt=0.32@81 (274.0s)\n"}
+,{"stream_name":"stdout","time":15262.556787844,"data":"add|12             nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (14.8s)\n"}
+,{"stream_name":"stdout","time":15262.556792267,"data":"add|12|sc          nodes=  37 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@22 (14.8s)\n"}
+,{"stream_name":"stdout","time":15262.556796515,"data":"add|24             nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@19 (25.5s)\n"}
+,{"stream_name":"stdout","time":15262.556806134,"data":"add|24|sc          nodes=  73 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@26 (25.5s)\n"}
+,{"stream_name":"stdout","time":15262.556810185,"data":"add|48             nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (49.3s)\n"}
+,{"stream_name":"stdout","time":15262.556839804,"data":"add|48|sc          nodes= 145 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@31 (49.4s)\n"}
+,{"stream_name":"stdout","time":15262.556856744,"data":"add|96             nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@20 (95.1s)\n"}
+,{"stream_name":"stdout","time":15262.556861901,"data":"add|96|sc          nodes= 289 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@32 (95.2s)\n"}
+,{"stream_name":"stdout","time":15262.556866394,"data":"deps|32            nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.3s)\n"}
+,{"stream_name":"stdout","time":15262.556870046,"data":"deps|32|sc         nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.4s)\n"}
+,{"stream_name":"stdout","time":15262.556873842,"data":"deps|64            nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.0s)\n"}
+,{"stream_name":"stdout","time":15262.55687796,"data":"deps|64|sc         nodes=  64 r8=0.99 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@18 (23.0s)\n"}
+,{"stream_name":"stdout","time":15262.556904545,"data":"deps|128           nodes= 128 r8=0.14 r16=0.67 r32=0.73 r64=0.79 r128=0.83 r256=0.78 r512=0.81 | halt=0.86@64 (42.8s)\n"}
+,{"stream_name":"stdout","time":15262.556909751,"data":"deps|128|sc        nodes= 128 r8=0.12 r16=0.61 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@28 (42.9s)\n"}
+,{"stream_name":"stdout","time":15262.556913968,"data":"deps|256           nodes= 256 r8=0.00 r16=0.00 r32=0.03 r64=0.03 r128=0.04 r256=0.04 r512=0.06 | halt=0.04@316 (84.5s)\n"}
+,{"stream_name":"stdout","time":15262.55691839,"data":"deps|256|sc        nodes= 256 r8=0.00 r16=0.01 r32=0.73 r64=0.83 r128=0.81 r256=0.80 r512=0.80 | halt=0.85@119 (84.9s)\n"}
+,{"stream_name":"stdout","time":15262.556922783,"data":"deps|512           nodes= 512 r8=0.00 r16=0.00 r32=0.00 r64=0.00 r128=0.00 r256=0.00 r512=0.00 | halt=0.00@475 (169.1s)\n"}
+,{"stream_name":"stdout","time":15262.556926789,"data":"deps|512|sc        nodes= 512 r8=0.00 r16=0.00 r32=0.20 r64=0.32 r128=0.34 r256=0.37 r512=0.35 | halt=0.36@345 (169.7s)\n"}
+,{"stream_name":"stdout","time":15262.556931382,"data":"code_impact|16     nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.4s)\n"}
+,{"stream_name":"stdout","time":15262.556935759,"data":"code_impact|16|sc  nodes=  16 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.1s)\n"}
+,{"stream_name":"stdout","time":15262.556950335,"data":"code_impact|32     nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.6s)\n"}
+,{"stream_name":"stdout","time":15262.556955018,"data":"code_impact|32|sc  nodes=  32 r8=1.00 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (13.6s)\n"}
+,{"stream_name":"stdout","time":15262.556959398,"data":"code_impact|64     nodes=  64 r8=0.98 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (23.0s)\n"}
+,{"stream_name":"stdout","time":15262.55696319,"data":"code_impact|64|sc  nodes=  64 r8=0.98 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (23.1s)\n"}
+,{"stream_name":"stdout","time":15262.556966602,"data":"code_impact|64 clamp+inpaint: draft=0.73 no_clamp=1.00 clamp=1.00\n"}
+,{"stream_name":"stdout","time":15262.556977561,"data":"code_impact|128    nodes= 128 r8=0.42 r16=0.74 r32=0.81 r64=0.79 r128=0.80 r256=0.79 r512=0.82 | halt=0.86@59 (42.8s)\n"}
+,{"stream_name":"stdout","time":15262.55698106,"data":"code_impact|128|sc nodes= 128 r8=0.46 r16=0.75 r32=0.95 r64=0.95 r128=0.94 r256=0.95 r512=0.96 | halt=0.96@35 (43.1s)\n"}
+,{"stream_name":"stdout","time":15262.556986319,"data":"code_impact|128 clamp+inpaint: draft=0.07 no_clamp=0.78 clamp=0.90\n"}
+,{"stream_name":"stdout","time":15262.556989457,"data":"code_impact|256    nodes= 256 r8=0.01 r16=0.05 r32=0.23 r64=0.24 r128=0.23 r256=0.27 r512=0.21 | halt=0.28@294 (84.7s)\n"}
+,{"stream_name":"stdout","time":15262.55699329,"data":"code_impact|256|sc nodes= 256 r8=0.01 r16=0.07 r32=0.57 r64=0.73 r128=0.69 r256=0.68 r512=0.68 | halt=0.79@122 (84.9s)\n"}
+,{"stream_name":"stdout","time":15262.556997899,"data":"wrote /kaggle/working/ckpt/cv2_nofp_s2_eval.json\n"}
+,{"stream_name":"stdout","time":15262.557385455,"data":"[  15261s] exit 0\n"}
+,{"stream_name":"stdout","time":15262.557394234,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":15264.764910966,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15264.764943914,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15265.00520456,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15265.005235155,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15265.836286636,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15266.815862544,"data":"[NbConvertApp] Writing 405012 bytes to __results__.html\n"}
+]

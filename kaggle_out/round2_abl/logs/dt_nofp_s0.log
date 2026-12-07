@@ -1,0 +1,36 @@
+maze: (60000, 64) in 0.7s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+dt_recall (d=204) params: 2.14M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.0)
+W1205 12:46:07.710000 329 torch/_inductor/utils.py:1731] [0/0] Not enough SMs to use max_autotune_gemm mode
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+step 500/4000 maze=0.3937 add=1.1429 deps=0.3600 code_impact=0.3164 fp=0.0742 | 235 samples/s eta 63.4m
+step 1000/4000 maze=0.3611 add=0.4369 deps=0.0459 code_impact=0.1365 fp=0.0731 | 238 samples/s eta 53.9m
+step 1500/4000 maze=0.2783 add=0.0043 deps=0.0012 code_impact=0.0190 fp=0.0654 | 236 samples/s eta 45.1m
+step 2000/4000 maze=0.2256 add=0.0712 deps=0.0004 code_impact=0.0018 fp=0.0495 | 235 samples/s eta 36.3m
+step 2500/4000 maze=0.1156 add=0.0023 deps=0.0013 code_impact=0.0009 fp=0.0250 | 235 samples/s eta 27.2m
+step 3000/4000 maze=0.0548 add=0.0000 deps=0.0000 code_impact=0.0003 fp=0.0481 | 232 samples/s eta 18.4m
+step 3500/4000 maze=0.0203 add=0.0000 deps=0.0003 code_impact=0.0000 fp=0.0170 | 231 samples/s eta 9.3m
+step 4000/4000 maze=0.0170 add=0.0000 deps=0.0001 code_impact=0.0002 fp=0.0331 | 231 samples/s eta 0.0m
+saved /kaggle/working/ckpt/dt_nofp_s0.pt (4491.0s)

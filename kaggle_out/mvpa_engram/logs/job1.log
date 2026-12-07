@@ -1,0 +1,23 @@
+[transformers] You are using a model of type `deepseek_v41` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+wiki_en: {'train': 10002331, 'heldout': 207386} (505s)
+wiki_vi: {'train': 10000303, 'heldout': 226092} (1033s)
+math: {'train': 10004004, 'heldout': 204958} (1540s)
+
+Generating test split:   0%|          | 0/14042 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 14042/14042 [00:00<00:00, 364604.68 examples/s]
+
+Generating validation split:   0%|          | 0/1531 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 1531/1531 [00:00<00:00, 225070.25 examples/s]
+
+Generating dev split:   0%|          | 0/285 [00:00<?, ? examples/s]
+Generating dev split: 100%|██████████| 285/285 [00:00<00:00, 77935.63 examples/s]
+
+Generating auxiliary_train split:   0%|          | 0/99842 [00:00<?, ? examples/s]
+Generating auxiliary_train split:  21%|██        | 21000/99842 [00:00<00:00, 199917.80 examples/s]
+Generating auxiliary_train split:  47%|████▋     | 47000/99842 [00:00<00:00, 229615.87 examples/s]
+Generating auxiliary_train split:  75%|███████▌  | 75000/99842 [00:00<00:00, 248123.43 examples/s]
+Generating auxiliary_train split: 100%|██████████| 99842/99842 [00:00<00:00, 274672.37 examples/s]
+
+Generating test split:   0%|          | 0/900 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 900/900 [00:00<00:00, 49112.99 examples/s]
+{"wiki_en": {"train": 10002331, "heldout": 207386}, "wiki_vi": {"train": 10000303, "heldout": 226092}, "math": {"train": 10004004, "heldout": 204958}, "mc": {"prompts": 4053, "tokens": 434429}} total 1564s

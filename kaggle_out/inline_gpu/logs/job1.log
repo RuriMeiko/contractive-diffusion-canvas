@@ -1,0 +1,15 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  2.58s/it]
+Fetching 4 files: 100%|██████████| 4/4 [00:10<00:00,  2.58s/it]
+JAX Split-Stage on 2x gpu (dtype=float16): canvas=3.58M lora=0.00M hook=13
+XLA compiled + first 5 steps in 135.8s
+step 50/400 loss=1.4396 fp=0.01032 | 0.49 step/s 4 samp/s eta 11.8m
+step 100/400 loss=0.9622 fp=0.01799 | 0.49 step/s 4 samp/s eta 10.1m
+step 150/400 loss=0.8162 fp=0.00575 | 0.50 step/s 4 samp/s eta 8.4m
+step 200/400 loss=0.7500 fp=0.00334 | 0.50 step/s 4 samp/s eta 6.7m
+step 250/400 loss=0.7698 fp=0.00329 | 0.50 step/s 4 samp/s eta 5.0m
+step 300/400 loss=0.7960 fp=0.00100 | 0.50 step/s 4 samp/s eta 3.3m
+step 350/400 loss=0.6806 fp=0.00071 | 0.50 step/s 4 samp/s eta 1.7m
+step 400/400 loss=0.6962 fp=0.00174 | 0.50 step/s 4 samp/s eta 0.0m
+saved /kaggle/working/ckpt/jax_stage2a_canvas.npz (924.6s)

@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3-0.6B", "core_start": 10, "core_end": 18, "use_lora": true, "lora_r": 16, "steps": 2000}

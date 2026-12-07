@@ -1,0 +1,86 @@
+W1128 10:42:13.565000 279 torch/distributed/run.py:851] 
+W1128 10:42:13.565000 279 torch/distributed/run.py:851] *****************************************
+W1128 10:42:13.565000 279 torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1128 10:42:13.565000 279 torch/distributed/run.py:851] *****************************************
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/311 [00:00<04:33,  1.14it/s]
+Loading weights:   0%|          | 1/311 [00:00<03:53,  1.32it/s]
+Loading weights:   1%|          | 2/311 [00:01<02:26,  2.11it/s]
+Loading weights:  76%|███████▌  | 236/311 [00:01<00:00, 350.06it/s]
+Loading weights:   1%|          | 2/311 [00:01<02:23,  2.15it/s]
+Loading weights:  85%|████████▍ | 263/311 [00:01<00:00, 401.22it/s]
+Loading weights: 100%|██████████| 311/311 [00:01<00:00, 230.91it/s]
+
+Loading weights: 100%|██████████| 311/311 [00:01<00:00, 259.48it/s]
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/tmp/lab/mvpa_train.py", line 286, in <module>
+[rank0]:     main()
+[rank0]:     ~~~~^^
+[rank0]:   File "/tmp/lab/mvpa_train.py", line 215, in main
+[rank0]:     vec = Vectors(args.data, args.variant)
+[rank0]:   File "/tmp/lab/mvpa_train.py", line 39, in __init__
+[rank0]:     idx = json.load(open(f"{data}/engram_index.json"))
+[rank0]:                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/mvpa/engram_index.json'
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/tmp/lab/mvpa_train.py", line 286, in <module>
+[rank1]:     main()
+[rank1]:     ~~~~^^
+[rank1]:   File "/tmp/lab/mvpa_train.py", line 215, in main
+[rank1]:     vec = Vectors(args.data, args.variant)
+[rank1]:   File "/tmp/lab/mvpa_train.py", line 39, in __init__
+[rank1]:     idx = json.load(open(f"{data}/engram_index.json"))
+[rank1]:                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: FileNotFoundError: [Errno 2] No such file or directory: '/tmp/mvpa/engram_index.json'
+W1128 10:42:26.896000 279 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 286 closing signal SIGTERM
+E1128 10:42:26.929000 279 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 285) of binary: /usr/bin/python3
+Traceback (most recent call last):
+  File "/usr/local/bin/torchrun", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+    ~~~^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+mvpa_train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-11-28_10:42:26
+  host      : 5be76837dfc7
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 286)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-11-28_10:42:26
+  host      : 5be76837dfc7
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 285)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

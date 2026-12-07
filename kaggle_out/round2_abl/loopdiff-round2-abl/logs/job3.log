@@ -1,0 +1,135 @@
+DONE RC0=1 RC1=1
+==> /kaggle/working/logs/dt_nofp_s0.log <==
+
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+step 500/4000 maze=0.3937 add=1.1429 deps=0.3600 code_impact=0.3164 fp=0.0742 | 235 samples/s eta 63.4m
+step 1000/4000 maze=0.3611 add=0.4369 deps=0.0459 code_impact=0.1365 fp=0.0731 | 238 samples/s eta 53.9m
+step 1500/4000 maze=0.2783 add=0.0043 deps=0.0012 code_impact=0.0190 fp=0.0654 | 236 samples/s eta 45.1m
+step 2000/4000 maze=0.2256 add=0.0712 deps=0.0004 code_impact=0.0018 fp=0.0495 | 235 samples/s eta 36.3m
+step 2500/4000 maze=0.1156 add=0.0023 deps=0.0013 code_impact=0.0009 fp=0.0250 | 235 samples/s eta 27.2m
+step 3000/4000 maze=0.0548 add=0.0000 deps=0.0000 code_impact=0.0003 fp=0.0481 | 232 samples/s eta 18.4m
+step 3500/4000 maze=0.0203 add=0.0000 deps=0.0003 code_impact=0.0000 fp=0.0170 | 231 samples/s eta 9.3m
+step 4000/4000 maze=0.0170 add=0.0000 deps=0.0001 code_impact=0.0002 fp=0.0331 | 231 samples/s eta 0.0m
+saved /kaggle/working/ckpt/dt_nofp_s0.pt (4491.0s)
+
+==> /kaggle/working/logs/job0.log <==
+HF DEPS OK
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:  84%|████████▍ | 261/311 [00:00<00:00, 2597.05it/s]
+Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2631.43it/s]
+QWEN CACHED
+
+==> /kaggle/working/logs/job1.log <==
+POOLS READY in 64.7s
+
+==> /kaggle/working/logs/job2.log <==
+Generating train split: 100%|██████████| 120/120 [00:00<00:00, 21003.02 examples/s]
+
+Generating test split:   0%|          | 0/257 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 257/257 [00:00<00:00, 80467.01 examples/s]
+
+Generating validation split:   0%|          | 0/43 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 43/43 [00:00<00:00, 16178.24 examples/s]
+
+Generating prompt split:   0%|          | 0/7 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 7/7 [00:00<00:00, 2747.53 examples/s]
+
+Generating train split:   0%|          | 0/374 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 374/374 [00:00<00:00, 98072.50 examples/s]
+
+Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 500/500 [00:00<00:00, 141987.27 examples/s]
+
+Generating validation split:   0%|          | 0/90 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 90/90 [00:00<00:00, 35141.25 examples/s]
+
+Generating prompt split:   0%|          | 0/10 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 10/10 [00:00<00:00, 4009.47 examples/s]
+Preparing Vietnamese chat (vi-alpaca)...
+Preparing English chat (ultrachat_200k)...
+Wrote dataset to /tmp/text_canvas_mix: {'train': 12000, 'val': 300, 'gsm8k_test': 200, 'mbpp_test': 150, 'train_by_domain': {'math': 4800, 'code': 4200, 'vi_chat': 1600, 'en_chat': 1100, 'json_plan': 300}}
+
+==> /kaggle/working/logs/job3.log <==
+DONE RC0=1 RC1=1
+
+==> /kaggle/working/logs/mid_abl_full.log <==
+  File "/usr/local/lib/python3.13/dist-packages/peft/peft_model.py", line 177, in __init__
+    self.base_model = cls(model, {adapter_name: peft_config}, adapter_name)
+                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 344, in __init__
+    self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 978, in inject_adapter
+    self._create_and_replace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        peft_config, adapter_name, target, target_name, parent, current_key=key
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 389, in _create_and_replace
+    new_module = self._create_new_module(lora_config, adapter_name, target, device_map=device_map, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 552, in _create_new_module
+    new_module = dispatcher(target, adapter_name, config=lora_config, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/torchao.py", line 160, in dispatch_torchao
+    if not is_torchao_available():
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/import_utils.py", line 162, in is_torchao_available
+    raise ImportError(
+    ...<2 lines>...
+    )
+ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported
+
+==> /kaggle/working/logs/mid_abl_nojepa.log <==
+  File "/usr/local/lib/python3.13/dist-packages/peft/peft_model.py", line 177, in __init__
+    self.base_model = cls(model, {adapter_name: peft_config}, adapter_name)
+                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 344, in __init__
+    self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py", line 978, in inject_adapter
+    self._create_and_replace(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        peft_config, adapter_name, target, target_name, parent, current_key=key
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 389, in _create_and_replace
+    new_module = self._create_new_module(lora_config, adapter_name, target, device_map=device_map, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py", line 552, in _create_new_module
+    new_module = dispatcher(target, adapter_name, config=lora_config, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/torchao.py", line 160, in dispatch_torchao
+    if not is_torchao_available():
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/peft/import_utils.py", line 162, in is_torchao_available
+    raise ImportError(
+    ...<2 lines>...
+    )
+ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported
+
+==> /kaggle/working/logs/nar_nofp_s0.log <==
+maze: (60000, 64) in 0.6s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+nar_mpnn (d=204) params: 2.12M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.0)
+W1205 12:46:07.553000 330 torch/_inductor/utils.py:1731] [0/0_1] Not enough SMs to use max_autotune_gemm mode
+step 500/4000 maze=0.3800 add=1.3530 deps=0.3903 code_impact=0.4427 fp=0.1051 | 412 samples/s eta 36.2m
+step 1000/4000 maze=0.3757 add=0.3793 deps=0.1480 code_impact=0.1106 fp=0.0602 | 413 samples/s eta 31.0m
+step 1500/4000 maze=0.3173 add=0.0048 deps=0.0043 code_impact=0.1332 fp=0.0450 | 410 samples/s eta 26.0m
+step 2000/4000 maze=0.2601 add=0.0003 deps=0.0004 code_impact=0.0116 fp=0.0390 | 407 samples/s eta 21.0m
+step 2500/4000 maze=0.2278 add=0.0001 deps=0.0001 code_impact=0.0001 fp=0.0271 | 408 samples/s eta 15.7m
+step 3000/4000 maze=0.1457 add=0.0045 deps=0.0001 code_impact=0.0003 fp=0.0722 | 403 samples/s eta 10.6m
+step 3500/4000 maze=0.0862 add=0.0000 deps=0.0001 code_impact=0.0000 fp=0.0248 | 403 samples/s eta 5.3m
+step 4000/4000 maze=0.0638 add=0.0000 deps=0.0000 code_impact=0.0000 fp=0.0338 | 403 samples/s eta 0.0m
+saved /kaggle/working/ckpt/nar_nofp_s0.pt (2584.5s)

@@ -1,0 +1,1 @@
+{"d": 192, "heads": 6, "steps": 12000, "tasks": ["maze", "add", "deps", "code_impact"], "r_min": 4, "r_max": 24}

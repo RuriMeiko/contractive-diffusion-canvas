@@ -1,0 +1,139 @@
+[{"stream_name":"stderr","time":0.828975222,"data":"/kaggle/src/script.py:10: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":0.829005328,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":0.890721046,"data":"\n"}
+,{"stream_name":"stdout","time":0.891430316,"data":"[      0s] $ nproc; free -g | head -2; nvidia-smi -L; python -c 'import torch; print(torch.__version__, torch.cuda.device_count(), torch.cuda.is_bf16_supported(including_emulation=False))'\n"}
+,{"stream_name":"stdout","time":0.902013097,"data":"4\n"}
+,{"stream_name":"stdout","time":0.936046864,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":0.936243064,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":0.996480481,"data":"GPU 0: Tesla T4 (UUID: GPU-13f47d73-de4e-7a6d-62aa-495c4af61a69)\n"}
+,{"stream_name":"stdout","time":0.996646172,"data":"GPU 1: Tesla T4 (UUID: GPU-6fd22ec0-0867-2dae-fc5d-16c1b46eaae9)\n"}
+,{"stream_name":"stdout","time":8.387841832,"data":"2.11.0+cu130 2 False\n"}
+,{"stream_name":"stdout","time":11.058532408,"data":"\n"}
+,{"stream_name":"stdout","time":11.058561346,"data":"[     10s] $ python -c 'import os, time, numpy as np, canvas_v2 as c; os.makedirs(\"pools\", exist_ok=True); t0 = time.time(); [np.savez(f\"pools/canvasv2_{t}_60000.npz\", **c.make_set(t, c.TRAIN_SIZES[t], 60000, seed=100+i, pad_to=c.PADS[t])) for i, t in enumerate([\"maze\", \"add\", \"deps\", \"code_impact\"])]; print(f\"POOLS READY in {time.time()-t0:.1f}s\", flush=True)'\n"}
+,{"stream_name":"stdout","time":75.636034115,"data":"POOLS READY in 62.9s\n"}
+,{"stream_name":"stdout","time":76.074235409,"data":"[     75s] job0 exit 0\n"}
+,{"stream_name":"stdout","time":76.074270714,"data":"\n"}
+,{"stream_name":"stdout","time":76.074278671,"data":"[     75s] $ ( CUDA_VISIBLE_DEVICES=0 python canvas_v2.py train --arch dt_recall --steps 4000 --fp-weight 0.05 --seed 1 --amp auto --compile --save-every 4000 --out /kaggle/working/ckpt/dt_full_s1 \u003e /kaggle/working/logs/dt_full_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=0 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/dt_full_s1 --count 200 --iters 16,32,64,128,256,512 --sc-modes std,sc,resc --amp auto \u003e\u003e /kaggle/working/logs/dt_full_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=0 python canvas_v2.py train --arch dt_recall --steps 4000 --fp-weight 0.05 --seed 2 --amp auto --compile --save-every 4000 --out /kaggle/working/ckpt/dt_full_s2 \u003e /kaggle/working/logs/dt_full_s2.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=0 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/dt_full_s2 --count 200 --iters 16,32,64,128,256,512 --sc-modes std,sc,resc --amp auto \u003e\u003e /kaggle/working/logs/dt_full_s2.log 2\u003e\u00261 ) \u0026 P0=$!; ( CUDA_VISIBLE_DEVICES=1 python canvas_v2.py train --arch nar_mpnn --steps 4000 --fp-weight 0.05 --seed 1 --amp auto --compile --save-every 4000 --out /kaggle/working/ckpt/nar_full_s1 \u003e /kaggle/working/logs/nar_full_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=1 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/nar_full_s1 --count 200 --iters 16,32,64,128,256,512 --sc-modes std,sc,resc --amp auto \u003e\u003e /kaggle/working/logs/nar_full_s1.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=1 python canvas_v2.py train --arch nar_mpnn --steps 4000 --fp-weight 0.05 --seed 2 --amp auto --compile --save-every 4000 --out /kaggle/working/ckpt/nar_full_s2 \u003e /kaggle/working/logs/nar_full_s2.log 2\u003e\u00261 \u0026\u0026 CUDA_VISIBLE_DEVICES=1 python canvas_v2.py eval --ckpt /kaggle/working/ckpt/nar_full_s2 --count 200 --iters 16,32,64,128,256,512 --sc-modes std,sc,resc --amp auto \u003e\u003e /kaggle/working/logs/nar_full_s2.log 2\u003e\u00261 ) \u0026 P1=$!; wait $P0; RC0=$?; wait $P1; RC1=$?; echo DONE RC0=$RC0 RC1=$RC1; tail -n 25 /kaggle/working/logs/*.log; test $RC0 -eq 0 -a $RC1 -eq 0\n"}
+,{"stream_name":"stdout","time":15453.540350398,"data":"DONE RC0=0 RC1=0\n"}
+,{"stream_name":"stdout","time":15453.541472306,"data":"==\u003e /kaggle/working/logs/dt_full_s1.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.541491436,"data":"deps|128|resc        nodes= 128 r16=0.51 r32=0.55 r64=0.58 r128=0.58 r256=0.58 r512=0.58 | halt=0.56@77 (37.8s)\n"}
+,{"stream_name":"stdout","time":15453.541496777,"data":"deps|256             nodes= 256 r16=0.27 r32=0.27 r64=0.27 r128=0.27 r256=0.27 r512=0.27 | halt=0.27@123 (72.5s)\n"}
+,{"stream_name":"stdout","time":15453.541531273,"data":"deps|256|sc          nodes= 256 r16=0.27 r32=0.29 r64=0.29 r128=0.29 r256=0.29 r512=0.29 | halt=0.29@78 (72.8s)\n"}
+,{"stream_name":"stdout","time":15453.541542108,"data":"deps|256|resc        nodes= 256 r16=0.27 r32=0.28 r64=0.30 r128=0.30 r256=0.30 r512=0.30 | halt=0.29@73 (74.4s)\n"}
+,{"stream_name":"stdout","time":15453.541547066,"data":"deps|512             nodes= 512 r16=0.10 r32=0.09 r64=0.09 r128=0.09 r256=0.09 r512=0.09 | halt=0.09@166 (145.0s)\n"}
+,{"stream_name":"stdout","time":15453.5415522,"data":"deps|512|sc          nodes= 512 r16=0.09 r32=0.10 r64=0.10 r128=0.10 r256=0.10 r512=0.10 | halt=0.10@99 (145.5s)\n"}
+,{"stream_name":"stdout","time":15453.541564861,"data":"deps|512|resc        nodes= 512 r16=0.10 r32=0.10 r64=0.10 r128=0.10 r256=0.10 r512=0.10 | halt=0.10@96 (148.6s)\n"}
+,{"stream_name":"stdout","time":15453.541572552,"data":"code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.0s)\n"}
+,{"stream_name":"stdout","time":15453.541577275,"data":"code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.9s)\n"}
+,{"stream_name":"stdout","time":15453.541582068,"data":"code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.1s)\n"}
+,{"stream_name":"stdout","time":15453.54160643,"data":"code_impact|32       nodes=  32 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (10.5s)\n"}
+,{"stream_name":"stdout","time":15453.541611673,"data":"code_impact|32|sc    nodes=  32 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=0.99@16 (10.5s)\n"}
+,{"stream_name":"stdout","time":15453.541616639,"data":"code_impact|32|resc  nodes=  32 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=0.99@16 (10.6s)\n"}
+,{"stream_name":"stdout","time":15453.541621537,"data":"code_impact|64       nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.8s)\n"}
+,{"stream_name":"stdout","time":15453.541626206,"data":"code_impact|64|sc    nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.8s)\n"}
+,{"stream_name":"stdout","time":15453.541630942,"data":"code_impact|64|resc  nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.9s)\n"}
+,{"stream_name":"stdout","time":15453.541635721,"data":"code_impact|64 clamp+inpaint: draft=0.52 no_clamp=0.97 clamp=0.97\n"}
+,{"stream_name":"stdout","time":15453.541640624,"data":"code_impact|128      nodes= 128 r16=0.76 r32=0.77 r64=0.79 r128=0.79 r256=0.79 r512=0.78 | halt=0.83@47 (36.7s)\n"}
+,{"stream_name":"stdout","time":15453.54164572,"data":"code_impact|128|sc   nodes= 128 r16=0.74 r32=0.85 r64=0.83 r128=0.86 r256=0.86 r512=0.88 | halt=0.88@40 (36.9s)\n"}
+,{"stream_name":"stdout","time":15453.541650839,"data":"code_impact|128|resc nodes= 128 r16=0.72 r32=0.85 r64=0.86 r128=0.86 r256=0.85 r512=0.87 | halt=0.89@38 (37.7s)\n"}
+,{"stream_name":"stdout","time":15453.541664373,"data":"code_impact|128 clamp+inpaint: draft=0.07 no_clamp=0.77 clamp=0.83\n"}
+,{"stream_name":"stdout","time":15453.541668196,"data":"code_impact|256      nodes= 256 r16=0.07 r32=0.21 r64=0.20 r128=0.21 r256=0.26 r512=0.25 | halt=0.27@193 (72.6s)\n"}
+,{"stream_name":"stdout","time":15453.541671961,"data":"code_impact|256|sc   nodes= 256 r16=0.07 r32=0.27 r64=0.29 r128=0.28 r256=0.28 r512=0.28 | halt=0.33@171 (73.0s)\n"}
+,{"stream_name":"stdout","time":15453.541675924,"data":"code_impact|256|resc nodes= 256 r16=0.08 r32=0.28 r64=0.28 r128=0.27 r256=0.26 r512=0.26 | halt=0.32@176 (74.5s)\n"}
+,{"stream_name":"stdout","time":15453.541679447,"data":"wrote /kaggle/working/ckpt/dt_full_s1_eval.json\n"}
+,{"stream_name":"stdout","time":15453.541683292,"data":"\n"}
+,{"stream_name":"stdout","time":15453.541686831,"data":"==\u003e /kaggle/working/logs/dt_full_s2.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.541691292,"data":"deps|128|resc        nodes= 128 r16=0.59 r32=0.62 r64=0.63 r128=0.62 r256=0.61 r512=0.61 | halt=0.62@102 (38.1s)\n"}
+,{"stream_name":"stdout","time":15453.541706347,"data":"deps|256             nodes= 256 r16=0.30 r32=0.35 r64=0.33 r128=0.34 r256=0.33 r512=0.34 | halt=0.34@198 (72.8s)\n"}
+,{"stream_name":"stdout","time":15453.541710419,"data":"deps|256|sc          nodes= 256 r16=0.29 r32=0.33 r64=0.34 r128=0.34 r256=0.33 r512=0.34 | halt=0.33@192 (73.3s)\n"}
+,{"stream_name":"stdout","time":15453.541714422,"data":"deps|256|resc        nodes= 256 r16=0.31 r32=0.34 r64=0.34 r128=0.34 r256=0.34 r512=0.36 | halt=0.35@210 (74.8s)\n"}
+,{"stream_name":"stdout","time":15453.541718307,"data":"deps|512             nodes= 512 r16=0.09 r32=0.10 r64=0.12 r128=0.10 r256=0.12 r512=0.12 | halt=0.12@264 (145.8s)\n"}
+,{"stream_name":"stdout","time":15453.541721814,"data":"deps|512|sc          nodes= 512 r16=0.08 r32=0.11 r64=0.11 r128=0.12 r256=0.12 r512=0.12 | halt=0.12@250 (146.5s)\n"}
+,{"stream_name":"stdout","time":15453.541725259,"data":"deps|512|resc        nodes= 512 r16=0.07 r32=0.12 r64=0.11 r128=0.12 r256=0.12 r512=0.11 | halt=0.11@301 (149.5s)\n"}
+,{"stream_name":"stdout","time":15453.541728606,"data":"code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.1s)\n"}
+,{"stream_name":"stdout","time":15453.541736655,"data":"code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.1s)\n"}
+,{"stream_name":"stdout","time":15453.541739079,"data":"code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.2s)\n"}
+,{"stream_name":"stdout","time":15453.541741358,"data":"code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (10.6s)\n"}
+,{"stream_name":"stdout","time":15453.541743653,"data":"code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (10.6s)\n"}
+,{"stream_name":"stdout","time":15453.541803352,"data":"code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (10.6s)\n"}
+,{"stream_name":"stdout","time":15453.541809804,"data":"code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (19.0s)\n"}
+,{"stream_name":"stdout","time":15453.541813322,"data":"code_impact|64|sc    nodes=  64 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (19.1s)\n"}
+,{"stream_name":"stdout","time":15453.541816676,"data":"code_impact|64|resc  nodes=  64 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (19.0s)\n"}
+,{"stream_name":"stdout","time":15453.541838424,"data":"code_impact|64 clamp+inpaint: draft=0.79 no_clamp=0.99 clamp=0.99\n"}
+,{"stream_name":"stdout","time":15453.54185072,"data":"code_impact|128      nodes= 128 r16=0.86 r32=0.88 r64=0.86 r128=0.88 r256=0.89 r512=0.89 | halt=0.89@24 (37.1s)\n"}
+,{"stream_name":"stdout","time":15453.541854436,"data":"code_impact|128|sc   nodes= 128 r16=0.87 r32=0.94 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.94@28 (37.3s)\n"}
+,{"stream_name":"stdout","time":15453.541857914,"data":"code_impact|128|resc nodes= 128 r16=0.87 r32=0.94 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.94@26 (37.6s)\n"}
+,{"stream_name":"stdout","time":15453.541870072,"data":"code_impact|128 clamp+inpaint: draft=0.13 no_clamp=0.83 clamp=0.93\n"}
+,{"stream_name":"stdout","time":15453.541877536,"data":"code_impact|256      nodes= 256 r16=0.24 r32=0.39 r64=0.39 r128=0.38 r256=0.41 r512=0.39 | halt=0.47@102 (72.9s)\n"}
+,{"stream_name":"stdout","time":15453.541879882,"data":"code_impact|256|sc   nodes= 256 r16=0.22 r32=0.56 r64=0.57 r128=0.57 r256=0.58 r512=0.59 | halt=0.64@84 (73.1s)\n"}
+,{"stream_name":"stdout","time":15453.541882202,"data":"code_impact|256|resc nodes= 256 r16=0.27 r32=0.60 r64=0.59 r128=0.60 r256=0.59 r512=0.60 | halt=0.66@86 (74.8s)\n"}
+,{"stream_name":"stdout","time":15453.541884544,"data":"wrote /kaggle/working/ckpt/dt_full_s2_eval.json\n"}
+,{"stream_name":"stdout","time":15453.541886926,"data":"\n"}
+,{"stream_name":"stdout","time":15453.541896769,"data":"==\u003e /kaggle/working/logs/job0.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.541899548,"data":"POOLS READY in 62.9s\n"}
+,{"stream_name":"stdout","time":15453.541901769,"data":"\n"}
+,{"stream_name":"stdout","time":15453.541903969,"data":"==\u003e /kaggle/working/logs/job1.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.541911944,"data":"DONE RC0=0 RC1=0\n"}
+,{"stream_name":"stdout","time":15453.541926283,"data":"\n"}
+,{"stream_name":"stdout","time":15453.541940438,"data":"==\u003e /kaggle/working/logs/nar_full_s1.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.541944876,"data":"deps|128|resc        nodes= 128 r16=0.79 r32=0.94 r64=0.99 r128=1.00 r256=0.99 r512=0.99 | halt=1.00@27 (43.3s)\n"}
+,{"stream_name":"stdout","time":15453.541948519,"data":"deps|256             nodes= 256 r16=0.28 r32=0.44 r64=0.54 r128=0.58 r256=0.59 r512=0.60 | halt=0.59@187 (83.5s)\n"}
+,{"stream_name":"stdout","time":15453.541952002,"data":"deps|256|sc          nodes= 256 r16=0.24 r32=0.53 r64=0.62 r128=0.68 r256=0.70 r512=0.71 | halt=0.71@154 (84.3s)\n"}
+,{"stream_name":"stdout","time":15453.541961847,"data":"deps|256|resc        nodes= 256 r16=0.26 r32=0.55 r64=0.62 r128=0.68 r256=0.71 r512=0.72 | halt=0.74@174 (85.7s)\n"}
+,{"stream_name":"stdout","time":15453.541965567,"data":"deps|512             nodes= 512 r16=0.02 r32=0.07 r64=0.07 r128=0.20 r256=0.20 r512=0.21 | halt=0.21@356 (167.2s)\n"}
+,{"stream_name":"stdout","time":15453.541968949,"data":"deps|512|sc          nodes= 512 r16=0.01 r32=0.16 r64=0.22 r128=0.26 r256=0.28 r512=0.28 | halt=0.28@342 (168.5s)\n"}
+,{"stream_name":"stdout","time":15453.54198034,"data":"deps|512|resc        nodes= 512 r16=0.03 r32=0.17 r64=0.22 r128=0.28 r256=0.29 r512=0.28 | halt=0.29@374 (171.5s)\n"}
+,{"stream_name":"stdout","time":15453.541983914,"data":"code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.0s)\n"}
+,{"stream_name":"stdout","time":15453.541987378,"data":"code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (7.9s)\n"}
+,{"stream_name":"stdout","time":15453.542000951,"data":"code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.0s)\n"}
+,{"stream_name":"stdout","time":15453.542003631,"data":"code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.7s)\n"}
+,{"stream_name":"stdout","time":15453.542027221,"data":"code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.8s)\n"}
+,{"stream_name":"stdout","time":15453.542032181,"data":"code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.8s)\n"}
+,{"stream_name":"stdout","time":15453.542036448,"data":"code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.3s)\n"}
+,{"stream_name":"stdout","time":15453.542040676,"data":"code_impact|64|sc    nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.4s)\n"}
+,{"stream_name":"stdout","time":15453.542050678,"data":"code_impact|64|resc  nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.5s)\n"}
+,{"stream_name":"stdout","time":15453.542054298,"data":"code_impact|64 clamp+inpaint: draft=0.80 no_clamp=0.99 clamp=0.99\n"}
+,{"stream_name":"stdout","time":15453.542063321,"data":"code_impact|128      nodes= 128 r16=0.82 r32=0.86 r64=0.85 r128=0.85 r256=0.85 r512=0.85 | halt=0.85@23 (42.4s)\n"}
+,{"stream_name":"stdout","time":15453.542074976,"data":"code_impact|128|sc   nodes= 128 r16=0.81 r32=0.82 r64=0.82 r128=0.82 r256=0.82 r512=0.82 | halt=0.82@24 (42.5s)\n"}
+,{"stream_name":"stdout","time":15453.542078583,"data":"code_impact|128|resc nodes= 128 r16=0.81 r32=0.82 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.82@24 (42.6s)\n"}
+,{"stream_name":"stdout","time":15453.542082098,"data":"code_impact|128 clamp+inpaint: draft=0.10 no_clamp=0.85 clamp=0.81\n"}
+,{"stream_name":"stdout","time":15453.542085389,"data":"code_impact|256      nodes= 256 r16=0.08 r32=0.18 r64=0.21 r128=0.21 r256=0.21 r512=0.21 | halt=0.21@74 (83.6s)\n"}
+,{"stream_name":"stdout","time":15453.542100468,"data":"code_impact|256|sc   nodes= 256 r16=0.07 r32=0.15 r64=0.14 r128=0.15 r256=0.15 r512=0.15 | halt=0.14@59 (83.9s)\n"}
+,{"stream_name":"stdout","time":15453.542103644,"data":"code_impact|256|resc nodes= 256 r16=0.04 r32=0.14 r64=0.15 r128=0.15 r256=0.15 r512=0.15 | halt=0.14@57 (85.1s)\n"}
+,{"stream_name":"stdout","time":15453.542115446,"data":"wrote /kaggle/working/ckpt/nar_full_s1_eval.json\n"}
+,{"stream_name":"stdout","time":15453.542129559,"data":"\n"}
+,{"stream_name":"stdout","time":15453.542133508,"data":"==\u003e /kaggle/working/logs/nar_full_s2.log \u003c==\n"}
+,{"stream_name":"stdout","time":15453.542137519,"data":"deps|128|resc        nodes= 128 r16=0.65 r32=0.74 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.75@24 (43.6s)\n"}
+,{"stream_name":"stdout","time":15453.542159777,"data":"deps|256             nodes= 256 r16=0.35 r32=0.35 r64=0.35 r128=0.35 r256=0.35 r512=0.35 | halt=0.35@24 (83.5s)\n"}
+,{"stream_name":"stdout","time":15453.542164734,"data":"deps|256|sc          nodes= 256 r16=0.35 r32=0.40 r64=0.40 r128=0.40 r256=0.40 r512=0.40 | halt=0.40@29 (83.7s)\n"}
+,{"stream_name":"stdout","time":15453.542169035,"data":"deps|256|resc        nodes= 256 r16=0.34 r32=0.39 r64=0.46 r128=0.47 r256=0.47 r512=0.47 | halt=0.39@28 (85.5s)\n"}
+,{"stream_name":"stdout","time":15453.542173042,"data":"deps|512             nodes= 512 r16=0.12 r32=0.12 r64=0.12 r128=0.12 r256=0.12 r512=0.12 | halt=0.12@26 (167.0s)\n"}
+,{"stream_name":"stdout","time":15453.542191885,"data":"deps|512|sc          nodes= 512 r16=0.12 r32=0.14 r64=0.14 r128=0.14 r256=0.14 r512=0.14 | halt=0.14@32 (167.6s)\n"}
+,{"stream_name":"stdout","time":15453.542211814,"data":"deps|512|resc        nodes= 512 r16=0.12 r32=0.14 r64=0.15 r128=0.16 r256=0.15 r512=0.16 | halt=0.14@33 (171.3s)\n"}
+,{"stream_name":"stdout","time":15453.542216442,"data":"code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (8.0s)\n"}
+,{"stream_name":"stdout","time":15453.542220798,"data":"code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (8.1s)\n"}
+,{"stream_name":"stdout","time":15453.542235469,"data":"code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (7.9s)\n"}
+,{"stream_name":"stdout","time":15453.542239051,"data":"code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)\n"}
+,{"stream_name":"stdout","time":15453.542243778,"data":"code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)\n"}
+,{"stream_name":"stdout","time":15453.542247912,"data":"code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)\n"}
+,{"stream_name":"stdout","time":15453.542252513,"data":"code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.3s)\n"}
+,{"stream_name":"stdout","time":15453.542256668,"data":"code_impact|64|sc    nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (21.4s)\n"}
+,{"stream_name":"stdout","time":15453.542265555,"data":"code_impact|64|resc  nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (21.5s)\n"}
+,{"stream_name":"stdout","time":15453.542269849,"data":"code_impact|64 clamp+inpaint: draft=0.77 no_clamp=0.99 clamp=1.00\n"}
+,{"stream_name":"stdout","time":15453.542274374,"data":"code_impact|128      nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.5s)\n"}
+,{"stream_name":"stdout","time":15453.542278824,"data":"code_impact|128|sc   nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.6s)\n"}
+,{"stream_name":"stdout","time":15453.542283377,"data":"code_impact|128|resc nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.7s)\n"}
+,{"stream_name":"stdout","time":15453.542293301,"data":"code_impact|128 clamp+inpaint: draft=0.34 no_clamp=0.99 clamp=1.00\n"}
+,{"stream_name":"stdout","time":15453.542297457,"data":"code_impact|256      nodes= 256 r16=0.65 r32=0.79 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.81@28 (83.7s)\n"}
+,{"stream_name":"stdout","time":15453.542301724,"data":"code_impact|256|sc   nodes= 256 r16=0.66 r32=0.77 r64=0.77 r128=0.77 r256=0.77 r512=0.77 | halt=0.78@29 (83.8s)\n"}
+,{"stream_name":"stdout","time":15453.542306371,"data":"code_impact|256|resc nodes= 256 r16=0.68 r32=0.77 r64=0.79 r128=0.79 r256=0.79 r512=0.79 | halt=0.79@29 (83.8s)\n"}
+,{"stream_name":"stdout","time":15453.542310777,"data":"wrote /kaggle/working/ckpt/nar_full_s2_eval.json\n"}
+,{"stream_name":"stdout","time":15453.542796163,"data":"[  15453s] job1 exit 0\n"}
+,{"stream_name":"stdout","time":15453.542804598,"data":"[  15453s] ALL DONE\n"}
+,{"stream_name":"stderr","time":15455.584049387,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15455.584077771,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15455.803720032,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15455.803754666,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15456.573361624,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15457.448341088,"data":"[NbConvertApp] Writing 312344 bytes to __results__.html\n"}
+]

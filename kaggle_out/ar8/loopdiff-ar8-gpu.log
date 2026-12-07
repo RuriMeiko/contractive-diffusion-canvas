@@ -1,0 +1,85 @@
+[{"stream_name":"stderr","time":1.085049142,"data":"/kaggle/src/script.py:9: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.085085926,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.170721156,"data":"\n"}
+,{"stream_name":"stdout","time":1.170770677,"data":"[      0s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":1.184623616,"data":"4\n"}
+,{"stream_name":"stdout","time":1.227308454,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.227328419,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":8.301754159,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":10.755175792,"data":"\n"}
+,{"stream_name":"stdout","time":10.755210699,"data":"[     10s] $ python -c \"import train; train.get_pools()\"\n"}
+,{"stream_name":"stdout","time":140.645619501,"data":"pool n=4: 200000 samples in 128s\n"}
+,{"stream_name":"stdout","time":299.856217318,"data":"pool n=5: 200000 samples in 159s\n"}
+,{"stream_name":"stdout","time":300.452752948,"data":"\n"}
+,{"stream_name":"stdout","time":300.452797008,"data":"[    299s] $ python train.py --model ar --layers 8 --steps 15000 --out /kaggle/working/ckpt/ar8.pt\n"}
+,{"stream_name":"stdout","time":302.793470966,"data":"ar: 3.55M params\n"}
+,{"stream_name":"stdout","time":375.983005245,"data":"step 250 loss 1.0875 lr 5.00e-04 3.7 it/s 470 samples/s eta 67m\n"}
+,{"stream_name":"stdout","time":447.459015698,"data":"step 500 loss 0.4126 lr 1.00e-03 3.6 it/s 458 samples/s eta 67m\n"}
+,{"stream_name":"stdout","time":520.073390269,"data":"step 750 loss 0.1723 lr 9.99e-04 3.5 it/s 452 samples/s eta 67m\n"}
+,{"stream_name":"stdout","time":594.010711263,"data":"step 1000 loss 0.0920 lr 9.97e-04 3.5 it/s 447 samples/s eta 67m\n"}
+,{"stream_name":"stdout","time":667.603048609,"data":"step 1250 loss 0.0526 lr 9.94e-04 3.5 it/s 445 samples/s eta 66m\n"}
+,{"stream_name":"stdout","time":741.2848181,"data":"step 1500 loss 0.0380 lr 9.89e-04 3.5 it/s 443 samples/s eta 65m\n"}
+,{"stream_name":"stdout","time":816.073228517,"data":"step 1750 loss 0.0245 lr 9.84e-04 3.4 it/s 441 samples/s eta 64m\n"}
+,{"stream_name":"stdout","time":890.114561702,"data":"step 2000 loss 0.0184 lr 9.76e-04 3.4 it/s 440 samples/s eta 63m\n"}
+,{"stream_name":"stdout","time":963.924614545,"data":"step 2250 loss 0.0155 lr 9.68e-04 3.4 it/s 439 samples/s eta 62m\n"}
+,{"stream_name":"stdout","time":1039.920378271,"data":"step 2500 loss 0.0145 lr 9.58e-04 3.4 it/s 437 samples/s eta 61m\n"}
+,{"stream_name":"stdout","time":1114.758331809,"data":"step 2750 loss 0.0154 lr 9.48e-04 3.4 it/s 436 samples/s eta 60m\n"}
+,{"stream_name":"stdout","time":1189.586852152,"data":"step 3000 loss 0.0134 lr 9.36e-04 3.4 it/s 436 samples/s eta 59m\n"}
+,{"stream_name":"stdout","time":1263.925018433,"data":"step 3250 loss 0.0106 lr 9.22e-04 3.4 it/s 435 samples/s eta 58m\n"}
+,{"stream_name":"stdout","time":1337.621318871,"data":"step 3500 loss 0.0074 lr 9.08e-04 3.4 it/s 435 samples/s eta 56m\n"}
+,{"stream_name":"stdout","time":1414.34840701,"data":"step 3750 loss 0.0083 lr 8.93e-04 3.4 it/s 434 samples/s eta 55m\n"}
+,{"stream_name":"stdout","time":1489.666380906,"data":"step 4000 loss 0.0110 lr 8.77e-04 3.4 it/s 433 samples/s eta 54m\n"}
+,{"stream_name":"stdout","time":1565.188390599,"data":"step 4250 loss 0.0064 lr 8.59e-04 3.4 it/s 433 samples/s eta 53m\n"}
+,{"stream_name":"stdout","time":1641.38253319,"data":"step 4500 loss 0.0053 lr 8.41e-04 3.4 it/s 432 samples/s eta 52m\n"}
+,{"stream_name":"stdout","time":1717.245689838,"data":"step 4750 loss 0.0063 lr 8.22e-04 3.4 it/s 431 samples/s eta 51m\n"}
+,{"stream_name":"stdout","time":1793.334916942,"data":"step 5000 loss 0.0033 lr 8.03e-04 3.4 it/s 431 samples/s eta 50m\n"}
+,{"stream_name":"stdout","time":1868.042755864,"data":"step 5250 loss 0.0026 lr 7.82e-04 3.4 it/s 431 samples/s eta 48m\n"}
+,{"stream_name":"stdout","time":1941.998072848,"data":"step 5500 loss 0.0034 lr 7.61e-04 3.4 it/s 431 samples/s eta 47m\n"}
+,{"stream_name":"stdout","time":2018.268845555,"data":"step 5750 loss 0.0048 lr 7.39e-04 3.4 it/s 430 samples/s eta 46m\n"}
+,{"stream_name":"stdout","time":2093.345086611,"data":"step 6000 loss 0.0030 lr 7.17e-04 3.4 it/s 430 samples/s eta 45m\n"}
+,{"stream_name":"stdout","time":2166.930742569,"data":"step 6250 loss 0.0028 lr 6.94e-04 3.4 it/s 430 samples/s eta 43m\n"}
+,{"stream_name":"stdout","time":2239.909471652,"data":"step 6500 loss 0.0017 lr 6.70e-04 3.4 it/s 431 samples/s eta 42m\n"}
+,{"stream_name":"stdout","time":2313.784866724,"data":"step 6750 loss 0.0017 lr 6.47e-04 3.4 it/s 431 samples/s eta 41m\n"}
+,{"stream_name":"stdout","time":2388.066069515,"data":"step 7000 loss 0.0034 lr 6.23e-04 3.4 it/s 431 samples/s eta 40m\n"}
+,{"stream_name":"stdout","time":2461.3906594,"data":"step 7250 loss 0.0030 lr 5.99e-04 3.4 it/s 431 samples/s eta 38m\n"}
+,{"stream_name":"stdout","time":2537.187746135,"data":"step 7500 loss 0.0031 lr 5.74e-04 3.4 it/s 431 samples/s eta 37m\n"}
+,{"stream_name":"stdout","time":2611.573308427,"data":"step 7750 loss 0.0025 lr 5.50e-04 3.4 it/s 431 samples/s eta 36m\n"}
+,{"stream_name":"stdout","time":2686.958762872,"data":"step 8000 loss 0.0015 lr 5.26e-04 3.4 it/s 430 samples/s eta 35m\n"}
+,{"stream_name":"stdout","time":2760.364238913,"data":"step 8250 loss 0.0020 lr 5.01e-04 3.4 it/s 431 samples/s eta 33m\n"}
+,{"stream_name":"stdout","time":2834.723711407,"data":"step 8500 loss 0.0024 lr 4.77e-04 3.4 it/s 431 samples/s eta 32m\n"}
+,{"stream_name":"stdout","time":2909.246579716,"data":"step 8750 loss 0.0023 lr 4.53e-04 3.4 it/s 431 samples/s eta 31m\n"}
+,{"stream_name":"stdout","time":2982.733858434,"data":"step 9000 loss 0.0013 lr 4.30e-04 3.4 it/s 431 samples/s eta 30m\n"}
+,{"stream_name":"stdout","time":3056.617987984,"data":"step 9250 loss 0.0018 lr 4.06e-04 3.4 it/s 431 samples/s eta 28m\n"}
+,{"stream_name":"stdout","time":3130.383797167,"data":"step 9500 loss 0.0012 lr 3.83e-04 3.4 it/s 431 samples/s eta 27m\n"}
+,{"stream_name":"stdout","time":3205.174359431,"data":"step 9750 loss 0.0012 lr 3.61e-04 3.4 it/s 431 samples/s eta 26m\n"}
+,{"stream_name":"stdout","time":3278.819515886,"data":"step 10000 loss 0.0007 lr 3.39e-04 3.4 it/s 431 samples/s eta 25m\n"}
+,{"stream_name":"stdout","time":3355.276870416,"data":"step 10250 loss 0.0018 lr 3.18e-04 3.4 it/s 431 samples/s eta 24m\n"}
+,{"stream_name":"stdout","time":3429.939777045,"data":"step 10500 loss 0.0014 lr 2.97e-04 3.4 it/s 430 samples/s eta 22m\n"}
+,{"stream_name":"stdout","time":3504.583849559,"data":"step 10750 loss 0.0012 lr 2.78e-04 3.4 it/s 430 samples/s eta 21m\n"}
+,{"stream_name":"stdout","time":3577.557368773,"data":"step 11000 loss 0.0014 lr 2.59e-04 3.4 it/s 431 samples/s eta 20m\n"}
+,{"stream_name":"stdout","time":3652.929304841,"data":"step 11250 loss 0.0017 lr 2.41e-04 3.4 it/s 430 samples/s eta 19m\n"}
+,{"stream_name":"stdout","time":3725.890436586,"data":"step 11500 loss 0.0007 lr 2.23e-04 3.4 it/s 431 samples/s eta 17m\n"}
+,{"stream_name":"stdout","time":3798.511607673,"data":"step 11750 loss 0.0012 lr 2.07e-04 3.4 it/s 431 samples/s eta 16m\n"}
+,{"stream_name":"stdout","time":3871.952387243,"data":"step 12000 loss 0.0005 lr 1.92e-04 3.4 it/s 431 samples/s eta 15m\n"}
+,{"stream_name":"stdout","time":3945.308376639,"data":"step 12250 loss 0.0005 lr 1.78e-04 3.4 it/s 431 samples/s eta 14m\n"}
+,{"stream_name":"stdout","time":4021.470003231,"data":"step 12500 loss 0.0009 lr 1.64e-04 3.4 it/s 431 samples/s eta 12m\n"}
+,{"stream_name":"stdout","time":4096.467176974,"data":"step 12750 loss 0.0010 lr 1.52e-04 3.4 it/s 431 samples/s eta 11m\n"}
+,{"stream_name":"stdout","time":4171.832985918,"data":"step 13000 loss 0.0007 lr 1.42e-04 3.4 it/s 431 samples/s eta 10m\n"}
+,{"stream_name":"stdout","time":4246.261485275,"data":"step 13250 loss 0.0008 lr 1.32e-04 3.4 it/s 431 samples/s eta 9m\n"}
+,{"stream_name":"stdout","time":4320.946811849,"data":"step 13500 loss 0.0006 lr 1.24e-04 3.4 it/s 431 samples/s eta 7m\n"}
+,{"stream_name":"stdout","time":4395.012523111,"data":"step 13750 loss 0.0002 lr 1.16e-04 3.4 it/s 431 samples/s eta 6m\n"}
+,{"stream_name":"stdout","time":4468.678077383,"data":"step 14000 loss 0.0001 lr 1.11e-04 3.4 it/s 431 samples/s eta 5m\n"}
+,{"stream_name":"stdout","time":4543.432494491,"data":"step 14250 loss 0.0003 lr 1.06e-04 3.4 it/s 431 samples/s eta 4m\n"}
+,{"stream_name":"stdout","time":4617.664082296,"data":"step 14500 loss 0.0003 lr 1.03e-04 3.4 it/s 431 samples/s eta 2m\n"}
+,{"stream_name":"stdout","time":4691.120677289,"data":"step 14750 loss 0.0001 lr 1.01e-04 3.4 it/s 431 samples/s eta 1m\n"}
+,{"stream_name":"stdout","time":4763.964274554,"data":"step 15000 loss 0.0001 lr 1.00e-04 3.4 it/s 431 samples/s eta 0m\n"}
+,{"stream_name":"stdout","time":4763.999587489,"data":"saved /kaggle/working/ckpt/ar8.pt\n"}
+,{"stream_name":"stdout","time":4764.846067547,"data":"[   4764s] exit 0\n"}
+,{"stream_name":"stdout","time":4764.846100374,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":4766.984902099,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4766.984945668,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4767.21640011,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4767.216430123,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4767.993394917,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4768.906534911,"data":"[NbConvertApp] Writing 302085 bytes to __results__.html\n"}
+]

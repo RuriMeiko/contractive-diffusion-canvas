@@ -1,0 +1,31 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1035.12it/s]
+loaded init weights from /kaggle/working/ckpt/gpu_v2_p1
+JAX InlineCanvasV2 on 2x gpu (dtype=float16): canvas=3.93M lora=1.84M bs=8 hook=13
+XLA compiled + first 10 steps in 117.1s
+step 50/1200 loss=1.6415 ce=0.4762 jepa=3.884 j_acc=0.09 fp=0.01232 | 0.97 step/s 8 samp/s eta 19.9m
+step 100/1200 loss=1.6244 ce=0.4655 jepa=3.862 j_acc=0.08 fp=0.01176 | 0.99 step/s 8 samp/s eta 18.5m
+step 150/1200 loss=1.5921 ce=0.4334 jepa=3.862 j_acc=0.09 fp=0.01194 | 0.99 step/s 8 samp/s eta 17.7m
+step 200/1200 loss=1.6134 ce=0.4533 jepa=3.866 j_acc=0.09 fp=0.01249 | 0.99 step/s 8 samp/s eta 16.9m
+step 250/1200 loss=1.5788 ce=0.4173 jepa=3.871 j_acc=0.08 fp=0.01189 | 0.99 step/s 8 samp/s eta 16.1m
+step 300/1200 loss=1.5679 ce=0.4199 jepa=3.826 j_acc=0.09 fp=0.01128 | 0.98 step/s 8 samp/s eta 15.2m
+step 350/1200 loss=1.5524 ce=0.3973 jepa=3.850 j_acc=0.08 fp=0.01152 | 0.98 step/s 8 samp/s eta 14.4m
+step 400/1200 loss=1.5479 ce=0.3985 jepa=3.831 j_acc=0.09 fp=0.01148 | 0.98 step/s 8 samp/s eta 13.6m
+step 450/1200 loss=1.5706 ce=0.4194 jepa=3.837 j_acc=0.09 fp=0.01086 | 0.98 step/s 8 samp/s eta 12.7m
+step 500/1200 loss=1.5538 ce=0.3992 jepa=3.848 j_acc=0.08 fp=0.01073 | 0.98 step/s 8 samp/s eta 11.9m
+step 550/1200 loss=1.5328 ce=0.3813 jepa=3.838 j_acc=0.09 fp=0.01086 | 0.98 step/s 8 samp/s eta 11.0m
+step 600/1200 loss=1.5187 ce=0.3707 jepa=3.826 j_acc=0.09 fp=0.01062 | 0.98 step/s 8 samp/s eta 10.2m
+step 650/1200 loss=1.5065 ce=0.3586 jepa=3.826 j_acc=0.09 fp=0.01041 | 0.98 step/s 8 samp/s eta 9.4m
+step 700/1200 loss=1.5067 ce=0.3543 jepa=3.841 j_acc=0.10 fp=0.01018 | 0.98 step/s 8 samp/s eta 8.5m
+step 750/1200 loss=1.5108 ce=0.3640 jepa=3.822 j_acc=0.10 fp=0.01004 | 0.98 step/s 8 samp/s eta 7.7m
+step 800/1200 loss=1.4910 ce=0.3507 jepa=3.800 j_acc=0.09 fp=0.00987 | 0.98 step/s 8 samp/s eta 6.8m
+step 850/1200 loss=1.4789 ce=0.3340 jepa=3.816 j_acc=0.09 fp=0.00958 | 0.98 step/s 8 samp/s eta 6.0m
+step 900/1200 loss=1.4787 ce=0.3363 jepa=3.807 j_acc=0.10 fp=0.01004 | 0.98 step/s 8 samp/s eta 5.1m
+step 950/1200 loss=1.4968 ce=0.3509 jepa=3.819 j_acc=0.09 fp=0.00988 | 0.98 step/s 8 samp/s eta 4.3m
+step 1000/1200 loss=1.4951 ce=0.3506 jepa=3.814 j_acc=0.10 fp=0.01000 | 0.98 step/s 8 samp/s eta 3.4m
+step 1050/1200 loss=1.4651 ce=0.3202 jepa=3.816 j_acc=0.10 fp=0.00999 | 0.98 step/s 8 samp/s eta 2.6m
+step 1100/1200 loss=1.4756 ce=0.3325 jepa=3.810 j_acc=0.10 fp=0.00999 | 0.98 step/s 8 samp/s eta 1.7m
+step 1150/1200 loss=1.4721 ce=0.3338 jepa=3.794 j_acc=0.10 fp=0.00971 | 0.98 step/s 8 samp/s eta 0.9m
+step 1200/1200 loss=1.4555 ce=0.3186 jepa=3.789 j_acc=0.10 fp=0.01007 | 0.98 step/s 8 samp/s eta 0.0m
+saved /kaggle/working/ckpt/gpu_v2_p2_canvas.npz (1336.6s)

@@ -1,0 +1,15 @@
+maze: (60000, 64) in 0.6s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+nar_mpnn (d=204) params: 2.12M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.0)
+W1205 12:46:07.553000 330 torch/_inductor/utils.py:1731] [0/0_1] Not enough SMs to use max_autotune_gemm mode
+step 500/4000 maze=0.3800 add=1.3530 deps=0.3903 code_impact=0.4427 fp=0.1051 | 412 samples/s eta 36.2m
+step 1000/4000 maze=0.3757 add=0.3793 deps=0.1480 code_impact=0.1106 fp=0.0602 | 413 samples/s eta 31.0m
+step 1500/4000 maze=0.3173 add=0.0048 deps=0.0043 code_impact=0.1332 fp=0.0450 | 410 samples/s eta 26.0m
+step 2000/4000 maze=0.2601 add=0.0003 deps=0.0004 code_impact=0.0116 fp=0.0390 | 407 samples/s eta 21.0m
+step 2500/4000 maze=0.2278 add=0.0001 deps=0.0001 code_impact=0.0001 fp=0.0271 | 408 samples/s eta 15.7m
+step 3000/4000 maze=0.1457 add=0.0045 deps=0.0001 code_impact=0.0003 fp=0.0722 | 403 samples/s eta 10.6m
+step 3500/4000 maze=0.0862 add=0.0000 deps=0.0001 code_impact=0.0000 fp=0.0248 | 403 samples/s eta 5.3m
+step 4000/4000 maze=0.0638 add=0.0000 deps=0.0000 code_impact=0.0000 fp=0.0338 | 403 samples/s eta 0.0m
+saved /kaggle/working/ckpt/nar_nofp_s0.pt (2584.5s)

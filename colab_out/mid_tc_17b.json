@@ -1,0 +1,41 @@
+{
+ "arch": "mid_layer_qwen_text_canvas",
+ "model_name": "Qwen/Qwen3-1.7B",
+ "split_layer": 14,
+ "num_layers": 28,
+ "d_canvas": 512,
+ "heads": 8,
+ "n_core": 2,
+ "lora_r": 32,
+ "canvas_len": 128,
+ "use_maxpool": true,
+ "use_gate": true,
+ "use_active_read": true,
+ "use_draft_fb": true,
+ "jepa_weight": 0.15,
+ "draft_weight": 0.1,
+ "fp_weight": 0.0,
+ "elastic_span": true,
+ "max_elastic_delta": 6,
+ "resumed_from": null,
+ "phase1_steps": 300,
+ "steps": 1500,
+ "bs": 4,
+ "grad_accum": 4,
+ "seed": 0,
+ "params_m": {
+  "lower_lora": 17.433,
+  "upper_lora": 17.433,
+  "core": 16.005,
+  "total_trainable": 50.87
+ },
+ "final_train_stats": {
+  "ce": 2.339,
+  "jepa": 1.7552,
+  "cos1": 0.6262,
+  "cos2": 0.6265,
+  "draft": 3.7023,
+  "out_scale": 0.2085,
+  "elapsed_s": 6899.4
+ }
+}

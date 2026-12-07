@@ -1,0 +1,14 @@
+maze: (60000, 64) in 0.5s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+nar_mpnn (d=204) params: 2.12M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.05)
+step 500/4000 maze=0.3756 add=1.3733 deps=0.5316 code_impact=0.4430 fp=0.0550 | 298 samples/s eta 50.1m
+step 1000/4000 maze=0.3966 add=0.5427 deps=0.0545 code_impact=0.1403 fp=0.0432 | 298 samples/s eta 42.9m
+step 1500/4000 maze=0.3231 add=0.0050 deps=0.0017 code_impact=0.0786 fp=0.0317 | 297 samples/s eta 35.9m
+step 2000/4000 maze=0.2750 add=0.0011 deps=0.1130 code_impact=0.0196 fp=0.0145 | 295 samples/s eta 28.9m
+step 2500/4000 maze=0.2438 add=0.0003 deps=0.0004 code_impact=0.0085 fp=0.0081 | 296 samples/s eta 21.6m
+step 3000/4000 maze=0.1426 add=0.0001 deps=0.0002 code_impact=0.0002 fp=0.0180 | 294 samples/s eta 14.5m
+step 3500/4000 maze=0.0834 add=0.0001 deps=0.0001 code_impact=0.0001 fp=0.0033 | 294 samples/s eta 7.3m
+step 4000/4000 maze=0.0820 add=0.0000 deps=0.0002 code_impact=0.0001 fp=0.0077 | 294 samples/s eta 0.0m
+saved /kaggle/working/ckpt/nar_full_s0.pt (3492.0s)

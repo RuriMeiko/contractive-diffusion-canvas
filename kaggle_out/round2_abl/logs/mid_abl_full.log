@@ -1,0 +1,32 @@
+Loaded cached dataset from /tmp/text_canvas_mix: {'train': 12000, 'val': 300, 'gsm8k_test': 200, 'mbpp_test': 150, 'train_by_domain': {'math': 4800, 'code': 4200, 'vi_chat': 1600, 'en_chat': 1100, 'json_plan': 300}}
+Loaded 12000 train rows from /tmp/text_canvas_mix
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<03:08,  1.65it/s]Loading weights:  51%|█████     | 158/311 [00:00<00:00, 300.40it/s]Loading weights:  81%|████████  | 251/311 [00:00<00:00, 361.88it/s]Loading weights: 100%|██████████| 311/311 [00:01<00:00, 297.27it/s]
+MidLayerQwenTextCanvas(split=14/28) on cuda (torch.float16, ckpt=True): LowerLoRA=10.09M, UpperLoRA=10.09M, Core=12.33M | phase1=300/1200, jepa_w=0.15, draft_w=0.1, fp_w=0.0, elastic=False(d<=6), resume=None
+[P1] step    50/1200 ce=4.4042 jepa=2.7159 cos=0.585->0.579 draft=7.6795 scale=0.251 | 0.36 st/s vram=3.52GB eta 54.0m
+[P1] step   100/1200 ce=3.7070 jepa=2.4470 cos=0.566->0.582 draft=5.7514 scale=0.241 | 0.35 st/s vram=3.52GB eta 52.0m
+[P1] step   200/1200 ce=3.2541 jepa=2.1669 cos=0.607->0.609 draft=4.9357 scale=0.228 | 0.35 st/s vram=3.53GB eta 47.2m
+[P1] step   300/1200 ce=3.1244 jepa=2.0086 cos=0.618->0.619 draft=4.6625 scale=0.220 | 0.35 st/s vram=3.61GB eta 42.4m
+=== Phase 2 START at step 301: unfroze Upper LoRA (10.09M; Lower=10.09M) ===
+[P2] step   400/1200 ce=3.1550 jepa=2.0035 cos=0.617->0.617 draft=4.5468 scale=0.217 | 0.35 st/s vram=3.70GB eta 37.9m
+[P2] step   500/1200 ce=2.6552 jepa=1.7864 cos=0.638->0.634 draft=4.0723 scale=0.213 | 0.35 st/s vram=3.70GB eta 33.2m
+[P2] step   600/1200 ce=2.7875 jepa=1.8502 cos=0.640->0.638 draft=4.1386 scale=0.211 | 0.35 st/s vram=3.70GB eta 28.6m
+[P2] step   700/1200 ce=2.4643 jepa=1.7160 cos=0.654->0.650 draft=3.8994 scale=0.209 | 0.35 st/s vram=3.70GB eta 23.8m
+[P2] step   800/1200 ce=2.3821 jepa=1.6593 cos=0.665->0.663 draft=3.5879 scale=0.203 | 0.35 st/s vram=3.70GB eta 19.1m
+[P2] step   900/1200 ce=2.3932 jepa=1.6512 cos=0.651->0.654 draft=3.6957 scale=0.202 | 0.35 st/s vram=3.74GB eta 14.3m
+[P2] step  1000/1200 ce=2.3699 jepa=1.6449 cos=0.654->0.657 draft=3.6725 scale=0.201 | 0.35 st/s vram=3.76GB eta 9.6m
+[P2] step  1100/1200 ce=2.3630 jepa=1.6148 cos=0.654->0.655 draft=3.7111 scale=0.201 | 0.35 st/s vram=3.77GB eta 4.8m
+[P2] step  1200/1200 ce=2.6020 jepa=1.7202 cos=0.646->0.647 draft=3.9761 scale=0.202 | 0.35 st/s vram=3.77GB eta 0.0m
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+saved /kaggle/working/ckpt/mid_abl_full.pt (3449.2s)
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<01:51,  2.78it/s]Loading weights:  51%|█████▏    | 160/311 [00:00<00:00, 453.84it/s]Loading weights:  82%|████████▏ | 254/311 [00:00<00:00, 518.98it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 442.38it/s]
+[t050] K=0:1.4447(66.7%,cos=0.804) | K=1:1.3578(68.5%,cos=0.631) | K=2:1.3518(68.8%,cos=0.631) | K=4:1.3508(68.8%,cos=0.630) | K=8:1.3508(68.8%,cos=0.629) | K=12:1.3508(68.7%,cos=0.629) | K=16:1.3507(68.8%,cos=0.629)
+[t100] K=0:3.5243(30.6%,cos=0.620) | K=1:3.4698(31.7%,cos=0.626) | K=2:3.4656(31.7%,cos=0.632) | K=4:3.4644(31.8%,cos=0.633) | K=8:3.4641(31.9%,cos=0.633) | K=12:3.4641(31.9%,cos=0.633) | K=16:3.4641(31.8%,cos=0.633)
+wrote /kaggle/working/ckpt/mid_abl_full_ppl.json
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<02:27,  2.10it/s]Loading weights:  72%|███████▏  | 224/311 [00:00<00:00, 510.78it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 433.32it/s]
+[mid] Benchmarks: gsm8k=200, mbpp=150, mbpp_inpaint=88, json=30
+<canvas>:5: SyntaxWarning: 'int' object is not callable; perhaps you missed a comma?
+block_resc_T8_K0       | gsm8k= 14.5% (29/200) | mbpp=  2.7% (syn 10.7%) | fim=  1.1% (syn  5.7%) | json=  0.0%/  0.0% | tok/s=21.15 (bs1=14.01, nfe=60.75) (1380.6s)
+block_resc_T8_K1       | gsm8k= 14.5% (29/200) | mbpp=  2.0% (syn  5.3%) | fim=  2.3% (syn  8.0%) | json=  0.0%/  0.0% | tok/s=22.97 (bs1=13.95, nfe=63.12) (1414.1s)
+block_resc_T8_K4       | gsm8k= 15.0% (30/200) | mbpp=  2.7% (syn  8.0%) | fim=  1.1% (syn  5.7%) | json=  0.0%/  0.0% | tok/s=19.41 (bs1=10.74, nfe=58.38) (1663.4s)
+block_resc_T8_K8       | gsm8k= 14.0% (28/200) | mbpp=  2.7% (syn 10.0%) | fim=  1.1% (syn  4.5%) | json=  0.0%/  0.0% | tok/s=15.83 (bs1=8.56, nfe=58.0) (1991.8s)
+wrote /kaggle/working/ckpt/mid_abl_full_eval.json

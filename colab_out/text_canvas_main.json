@@ -1,0 +1,15 @@
+{
+ "model_name": "Qwen/Qwen3-0.6B",
+ "d_canvas": 512,
+ "heads": 8,
+ "n_core": 2,
+ "lora_r": 32,
+ "canvas_len": 128,
+ "use_maxpool": true,
+ "use_gate": true,
+ "use_active_read": true,
+ "use_draft_fb": true,
+ "fp_weight": 0.0,
+ "steps": 5000,
+ "seed": 0
+}

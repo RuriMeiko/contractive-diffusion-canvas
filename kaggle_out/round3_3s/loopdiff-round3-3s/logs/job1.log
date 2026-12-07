@@ -1,0 +1,114 @@
+DONE RC0=0 RC1=0
+==> /kaggle/working/logs/dt_full_s1.log <==
+deps|128|resc        nodes= 128 r16=0.51 r32=0.55 r64=0.58 r128=0.58 r256=0.58 r512=0.58 | halt=0.56@77 (37.8s)
+deps|256             nodes= 256 r16=0.27 r32=0.27 r64=0.27 r128=0.27 r256=0.27 r512=0.27 | halt=0.27@123 (72.5s)
+deps|256|sc          nodes= 256 r16=0.27 r32=0.29 r64=0.29 r128=0.29 r256=0.29 r512=0.29 | halt=0.29@78 (72.8s)
+deps|256|resc        nodes= 256 r16=0.27 r32=0.28 r64=0.30 r128=0.30 r256=0.30 r512=0.30 | halt=0.29@73 (74.4s)
+deps|512             nodes= 512 r16=0.10 r32=0.09 r64=0.09 r128=0.09 r256=0.09 r512=0.09 | halt=0.09@166 (145.0s)
+deps|512|sc          nodes= 512 r16=0.09 r32=0.10 r64=0.10 r128=0.10 r256=0.10 r512=0.10 | halt=0.10@99 (145.5s)
+deps|512|resc        nodes= 512 r16=0.10 r32=0.10 r64=0.10 r128=0.10 r256=0.10 r512=0.10 | halt=0.10@96 (148.6s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.0s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.9s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (9.1s)
+code_impact|32       nodes=  32 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (10.5s)
+code_impact|32|sc    nodes=  32 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=0.99@16 (10.5s)
+code_impact|32|resc  nodes=  32 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=0.99@16 (10.6s)
+code_impact|64       nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.8s)
+code_impact|64|sc    nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.8s)
+code_impact|64|resc  nodes=  64 r16=0.97 r32=0.97 r64=0.97 r128=0.97 r256=0.97 r512=0.97 | halt=0.97@18 (18.9s)
+code_impact|64 clamp+inpaint: draft=0.52 no_clamp=0.97 clamp=0.97
+code_impact|128      nodes= 128 r16=0.76 r32=0.77 r64=0.79 r128=0.79 r256=0.79 r512=0.78 | halt=0.83@47 (36.7s)
+code_impact|128|sc   nodes= 128 r16=0.74 r32=0.85 r64=0.83 r128=0.86 r256=0.86 r512=0.88 | halt=0.88@40 (36.9s)
+code_impact|128|resc nodes= 128 r16=0.72 r32=0.85 r64=0.86 r128=0.86 r256=0.85 r512=0.87 | halt=0.89@38 (37.7s)
+code_impact|128 clamp+inpaint: draft=0.07 no_clamp=0.77 clamp=0.83
+code_impact|256      nodes= 256 r16=0.07 r32=0.21 r64=0.20 r128=0.21 r256=0.26 r512=0.25 | halt=0.27@193 (72.6s)
+code_impact|256|sc   nodes= 256 r16=0.07 r32=0.27 r64=0.29 r128=0.28 r256=0.28 r512=0.28 | halt=0.33@171 (73.0s)
+code_impact|256|resc nodes= 256 r16=0.08 r32=0.28 r64=0.28 r128=0.27 r256=0.26 r512=0.26 | halt=0.32@176 (74.5s)
+wrote /kaggle/working/ckpt/dt_full_s1_eval.json
+
+==> /kaggle/working/logs/dt_full_s2.log <==
+deps|128|resc        nodes= 128 r16=0.59 r32=0.62 r64=0.63 r128=0.62 r256=0.61 r512=0.61 | halt=0.62@102 (38.1s)
+deps|256             nodes= 256 r16=0.30 r32=0.35 r64=0.33 r128=0.34 r256=0.33 r512=0.34 | halt=0.34@198 (72.8s)
+deps|256|sc          nodes= 256 r16=0.29 r32=0.33 r64=0.34 r128=0.34 r256=0.33 r512=0.34 | halt=0.33@192 (73.3s)
+deps|256|resc        nodes= 256 r16=0.31 r32=0.34 r64=0.34 r128=0.34 r256=0.34 r512=0.36 | halt=0.35@210 (74.8s)
+deps|512             nodes= 512 r16=0.09 r32=0.10 r64=0.12 r128=0.10 r256=0.12 r512=0.12 | halt=0.12@264 (145.8s)
+deps|512|sc          nodes= 512 r16=0.08 r32=0.11 r64=0.11 r128=0.12 r256=0.12 r512=0.12 | halt=0.12@250 (146.5s)
+deps|512|resc        nodes= 512 r16=0.07 r32=0.12 r64=0.11 r128=0.12 r256=0.12 r512=0.11 | halt=0.11@301 (149.5s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.1s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.1s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (9.2s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (10.6s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (10.6s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (10.6s)
+code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (19.0s)
+code_impact|64|sc    nodes=  64 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (19.1s)
+code_impact|64|resc  nodes=  64 r16=0.99 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@17 (19.0s)
+code_impact|64 clamp+inpaint: draft=0.79 no_clamp=0.99 clamp=0.99
+code_impact|128      nodes= 128 r16=0.86 r32=0.88 r64=0.86 r128=0.88 r256=0.89 r512=0.89 | halt=0.89@24 (37.1s)
+code_impact|128|sc   nodes= 128 r16=0.87 r32=0.94 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.94@28 (37.3s)
+code_impact|128|resc nodes= 128 r16=0.87 r32=0.94 r64=0.94 r128=0.94 r256=0.94 r512=0.94 | halt=0.94@26 (37.6s)
+code_impact|128 clamp+inpaint: draft=0.13 no_clamp=0.83 clamp=0.93
+code_impact|256      nodes= 256 r16=0.24 r32=0.39 r64=0.39 r128=0.38 r256=0.41 r512=0.39 | halt=0.47@102 (72.9s)
+code_impact|256|sc   nodes= 256 r16=0.22 r32=0.56 r64=0.57 r128=0.57 r256=0.58 r512=0.59 | halt=0.64@84 (73.1s)
+code_impact|256|resc nodes= 256 r16=0.27 r32=0.60 r64=0.59 r128=0.60 r256=0.59 r512=0.60 | halt=0.66@86 (74.8s)
+wrote /kaggle/working/ckpt/dt_full_s2_eval.json
+
+==> /kaggle/working/logs/job0.log <==
+POOLS READY in 62.9s
+
+==> /kaggle/working/logs/job1.log <==
+DONE RC0=0 RC1=0
+
+==> /kaggle/working/logs/nar_full_s1.log <==
+deps|128|resc        nodes= 128 r16=0.79 r32=0.94 r64=0.99 r128=1.00 r256=0.99 r512=0.99 | halt=1.00@27 (43.3s)
+deps|256             nodes= 256 r16=0.28 r32=0.44 r64=0.54 r128=0.58 r256=0.59 r512=0.60 | halt=0.59@187 (83.5s)
+deps|256|sc          nodes= 256 r16=0.24 r32=0.53 r64=0.62 r128=0.68 r256=0.70 r512=0.71 | halt=0.71@154 (84.3s)
+deps|256|resc        nodes= 256 r16=0.26 r32=0.55 r64=0.62 r128=0.68 r256=0.71 r512=0.72 | halt=0.74@174 (85.7s)
+deps|512             nodes= 512 r16=0.02 r32=0.07 r64=0.07 r128=0.20 r256=0.20 r512=0.21 | halt=0.21@356 (167.2s)
+deps|512|sc          nodes= 512 r16=0.01 r32=0.16 r64=0.22 r128=0.26 r256=0.28 r512=0.28 | halt=0.28@342 (168.5s)
+deps|512|resc        nodes= 512 r16=0.03 r32=0.17 r64=0.22 r128=0.28 r256=0.29 r512=0.28 | halt=0.29@374 (171.5s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.0s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (7.9s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@13 (8.0s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.7s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.8s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@16 (11.8s)
+code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.3s)
+code_impact|64|sc    nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.4s)
+code_impact|64|resc  nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.5s)
+code_impact|64 clamp+inpaint: draft=0.80 no_clamp=0.99 clamp=0.99
+code_impact|128      nodes= 128 r16=0.82 r32=0.86 r64=0.85 r128=0.85 r256=0.85 r512=0.85 | halt=0.85@23 (42.4s)
+code_impact|128|sc   nodes= 128 r16=0.81 r32=0.82 r64=0.82 r128=0.82 r256=0.82 r512=0.82 | halt=0.82@24 (42.5s)
+code_impact|128|resc nodes= 128 r16=0.81 r32=0.82 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.82@24 (42.6s)
+code_impact|128 clamp+inpaint: draft=0.10 no_clamp=0.85 clamp=0.81
+code_impact|256      nodes= 256 r16=0.08 r32=0.18 r64=0.21 r128=0.21 r256=0.21 r512=0.21 | halt=0.21@74 (83.6s)
+code_impact|256|sc   nodes= 256 r16=0.07 r32=0.15 r64=0.14 r128=0.15 r256=0.15 r512=0.15 | halt=0.14@59 (83.9s)
+code_impact|256|resc nodes= 256 r16=0.04 r32=0.14 r64=0.15 r128=0.15 r256=0.15 r512=0.15 | halt=0.14@57 (85.1s)
+wrote /kaggle/working/ckpt/nar_full_s1_eval.json
+
+==> /kaggle/working/logs/nar_full_s2.log <==
+deps|128|resc        nodes= 128 r16=0.65 r32=0.74 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.75@24 (43.6s)
+deps|256             nodes= 256 r16=0.35 r32=0.35 r64=0.35 r128=0.35 r256=0.35 r512=0.35 | halt=0.35@24 (83.5s)
+deps|256|sc          nodes= 256 r16=0.35 r32=0.40 r64=0.40 r128=0.40 r256=0.40 r512=0.40 | halt=0.40@29 (83.7s)
+deps|256|resc        nodes= 256 r16=0.34 r32=0.39 r64=0.46 r128=0.47 r256=0.47 r512=0.47 | halt=0.39@28 (85.5s)
+deps|512             nodes= 512 r16=0.12 r32=0.12 r64=0.12 r128=0.12 r256=0.12 r512=0.12 | halt=0.12@26 (167.0s)
+deps|512|sc          nodes= 512 r16=0.12 r32=0.14 r64=0.14 r128=0.14 r256=0.14 r512=0.14 | halt=0.14@32 (167.6s)
+deps|512|resc        nodes= 512 r16=0.12 r32=0.14 r64=0.15 r128=0.16 r256=0.15 r512=0.16 | halt=0.14@33 (171.3s)
+code_impact|16       nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (8.0s)
+code_impact|16|sc    nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (8.1s)
+code_impact|16|resc  nodes=  16 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@14 (7.9s)
+code_impact|32       nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)
+code_impact|32|sc    nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)
+code_impact|32|resc  nodes=  32 r16=1.00 r32=1.00 r64=1.00 r128=1.00 r256=1.00 r512=1.00 | halt=1.00@15 (11.7s)
+code_impact|64       nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@17 (21.3s)
+code_impact|64|sc    nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (21.4s)
+code_impact|64|resc  nodes=  64 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@16 (21.5s)
+code_impact|64 clamp+inpaint: draft=0.77 no_clamp=0.99 clamp=1.00
+code_impact|128      nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.5s)
+code_impact|128|sc   nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.6s)
+code_impact|128|resc nodes= 128 r16=0.99 r32=0.99 r64=0.99 r128=0.99 r256=0.99 r512=0.99 | halt=0.99@19 (42.7s)
+code_impact|128 clamp+inpaint: draft=0.34 no_clamp=0.99 clamp=1.00
+code_impact|256      nodes= 256 r16=0.65 r32=0.79 r64=0.81 r128=0.81 r256=0.81 r512=0.81 | halt=0.81@28 (83.7s)
+code_impact|256|sc   nodes= 256 r16=0.66 r32=0.77 r64=0.77 r128=0.77 r256=0.77 r512=0.77 | halt=0.78@29 (83.8s)
+code_impact|256|resc nodes= 256 r16=0.68 r32=0.77 r64=0.79 r128=0.79 r256=0.79 r512=0.79 | halt=0.79@29 (83.8s)
+wrote /kaggle/working/ckpt/nar_full_s2_eval.json

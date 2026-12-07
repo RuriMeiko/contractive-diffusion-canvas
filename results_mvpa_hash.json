@@ -1,0 +1,80 @@
+{
+ "sources": {
+  "wiki_en": {
+   "tokens": 10000000,
+   "docs": 2065,
+   "unique_rows": 104519961,
+   "gb": 27.593269704
+  },
+  "wiki_vi": {
+   "tokens": 10000000,
+   "docs": 1932,
+   "unique_rows": 37522859,
+   "gb": 9.906034776
+  },
+  "math": {
+   "tokens": 10000000,
+   "docs": 5221,
+   "unique_rows": 89266167,
+   "gb": 23.566268088
+  }
+ },
+ "bench": {
+  "mmlu_stem": {
+   "tokens": 195982,
+   "unique_rows": 2822664,
+   "rows_not_in_train": 737318,
+   "frac_new": 0.26121352027729833
+  },
+  "belebele_vi": {
+   "tokens": 256532,
+   "unique_rows": 1609802,
+   "rows_not_in_train": 191548,
+   "frac_new": 0.11898854641750974
+  },
+  "gsm8k": {
+   "tokens": 213457,
+   "unique_rows": 2491434,
+   "rows_not_in_train": 806526,
+   "frac_new": 0.3237195928128138
+  }
+ },
+ "train_total": {
+  "tokens": 30000000,
+  "unique_rows": 175202483,
+  "gb": 46.253455512,
+  "frac_of_table": 0.45624913764405994
+ },
+ "curve": [
+  {
+   "tokens": 1000000,
+   "unique_rows": 15887779,
+   "gb": 4.194373656
+  },
+  {
+   "tokens": 3000000,
+   "unique_rows": 40166750,
+   "gb": 10.604022
+  },
+  {
+   "tokens": 10000000,
+   "unique_rows": 104519961,
+   "gb": 27.593269704
+  },
+  {
+   "tokens": 20000000,
+   "unique_rows": 127367410,
+   "gb": 33.62499624
+  },
+  {
+   "tokens": 30000000,
+   "unique_rows": 175202483,
+   "gb": 46.253455512
+  }
+ ],
+ "slice_total": {
+  "unique_rows": 176923417,
+  "gb_fp8_raw": 46.707782088,
+  "gb_projected_d256_fp8": 46.707782088
+ }
+}

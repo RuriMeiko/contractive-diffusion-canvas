@@ -1,0 +1,22 @@
+  self.pid = os.fork()
+canvas train-size none=0.998@64it  remask=0.998@17it  feedback=0.995@17it  feedback_remask=0.988@17it
+  chem_ar_parsed {'greedy': 0.5075, 'verifier_best_of_6': 0.5825}
+  chem_ar_raw {'greedy': 0.2675, 'verifier_best_of_6': 0.34}
+canvas m7-8       none=0.990@64it  remask=0.988@17it  feedback=0.990@17it  feedback_remask=0.985@17it
+  chem_ar_parsed {'greedy': 0.0225, 'verifier_best_of_6': 0.0475}
+  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0025}
+canvas m9-10      none=0.990@64it  remask=0.988@18it  feedback=0.990@18it  feedback_remask=0.965@19it
+  chem_ar_parsed {'greedy': 0.0, 'verifier_best_of_6': 0.0}
+  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0}
+canvas m11-12     none=0.988@64it  remask=0.995@18it  feedback=0.988@18it  feedback_remask=0.965@19it
+  chem_ar_parsed {'greedy': 0.0, 'verifier_best_of_6': 0.0}
+  chem_ar_raw {'greedy': 0.0, 'verifier_best_of_6': 0.0}
+  self.pid = os.fork()
+ambiguity contra: {'instance_auroc_fliprate': 0.6965749999999999, 'species_localisation_auroc': 0.4630546171171171}
+ambiguity under: {'instance_auroc_fliprate': 0.5938625000000001}
+  self.pid = os.fork()
+review draft r=4: {'draft_acc': 0.155, 'clamped_frac': 0.7061958694203864, 'after_8it': 0.925, 'after_16it': 0.9925, 'after_32it': 0.995}
+review draft r=8: {'draft_acc': 0.755, 'clamped_frac': 0.927381745502998, 'after_8it': 0.9675, 'after_16it': 0.995, 'after_32it': 0.9975}
+  review chem_ar_parsed: {'greedy': 0.0225, 'review_prefix_regen': 0.0225, 'kept_frac': 0.1300892857142857}
+  review chem_ar_raw: {'greedy': 0.0, 'review_prefix_regen': 0.0, 'kept_frac': 0.05848214285714286}
+wrote /kaggle/working/mvpb_results.json

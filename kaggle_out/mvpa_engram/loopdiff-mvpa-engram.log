@@ -1,0 +1,74 @@
+[{"stream_name":"stderr","time":1.026413616,"data":"/kaggle/src/script.py:10: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.026461154,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.081566779,"data":"\n"}
+,{"stream_name":"stdout","time":1.081592504,"data":"[      0s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":1.085593038,"data":"4\n"}
+,{"stream_name":"stdout","time":1.164735929,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.164892172,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":10.682269253,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":13.446507474,"data":"\n"}
+,{"stream_name":"stdout","time":13.446542089,"data":"[     12s] $ pip install -q peft 2\u003e\u00261 | tail -1; find /kaggle/input -name 'mvpa_pca*' ; df -h /tmp | tail -1\n"}
+,{"stream_name":"stdout","time":16.707550822,"data":"/kaggle/input/notebooks/rurimeiko/loopdiff-mvpa-pca/mvpa_pca.json\n"}
+,{"stream_name":"stdout","time":16.707583119,"data":"/kaggle/input/notebooks/rurimeiko/loopdiff-mvpa-pca/mvpa_pca_P1024.npy\n"}
+,{"stream_name":"stdout","time":16.712799841,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":16.713194165,"data":"[     16s] exit 0\n"}
+,{"stream_name":"stdout","time":16.713213179,"data":"\n"}
+,{"stream_name":"stdout","time":16.713218367,"data":"[     16s] $ python mvpa_data.py --out-dir /tmp/mvpa --train-tokens-per-source 10000000 --heldout-tokens-per-source 200000 --procs 4\n"}
+,{"stream_name":"stdout","time":43.592573986,"data":"[transformers] You are using a model of type `deepseek_v41` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.\n"}
+,{"stream_name":"stdout","time":524.235651649,"data":"wiki_en: {'train': 10002331, 'heldout': 207386} (505s)\n"}
+,{"stream_name":"stdout","time":1052.719940284,"data":"wiki_vi: {'train': 10000303, 'heldout': 226092} (1033s)\n"}
+,{"stream_name":"stdout","time":1559.345557624,"data":"math: {'train': 10004004, 'heldout': 204958} (1540s)\n"}
+,{"stream_name":"stdout","time":1562.281179381,"data":"\n"}
+,{"stream_name":"stdout","time":1562.31987125,"data":"Generating test split:   0%|          | 0/14042 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":1562.319910219,"data":"Generating test split: 100%|██████████| 14042/14042 [00:00\u003c00:00, 364604.68 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.320473072,"data":"\n"}
+,{"stream_name":"stdout","time":1562.327419953,"data":"Generating validation split:   0%|          | 0/1531 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":1562.327443661,"data":"Generating validation split: 100%|██████████| 1531/1531 [00:00\u003c00:00, 225070.25 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.327890757,"data":"\n"}
+,{"stream_name":"stdout","time":1562.331722395,"data":"Generating dev split:   0%|          | 0/285 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":1562.331740836,"data":"Generating dev split: 100%|██████████| 285/285 [00:00\u003c00:00, 77935.63 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.332123097,"data":"\n"}
+,{"stream_name":"stdout","time":1562.437488385,"data":"Generating auxiliary_train split:   0%|          | 0/99842 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":1562.541284396,"data":"Generating auxiliary_train split:  21%|██        | 21000/99842 [00:00\u003c00:00, 199917.80 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.644831952,"data":"Generating auxiliary_train split:  47%|████▋     | 47000/99842 [00:00\u003c00:00, 229615.87 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.695931104,"data":"Generating auxiliary_train split:  75%|███████▌  | 75000/99842 [00:00\u003c00:00, 248123.43 examples/s]\n"}
+,{"stream_name":"stdout","time":1562.69596757,"data":"Generating auxiliary_train split: 100%|██████████| 99842/99842 [00:00\u003c00:00, 274672.37 examples/s]\n"}
+,{"stream_name":"stdout","time":1563.611108677,"data":"\n"}
+,{"stream_name":"stdout","time":1563.629390302,"data":"Generating test split:   0%|          | 0/900 [00:00\u003c?, ? examples/s]\n"}
+,{"stream_name":"stdout","time":1563.629414551,"data":"Generating test split: 100%|██████████| 900/900 [00:00\u003c00:00, 49112.99 examples/s]\n"}
+,{"stream_name":"stdout","time":1583.385538142,"data":"{\"wiki_en\": {\"train\": 10002331, \"heldout\": 207386}, \"wiki_vi\": {\"train\": 10000303, \"heldout\": 226092}, \"math\": {\"train\": 10004004, \"heldout\": 204958}, \"mc\": {\"prompts\": 4053, \"tokens\": 434429}} total 1564s\n"}
+,{"stream_name":"stdout","time":1585.311505503,"data":"[   1584s] exit 0\n"}
+,{"stream_name":"stdout","time":1585.311575088,"data":"\n"}
+,{"stream_name":"stdout","time":1585.31158258,"data":"[   1584s] $ P=$(find /kaggle/input -name mvpa_pca_P1024.npy | head -1); test -n \"$P\" \u0026\u0026 python mvpa_stream.py --data /tmp/mvpa --P $P; df -h /tmp | tail -1; ls -la /tmp/mvpa | tail -5\n"}
+,{"stream_name":"stdout","time":1589.409885554,"data":"31,079,503 tokens over 7 sets\n"}
+,{"stream_name":"stdout","time":1692.123148915,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stdout","time":1692.124121697,"data":"  File \"/tmp/lab/mvpa_stream.py\", line 132, in \u003cmodule\u003e\n"}
+,{"stream_name":"stdout","time":1692.12414406,"data":"    main()\n"}
+,{"stream_name":"stdout","time":1692.12414971,"data":"    ~~~~^^\n"}
+,{"stream_name":"stdout","time":1692.124154302,"data":"  File \"/tmp/lab/mvpa_stream.py\", line 123, in main\n"}
+,{"stream_name":"stdout","time":1692.124165654,"data":"    q, s = stream_vectors(rows_all, M, h, base, args.chunk_rows, args.tokens_per_gpu,\n"}
+,{"stream_name":"stdout","time":1692.12417052,"data":"           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":1692.124175536,"data":"                          log=lambda m: print(m, flush=True), out_q=oq, out_s=os_)\n"}
+,{"stream_name":"stdout","time":1692.124180574,"data":"                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stdout","time":1692.124185022,"data":"  File \"/tmp/lab/mvpa_stream.py\", line 88, in stream_vectors\n"}
+,{"stream_name":"stdout","time":1692.124189615,"data":"    vals = (vals.view(-1, 8, 32) * sc[..., None]).view(-1, HEAD_DIM).half()\n"}
+,{"stream_name":"stdout","time":1692.124194235,"data":"            ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stdout","time":1692.124201118,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.43 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.17 GiB is free. Including non-PyTorch memory, this process has 13.39 GiB memory in use. Of the allocated memory 12.96 GiB is allocated by PyTorch, and 325.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stdout","time":1693.101879073,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1693.111133827,"data":"-rw-r--r-- 1 root root    40009452 Nov 28 16:00 train_wiki_en_ids.npy\n"}
+,{"stream_name":"stdout","time":1693.111165691,"data":"-rw-r--r-- 1 root root   960223904 Nov 28 16:00 train_wiki_en_rows.npy\n"}
+,{"stream_name":"stdout","time":1693.111173006,"data":"-rw-r--r-- 1 root root       23464 Nov 28 16:09 train_wiki_vi_docs.npy\n"}
+,{"stream_name":"stdout","time":1693.111176891,"data":"-rw-r--r-- 1 root root    40001340 Nov 28 16:09 train_wiki_vi_ids.npy\n"}
+,{"stream_name":"stdout","time":1693.111181305,"data":"-rw-r--r-- 1 root root   960029216 Nov 28 16:09 train_wiki_vi_rows.npy\n"}
+,{"stream_name":"stdout","time":1693.111670908,"data":"[   1692s] exit 0\n"}
+,{"stream_name":"stdout","time":1693.111697195,"data":"\n"}
+,{"stream_name":"stdout","time":1693.111700734,"data":"[   1692s] $ test -f /tmp/mvpa/engram_index.json \u0026\u0026 torchrun --nproc_per_node 2 mvpa_train.py --variant engram --data /tmp/mvpa --tokens 30e6 --out /kaggle/working/mvpa_engram\n"}
+,{"stream_name":"stdout","time":1693.113065832,"data":"[   1692s] exit 1\n"}
+,{"stream_name":"stdout","time":1693.11309253,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":1695.400826134,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1695.400873073,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1695.662175794,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1695.662212725,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1696.535208735,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1697.615728308,"data":"[NbConvertApp] Writing 339197 bytes to __results__.html\n"}
+]

@@ -1,0 +1,1 @@
+{"d": 192, "heads": 6, "steps": 4000, "tasks": ["maze", "add", "deps", "code_impact"], "r_min": 4, "r_max": 24, "use_maxpool": false, "use_gate": true, "fp_weight": 0.05, "self_cond_prob": 0.5}

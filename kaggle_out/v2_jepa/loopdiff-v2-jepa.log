@@ -1,0 +1,17 @@
+[{"stream_name":"stderr","time":1.7695453159999999,"data":"/kaggle/src/script.py:11: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.769591083,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(CODE_B64)), mode=\"r:gz\").extractall(LAB)\n"}
+,{"stream_name":"stdout","time":1.826179056,"data":"\n"}
+,{"stream_name":"stdout","time":1.8261982319999999,"data":"[      0s] $ python -c \"import ml_dtypes, transformers, datasets, safetensors, huggingface_hub, peft, accelerate\" || pip install -q ml_dtypes transformers datasets safetensors huggingface_hub peft accelerate\n"}
+,{"stream_name":"stdout","time":63.844272784,"data":"\n"}
+,{"stream_name":"stdout","time":63.844308719,"data":"[     62s] $ nproc; free -g | head -2; python -c 'import torch; print(torch.__version__, torch.cuda.is_available())' || true\n"}
+,{"stream_name":"stdout","time":63.850714697,"data":"4\n"}
+,{"stream_name":"stdout","time":63.887488923,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":63.887563298,"data":"Mem:              31           1          24           0           5          30\n"}
+,{"stream_name":"stdout","time":65.790101757,"data":"2.11.0+cu130 True\n"}
+,{"stream_name":"stdout","time":66.246159524,"data":"\n"}
+,{"stream_name":"stdout","time":66.246195917,"data":"[     65s] $ python inline_canvas_v2.py train_jepa --model Qwen/Qwen3-0.6B --data-dir /tmp/ds_jepa --no-lora --steps 800 --bs 4 --grad-accum 2 --lr 3e-4 --jepa-weight 0.4 --fp-weight 0.02 --max-train 2000 --max-val 200 --n-chunks 8 --out /kaggle/working/ckpt/v2_jepa_p1\n"}
+,{"stream_name":"stdout","time":88.054427625,"data":"\n"}
+,{"stream_name":"stdout","time":88.155744681,"data":"Loading weights:   0%|          | 0/311 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":88.181304376,"data":"Loading weights:  79%|███████▉  | 245/311 [00:00\u003c00:00, 2447.89it/s]\n"}
+,{"stream_name":"stdout","time":88.181325358,"data":"Loading weights: 100%|██████████| 311/311 [00:00\u003c00:00, 2472.30it/s]\n"}
+]

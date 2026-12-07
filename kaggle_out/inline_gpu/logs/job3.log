@@ -1,0 +1,10 @@
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]
+Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 970.96it/s]
+TPU K= 0 | val_ce=1.0762 ppl=  2.93 swe_ppl=  3.76 code_ppl=  2.05
+TPU K= 1 | val_ce=0.3899 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48
+TPU K= 2 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48
+TPU K= 4 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48
+TPU K= 8 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48
+TPU K=16 | val_ce=0.3895 ppl=  1.48 swe_ppl=  1.47 code_ppl=  1.48
+wrote /kaggle/working/ckpt/jax_stage2b_tpu_eval.json

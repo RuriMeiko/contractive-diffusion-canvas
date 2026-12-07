@@ -1,0 +1,11 @@
+{
+ "variant": "none",
+ "trainable": 0,
+ "ppl_wiki_en": 24.18588793660383,
+ "ppl_wiki_vi": 22.02680705727783,
+ "ppl_math": 13.43184355150063,
+ "acc_mmlu_stem": 0.31937836980653345,
+ "n_mmlu_stem": 3153,
+ "acc_belebele_vi": 0.46111111111111114,
+ "n_belebele_vi": 900
+}

@@ -1,0 +1,462 @@
+{
+ "canvas_v2": {
+  "std": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.8803827751196173,
+    "node_acc": 0.9991370482447561,
+    "pos_precision": 0.9493243243243243,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9740034662045061
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.16666666666666666,
+     "node_acc": 0.9959150326797386,
+     "pos_precision": 0.7800586510263929,
+     "pos_recall": 1.0,
+     "pos_f1": 0.8764415156507414
+    }
+   }
+  },
+  "sc": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.8803827751196173,
+    "node_acc": 0.9991370482447561,
+    "pos_precision": 0.9493243243243243,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9740034662045061
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.16666666666666666,
+     "node_acc": 0.9959150326797386,
+     "pos_precision": 0.7800586510263929,
+     "pos_recall": 1.0,
+     "pos_f1": 0.8764415156507414
+    }
+   }
+  },
+  "resc": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.8803827751196173,
+    "node_acc": 0.9991370482447561,
+    "pos_precision": 0.9493243243243243,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9740034662045061
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.16666666666666666,
+     "node_acc": 0.9959150326797386,
+     "pos_precision": 0.7800586510263929,
+     "pos_recall": 1.0,
+     "pos_f1": 0.8764415156507414
+    }
+   }
+  }
+ },
+ "cv2_nofp_12k": {
+  "std": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.7894736842105263,
+    "node_acc": 0.9964561447917986,
+    "pos_precision": 0.8201984821949796,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9012187299550994
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 0.26666666666666666,
+     "node_acc": 0.9887128712871287,
+     "pos_precision": 0.5788177339901478,
+     "pos_recall": 1.0,
+     "pos_f1": 0.733229329173167
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.36666666666666664,
+     "node_acc": 0.9946078431372549,
+     "pos_precision": 0.7287671232876712,
+     "pos_recall": 1.0,
+     "pos_f1": 0.8431061806656102
+    }
+   }
+  },
+  "sc": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.7990430622009569,
+    "node_acc": 0.9967898194704928,
+    "pos_precision": 0.8343230403800475,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9096795079313693
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 0.4,
+     "node_acc": 0.9912871287128713,
+     "pos_precision": 0.6403269754768393,
+     "pos_recall": 1.0,
+     "pos_f1": 0.7807308970099668
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.3333333333333333,
+     "node_acc": 0.9925381263616557,
+     "pos_precision": 0.6600496277915633,
+     "pos_recall": 1.0,
+     "pos_f1": 0.7952167414050823
+    }
+   }
+  },
+  "resc": {
+   "overall": {
+    "n_tasks": 209,
+    "nodes": 531,
+    "exact_match": 0.8038277511961722,
+    "node_acc": 0.9968588556109124,
+    "pos_precision": 0.8373063170441001,
+    "pos_recall": 1.0,
+    "pos_f1": 0.9114498864742133
+   },
+   "per_repo": {
+    "loopdiff-lab": {
+     "n_tasks": 30,
+     "nodes": 531,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "click": {
+     "n_tasks": 30,
+     "nodes": 505,
+     "exact_match": 0.36666666666666664,
+     "node_acc": 0.9904950495049505,
+     "pos_precision": 0.6200527704485488,
+     "pos_recall": 1.0,
+     "pos_f1": 0.7654723127035831
+    },
+    "h11": {
+     "n_tasks": 29,
+     "nodes": 89,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "charset_normalizer": {
+     "n_tasks": 30,
+     "nodes": 136,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "dateutil": {
+     "n_tasks": 30,
+     "nodes": 315,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jinja2": {
+     "n_tasks": 30,
+     "nodes": 712,
+     "exact_match": 1.0,
+     "node_acc": 1.0,
+     "pos_precision": 1.0,
+     "pos_recall": 1.0,
+     "pos_f1": 1.0
+    },
+    "jsonschema": {
+     "n_tasks": 30,
+     "nodes": 612,
+     "exact_match": 0.3,
+     "node_acc": 0.994281045751634,
+     "pos_precision": 0.7169811320754716,
+     "pos_recall": 1.0,
+     "pos_f1": 0.8351648351648352
+    }
+   }
+  }
+ }
+}

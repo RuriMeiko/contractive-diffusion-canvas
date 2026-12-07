@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, checkpoints, or experimental artifacts, please cite the following work."
+title: "Contractive Diffusion Canvases: Hypersphere Equilibrium, Mid-Layer Latent JEPA, and Reversible Self-Conditioning"
+type: software
+authors:
+  - family-names: "Nguyen"
+    given-names: "Tran Hoang Long"
+    email: "nthlong@nctu.edu.vn"
+    affiliation: "Nam Can Tho University"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: "Apache-2.0"
+repository-code: "https://github.com/RuriMeiko/contractive-diffusion-canvas"

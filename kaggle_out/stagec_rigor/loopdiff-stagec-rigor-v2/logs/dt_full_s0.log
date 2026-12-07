@@ -1,0 +1,14 @@
+maze: (60000, 64) in 0.5s
+add: (60000, 40) in 0.2s
+deps: (60000, 32) in 0.1s
+code_impact: (60000, 32) in 0.1s
+dt_recall (d=204) params: 2.14M on cuda (amp=auto->False, compile=True, ckpt=False, maxpool=True, gate=True, fp_w=0.05)
+step 500/4000 maze=0.5232 add=1.0808 deps=0.3616 code_impact=0.3629 fp=0.0419 | 217 samples/s eta 69.0m
+step 1000/4000 maze=0.3795 add=0.0897 deps=0.1722 code_impact=0.0646 fp=0.0306 | 218 samples/s eta 58.7m
+step 1500/4000 maze=0.3661 add=0.0362 deps=0.0030 code_impact=0.0172 fp=0.0271 | 217 samples/s eta 49.1m
+step 2000/4000 maze=0.2965 add=0.0006 deps=0.0006 code_impact=0.0075 fp=0.0151 | 216 samples/s eta 39.5m
+step 2500/4000 maze=0.2594 add=0.0003 deps=0.0006 code_impact=0.0005 fp=0.0119 | 216 samples/s eta 29.6m
+step 3000/4000 maze=0.0787 add=0.0002 deps=0.0004 code_impact=0.0007 fp=0.0136 | 214 samples/s eta 19.9m
+step 3500/4000 maze=0.0235 add=0.0003 deps=0.0005 code_impact=0.0001 fp=0.0027 | 214 samples/s eta 10.0m
+step 4000/4000 maze=0.0204 add=0.0001 deps=0.0003 code_impact=0.0001 fp=0.0077 | 214 samples/s eta 0.0m
+saved /kaggle/working/ckpt/dt_full_s0.pt (4793.9s)

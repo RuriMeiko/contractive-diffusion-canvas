@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "model_name": "Qwen/Qwen3-0.6B",
+  "d_canvas": 512,
+  "heads": 8,
+  "n_core": 2,
+  "lora_r": 32,
+  "canvas_len": 128,
+  "use_maxpool": true,
+  "use_gate": true,
+  "use_active_read": true,
+  "use_draft_fb": true,
+  "fp_weight": 0.0,
+  "steps": 5000,
+  "seed": 0
+ },
+ "grid": {
+  "global_sc_T32_K0": {
+   "decode_mode": "global_sc",
+   "T": 32,
+   "K": 0,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.09,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.03,
+   "mbpp_syntax": 0.06,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.056818181818181816,
+   "mbpp_inpaint_syntax": 0.2727272727272727,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.4,
+   "json_inpaint_complete": 0.4,
+   "elapsed_s": 157.8
+  },
+  "global_sc_T32_K4": {
+   "decode_mode": "global_sc",
+   "T": 32,
+   "K": 4,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.09,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.02,
+   "mbpp_syntax": 0.04,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.03409090909090909,
+   "mbpp_inpaint_syntax": 0.2159090909090909,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.4,
+   "json_inpaint_complete": 0.4,
+   "elapsed_s": 248.8
+  },
+  "block_sc_T8_K0": {
+   "decode_mode": "block_sc",
+   "T": 8,
+   "K": 0,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.16,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.01,
+   "mbpp_syntax": 0.09,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.045454545454545456,
+   "mbpp_inpaint_syntax": 0.23863636363636365,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.3,
+   "json_inpaint_complete": 0.3,
+   "elapsed_s": 276.9
+  },
+  "block_sc_T8_K4": {
+   "decode_mode": "block_sc",
+   "T": 8,
+   "K": 4,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.14,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.01,
+   "mbpp_syntax": 0.07,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.03409090909090909,
+   "mbpp_inpaint_syntax": 0.20454545454545456,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.3,
+   "json_inpaint_complete": 0.3,
+   "elapsed_s": 427.0
+  },
+  "block_resc_T8_K0": {
+   "decode_mode": "block_resc",
+   "T": 8,
+   "K": 0,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.24,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.04,
+   "mbpp_syntax": 0.16,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.045454545454545456,
+   "mbpp_inpaint_syntax": 0.19318181818181818,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.3,
+   "json_inpaint_complete": 0.3,
+   "elapsed_s": 407.6
+  },
+  "block_resc_T8_K4": {
+   "decode_mode": "block_resc",
+   "T": 8,
+   "K": 4,
+   "block_size": 16,
+   "steps_per_block": 8,
+   "gsm8k_em": 0.25,
+   "gsm8k_n": 100,
+   "mbpp_pass1": 0.03,
+   "mbpp_syntax": 0.14,
+   "mbpp_n": 100,
+   "mbpp_inpaint_pass1": 0.045454545454545456,
+   "mbpp_inpaint_syntax": 0.19318181818181818,
+   "mbpp_inpaint_n": 88,
+   "json_inpaint_valid": 0.3,
+   "json_inpaint_complete": 0.3,
+   "elapsed_s": 634.2
+  }
+ },
+ "showcases": [
+  {
+   "name": "vi_chat",
+   "decode_mode": "block_resc",
+   "prompt": "Giải thích ngắn gọn trí tuệ nhân tạo (AI) là gì bằng tiếng Việt.",
+   "template": null,
+   "frames": [
+    "[MASK×128]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được[MASK×112]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để[MASK×96]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng[MASK×80]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng này được sử dụng thực trong lĩnh vực như văn, vực như như, bản[MASK×64]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng này được sử dụng thực trong lĩnh vực như văn, vực như như, bản đồ, và nhiều lĩnh vực khác còn có khả năng tạo tạo và tạo tạo[MASK×48]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng này được sử dụng thực trong lĩnh vực như văn, vực như như, bản đồ, và nhiều lĩnh vực khác còn có khả năng tạo tạo và tạo tạo vấn đó. mà không thể tạo ra trí tuệ mà mà thể tạo tạo[MASK×32]",
+    "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng này được sử dụng thực trong lĩnh vực như văn, vực như như, bản đồ, và nhiều lĩnh vực khác còn có khả năng tạo tạo và tạo tạo vấn đó. mà không thể tạo ra trí tuệ mà mà thể tạo tạo trí tuệ.∎∎∎∎∎∎∎∎∎∎∎∎[MASK×16]"
+   ],
+   "final": "Tri tuệệ nhân tạo (AI) là một công nghệ máy móc được phát triển bởi các.. AI sử dụng các cụ năng tuệ để để xử dữ tin, dữ liệu và xử lý giải vấn đề. Các cụ năng này được sử dụng thực trong lĩnh vực như văn, vực như như, bản đồ, và nhiều lĩnh vực khác còn có khả năng tạo tạo và tạo tạo vấn đó. mà không thể tạo ra trí tuệ mà mà thể tạo tạo trí tuệ."
+  },
+  {
+   "name": "en_chat",
+   "decode_mode": "block_resc",
+   "prompt": "Explain in two clear sentences why diffusion language models can edit text in parallel.",
+   "template": null,
+   "frames": [
+    "[MASK×128]",
+    "Diffusion language models can edit text in parallel because they have a natural ability to[MASK×112]",
+    "Diffusion language models can edit text in parallel because they have a natural ability to understand and process text. They can to turn, allowing them to and sentences in[MASK×96]",
+    "Diffusion language models can edit text in parallel because they have a natural ability to understand and process text. They can to turn, allowing them to and sentences in parallel. Additionally, they can generate and modify text to their, allowing they the[MASK×80]",
+    "Diffusion language models can edit text in parallel because they have a natural ability to understand and process text. They can to turn, allowing them to and sentences in parallel. Additionally, they can generate and modify text to their, allowing they the ability to edit and text in parallel. Overall, in two sentences sentences, can[MASK×64]",
+    "Diffusion language models can edit text in parallel because they have a natural ability to understand and process text. They can to turn, allowing them to and sentences in parallel. Additionally, they can generate and modify text to their, allowing they the ability to edit and text in parallel. Overall, in two sentences sentences, can explain the underlying and and reason of diffusion language models can edit text parallel.∎[MASK×48]"
+   ],
+   "final": "Diffusion language models can edit text in parallel because they have a natural ability to understand and process text. They can to turn, allowing them to and sentences in parallel. Additionally, they can generate and modify text to their, allowing they the ability to edit and text in parallel. Overall, in two sentences sentences, can explain the underlying and and reason of diffusion language models can edit text parallel."
+  },
+  {
+   "name": "gsm8k",
+   "decode_mode": "block_resc",
+   "prompt": "<|im_start|>user\nSolve this math problem step by step and end with #### <answer>.\n\nJanet’s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?<|im_end|>\n<|im_start|>assistant\n",
+   "template": null,
+   "frames": [
+    "[MASK×128]",
+    "Janet’s ducks lay 16 - 3 = 13 eggs[MASK×112]",
+    "Janet’s ducks lay 16 - 3 = 13 eggs per day.\nShe bakes13 4 = 52 eggs per[MASK×96]",
+    "Janet’s ducks lay 16 - 3 = 13 eggs per day.\nShe bakes13 4 = 52 eggs per day.\nShe makes 13 - 2 = 41 eggs per[MASK×80]",
+    "Janet’s ducks lay 16 - 3 = 13 eggs per day.\nShe bakes13 4 = 52 eggs per day.\nShe makes 13 - 2 = 41 eggs per day.\nShe sells 41 * 2 = $82 per day[MASK×64]",
+    "Janet’s ducks lay 16 - 3 = 13 eggs per day.\nShe bakes13 4 = 52 eggs per day.\nShe makes 13 - 2 = 41 eggs per day.\nShe sells 41 * 2 = $82 per day at the farmers' market.\n#### 82∎∎∎∎∎∎[MASK×48]"
+   ],
+   "final": "Janet’s ducks lay 16 - 3 = 13 eggs per day.\nShe bakes13 4 = 52 eggs per day.\nShe makes 13 - 2 = 41 eggs per day.\nShe sells 41 * 2 = $82 per day at the farmers' market.\n#### 82"
+  },
+  {
+   "name": "json_inpaint",
+   "decode_mode": "block_resc",
+   "prompt": "Create a compact JSON action plan with keys plan, tool, and target to address: stale cache entry in src/cache/lru.py.",
+   "template": "{\"plan\": \"<MASK:12>\", \"tool\": \"<MASK:3>\", \"target\": \"<MASK:7>\"}",
+   "frames": [
+    "{\"plan\": \"[MASK×12]\", \"tool\": \"[MASK×3]\", \"target\": \"[MASK×7]\"}",
+    "{\"plan\": \"invalidate key immediately after write succeeds\", \"target\": \"git\", \"tool\": \"[MASK×3]\", \"target\": \"[MASK×7]\"}",
+    "{\"plan\": \"invalidate key immediately after write succeeds\", \"target\": \"git\", \"tool\": \"read_file_diff\", \"target\": \"src/cache/l[MASK×4]\"}",
+    "{\"plan\": \"invalidate key immediately after write succeeds\", \"target\": \"git\", \"tool\": \"read_file_diff\", \"target\": \"src/cache/lru.py\"}∎\"}"
+   ],
+   "final": "{\"plan\": \"invalidate key immediately after write succeeds\", \"target\": \"git\", \"tool\": \"read_file_diff\", \"target\": \"src/cache/lru.py\"}"
+  },
+  {
+   "name": "mbpp_inpaint",
+   "decode_mode": "block_resc",
+   "task_id": 11,
+   "prompt": "<|im_start|>user\nWrite a Python function `def remove_Occ(s,ch):` to solve the following task. Output only Python code.\n\nWrite a python function to remove first and last occurrence of a given character from the string.<|im_end|>\n<|im_start|>assistant\n",
+   "frames": [
+    "def remove_Occ(s,ch): \n[MASK×86]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1[MASK×78]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]][MASK×62]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]] \r\n    return s \r\n    remove_Occ remove_Occ(s) \r\n   [MASK×46]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]] \r\n    return s \r\n    remove_Occ remove_Occ(s) \r\n    return s \r\ndef remove_Occ(s,ch): \r\n    s = s[[MASK×30]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]] \r\n    return s \r\n    remove_Occ remove_Occ(s) \r\n    return s \r\ndef remove_Occ(s,ch): \r\n    s = s[:::-1] \r\n    return s[:::-:-1] \r\n   [MASK×14]    return s",
+    "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]] \r\n    return s \r\n    remove_Occ remove_Occ(s) \r\n    return s \r\ndef remove_Occ(s,ch): \r\n    s = s[:::-1] \r\n    return s[:::-:-1] \r\n    return s[:::-:-1] \r\ndef remove remove_O \r\n    return s"
+   ],
+   "final": "def remove_Occ(s,ch): \n    s = s[()]+1:-1] \r\n    return = s[0]1:-:-]] \r\n    return s \r\n    remove_Occ remove_Occ(s) \r\n    return s \r\ndef remove_Occ(s,ch): \r\n    s = s[:::-1] \r\n    return s[:::-:-1] \r\n    return s[:::-:-1] \r\ndef remove remove_O \r\n    return s",
+   "syntax_ok": false,
+   "passed": false
+  }
+ ]
+}

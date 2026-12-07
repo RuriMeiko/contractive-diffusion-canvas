@@ -1,0 +1,10 @@
+Found existing installation: torchao 0.10.0
+Uninstalling torchao-0.10.0:
+  Successfully uninstalled torchao-0.10.0
+HF + PEFT LORA OK
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:  83%|████████▎ | 258/311 [00:00<00:00, 2576.80it/s]
+Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2677.52it/s]
+QWEN CACHED (try 1)

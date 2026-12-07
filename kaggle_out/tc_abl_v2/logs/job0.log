@@ -1,0 +1,39 @@
+GPU 0: Tesla T4 (UUID: GPU-d8ead9be-ee88-57f8-0aa0-a776f0f47831)
+GPU 1: Tesla T4 (UUID: GPU-8d283863-b192-8d13-9e31-c71993c5c7f9)
+Preparing GSM8K...
+
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 137262.52 examples/s]
+
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 326639.13 examples/s]
+Preparing MBPP & Python code...
+
+Generating train split:   0%|          | 0/120 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 120/120 [00:00<00:00, 29688.93 examples/s]
+
+Generating test split:   0%|          | 0/257 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 257/257 [00:00<00:00, 83450.97 examples/s]
+
+Generating validation split:   0%|          | 0/43 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 43/43 [00:00<00:00, 17127.74 examples/s]
+
+Generating prompt split:   0%|          | 0/7 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 7/7 [00:00<00:00, 2694.83 examples/s]
+
+Generating train split:   0%|          | 0/374 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 374/374 [00:00<00:00, 95111.24 examples/s]
+
+Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 500/500 [00:00<00:00, 141900.81 examples/s]
+
+Generating validation split:   0%|          | 0/90 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 90/90 [00:00<00:00, 33983.38 examples/s]
+
+Generating prompt split:   0%|          | 0/10 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 10/10 [00:00<00:00, 3983.95 examples/s]
+'The read operation timed out' thrown while requesting GET https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill/resolve/3b7e0189bd96ec1d89d5a21f0b6ebe5fc5141cb6/data/train.jsonl
+Retrying in 1s [Retry 1/5].
+Preparing Vietnamese chat (vi-alpaca)...
+Preparing English chat (ultrachat_200k)...
+Wrote dataset to /tmp/text_canvas_mix: {'train': 12000, 'val': 300, 'gsm8k_test': 200, 'mbpp_test': 150, 'train_by_domain': {'math': 4800, 'code': 4200, 'vi_chat': 1600, 'en_chat': 1100, 'json_plan': 300}}

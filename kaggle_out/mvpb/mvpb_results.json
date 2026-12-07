@@ -1,0 +1,141 @@
+{
+ "canvas|train-size": {
+  "none": {
+   "acc": 0.9975,
+   "mean_iters": 64.0
+  },
+  "remask": {
+   "acc": 0.9975,
+   "mean_iters": 16.6
+  },
+  "feedback": {
+   "acc": 0.995,
+   "mean_iters": 16.56
+  },
+  "feedback_remask": {
+   "acc": 0.9875,
+   "mean_iters": 17.0
+  }
+ },
+ "chem_ar_parsed|train-size": {
+  "greedy": 0.5075,
+  "verifier_best_of_6": 0.5825
+ },
+ "chem_ar_raw|train-size": {
+  "greedy": 0.2675,
+  "verifier_best_of_6": 0.34
+ },
+ "canvas|m7-8": {
+  "none": {
+   "acc": 0.99,
+   "mean_iters": 64.0
+  },
+  "remask": {
+   "acc": 0.9875,
+   "mean_iters": 17.24
+  },
+  "feedback": {
+   "acc": 0.99,
+   "mean_iters": 17.08
+  },
+  "feedback_remask": {
+   "acc": 0.985,
+   "mean_iters": 17.36
+  }
+ },
+ "chem_ar_parsed|m7-8": {
+  "greedy": 0.0225,
+  "verifier_best_of_6": 0.0475
+ },
+ "chem_ar_raw|m7-8": {
+  "greedy": 0.0,
+  "verifier_best_of_6": 0.0025
+ },
+ "canvas|m9-10": {
+  "none": {
+   "acc": 0.99,
+   "mean_iters": 64.0
+  },
+  "remask": {
+   "acc": 0.9875,
+   "mean_iters": 17.8
+  },
+  "feedback": {
+   "acc": 0.99,
+   "mean_iters": 17.64
+  },
+  "feedback_remask": {
+   "acc": 0.965,
+   "mean_iters": 19.04
+  }
+ },
+ "chem_ar_parsed|m9-10": {
+  "greedy": 0.0,
+  "verifier_best_of_6": 0.0
+ },
+ "chem_ar_raw|m9-10": {
+  "greedy": 0.0,
+  "verifier_best_of_6": 0.0
+ },
+ "canvas|m11-12": {
+  "none": {
+   "acc": 0.9875,
+   "mean_iters": 64.0
+  },
+  "remask": {
+   "acc": 0.995,
+   "mean_iters": 17.76
+  },
+  "feedback": {
+   "acc": 0.9875,
+   "mean_iters": 18.0
+  },
+  "feedback_remask": {
+   "acc": 0.965,
+   "mean_iters": 19.48
+  }
+ },
+ "chem_ar_parsed|m11-12": {
+  "greedy": 0.0,
+  "verifier_best_of_6": 0.0
+ },
+ "chem_ar_raw|m11-12": {
+  "greedy": 0.0,
+  "verifier_best_of_6": 0.0
+ },
+ "ambiguity": {
+  "contra": {
+   "instance_auroc_fliprate": 0.6965749999999999,
+   "species_localisation_auroc": 0.4630546171171171
+  },
+  "under": {
+   "instance_auroc_fliprate": 0.5938625000000001
+  }
+ },
+ "review": {
+  "draft4": {
+   "draft_acc": 0.155,
+   "clamped_frac": 0.7061958694203864,
+   "after_8it": 0.925,
+   "after_16it": 0.9925,
+   "after_32it": 0.995
+  },
+  "draft8": {
+   "draft_acc": 0.755,
+   "clamped_frac": 0.927381745502998,
+   "after_8it": 0.9675,
+   "after_16it": 0.995,
+   "after_32it": 0.9975
+  },
+  "chem_ar_parsed": {
+   "greedy": 0.0225,
+   "review_prefix_regen": 0.0225,
+   "kept_frac": 0.1300892857142857
+  },
+  "chem_ar_raw": {
+   "greedy": 0.0,
+   "review_prefix_regen": 0.0,
+   "kept_frac": 0.05848214285714286
+  }
+ }
+}

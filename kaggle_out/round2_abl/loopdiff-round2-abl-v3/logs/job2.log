@@ -1,0 +1,36 @@
+Preparing GSM8K...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 90359.88 examples/s]
+
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 287152.86 examples/s]
+Preparing MBPP & Python code...
+
+Generating train split:   0%|          | 0/120 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 120/120 [00:00<00:00, 20937.50 examples/s]
+
+Generating test split:   0%|          | 0/257 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 257/257 [00:00<00:00, 85816.11 examples/s]
+
+Generating validation split:   0%|          | 0/43 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 43/43 [00:00<00:00, 17609.36 examples/s]
+
+Generating prompt split:   0%|          | 0/7 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 7/7 [00:00<00:00, 2331.09 examples/s]
+
+Generating train split:   0%|          | 0/374 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 374/374 [00:00<00:00, 88321.02 examples/s]
+
+Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 500/500 [00:00<00:00, 139243.87 examples/s]
+
+Generating validation split:   0%|          | 0/90 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 90/90 [00:00<00:00, 32785.08 examples/s]
+
+Generating prompt split:   0%|          | 0/10 [00:00<?, ? examples/s]
+Generating prompt split: 100%|██████████| 10/10 [00:00<00:00, 3853.64 examples/s]
+Preparing Vietnamese chat (vi-alpaca)...
+Preparing English chat (ultrachat_200k)...
+Wrote dataset to /tmp/text_canvas_mix: {'train': 12000, 'val': 300, 'gsm8k_test': 200, 'mbpp_test': 150, 'train_by_domain': {'math': 4800, 'code': 4200, 'vi_chat': 1600, 'en_chat': 1100, 'json_plan': 300}}

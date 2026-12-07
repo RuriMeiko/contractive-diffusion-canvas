@@ -1,0 +1,18 @@
+{
+ "tokens": 199998,
+ "distinct_rows": 3050762,
+ "train_tokens": 159998,
+ "heldout_tokens": 40000,
+ "retained_d64": 0.1810273379087448,
+ "train_retained_d64": 0.18231144547462463,
+ "retained_d128": 0.24665993452072144,
+ "train_retained_d128": 0.2495051920413971,
+ "retained_d256": 0.3586885631084442,
+ "train_retained_d256": 0.36341044306755066,
+ "retained_d512": 0.5324824452400208,
+ "train_retained_d512": 0.5387699007987976,
+ "retained_d1024": 0.7522993087768555,
+ "train_retained_d1024": 0.7588468790054321,
+ "retained_d2048": 0.9461837410926819,
+ "train_retained_d2048": 0.9484554529190063
+}
